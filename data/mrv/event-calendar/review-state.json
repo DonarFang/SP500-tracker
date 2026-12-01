@@ -1,12 +1,7 @@
 {
-  "attempted_utc": "2026-11-17T05:04:04.988510+00:00",
-  "candidate": "data/mrv/event-calendar/reviews/2026-20261117T050404Z-dc866f/candidate.json",
-  "changes": {
-    "added": [],
-    "removed": []
-  },
-  "error": null,
-  "next_attempt_utc": "2026-12-01T05:04:04.988510+00:00",
-  "status": "VERIFIED_UNCHANGED",
+  "attempted_utc": "2026-12-01T11:44:38.650168+00:00",
+  "error": "ValueError:SOURCE_UNAVAILABLE:BLS:['HTTPError:HTTP Error 403: Forbidden']",
+  "next_attempt_utc": "2026-12-15T11:44:38.650168+00:00",
+  "status": "FAILED",
   "year": 2026
 }

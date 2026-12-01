@@ -1,7 +1,7 @@
 {
   "calendar_health": {
     "ANNUAL_PREPARATION": {
-      "checked_utc": "2026-11-28T10:19:36.332100+00:00",
+      "checked_utc": "2026-12-01T11:44:38.650168+00:00",
       "current_year": 2026,
       "next_year": 2027,
       "preparation_enabled": true,
@@ -10,20 +10,20 @@
       "years": {
         "2026": {
           "available": true,
-          "error": null,
-          "last_attempt_utc": "2026-11-17T05:04:04.988510+00:00",
-          "next_attempt_utc": "2026-12-01T05:04:04.988510+00:00",
+          "error": "ValueError:SOURCE_UNAVAILABLE:BLS:['HTTPError:HTTP Error 403: Forbidden']",
+          "last_attempt_utc": "2026-12-01T11:44:38.650168+00:00",
+          "next_attempt_utc": "2026-12-15T11:44:38.650168+00:00",
           "pending_changes": false,
-          "review_status": "VERIFIED_UNCHANGED",
+          "review_status": "FAILED",
           "year": 2026
         },
         "2027": {
           "available": true,
-          "error": null,
-          "last_attempt_utc": "2026-11-17T05:04:04.988510+00:00",
-          "next_attempt_utc": "2026-12-01T05:04:04.988510+00:00",
+          "error": "ValueError:SOURCE_UNAVAILABLE:BLS:['HTTPError:HTTP Error 403: Forbidden']",
+          "last_attempt_utc": "2026-12-01T11:44:38.650168+00:00",
+          "next_attempt_utc": "2026-12-15T11:44:38.650168+00:00",
           "pending_changes": false,
-          "review_status": "NEW_YEAR_READY",
+          "review_status": "FAILED",
           "year": 2027
         }
       }
@@ -32,20 +32,20 @@
       "calendar_mode": "LOCAL_VERIFIED",
       "coverage_end": "2026-12-31",
       "coverage_start": "2026-01-01",
-      "last_attempt_utc": "2026-11-17T05:04:04.988510+00:00",
+      "last_attempt_utc": "2026-12-01T11:44:38.650168+00:00",
       "pending_changes": false,
       "review_due_utc": "2026-12-01T05:04:05.337740+00:00",
-      "review_error": null,
-      "review_overdue": false,
-      "review_status": "VERIFIED_UNCHANGED",
+      "review_error": "ValueError:SOURCE_UNAVAILABLE:BLS:['HTTPError:HTTP Error 403: Forbidden']",
+      "review_overdue": true,
+      "review_status": "FAILED",
       "verified_utc": "2026-11-17T05:04:05.337740+00:00",
       "year": 2026
     }
   },
-  "checked_utc": "2026-11-28T10:19:37.133535+00:00",
-  "feature_date": "2026-11-27",
+  "checked_utc": "2026-12-01T11:44:39.538849+00:00",
+  "feature_date": "2026-11-30",
   "model": "J4_joint",
-  "prediction_id": "aeea478dce8870b281d7df67a953382fe65906f9f1b03df1e2e4d8d75ff54cdd",
+  "prediction_id": "d77463f26e7b02068eaa2d60d9f6d96c4f195557d8468bb5c6738d896d8d6f20",
   "status": "READY",
-  "target_date": "2026-11-30"
+  "target_date": "2026-12-01"
 }
