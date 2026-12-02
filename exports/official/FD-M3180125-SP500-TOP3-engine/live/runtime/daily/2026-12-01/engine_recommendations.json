@@ -1,0 +1,225 @@
+{
+  "automatic_execution": false,
+  "effective_signal_date": "2026-10-07",
+  "expected_execution_date": "2026-12-02",
+  "lss07": {
+    "changed_symbols": [],
+    "effective_signal_date": "2026-10-07",
+    "evaluations": [
+      {
+        "entry_date": "2026-09-30",
+        "observation": {
+          "close": 179.809998,
+          "previous_close": 181.25,
+          "rank": 56,
+          "rank_fraction_definition": "(rank-1)/(N-1)",
+          "rank_slope": 0.010330578512396693,
+          "ready": true,
+          "samples": [
+            {
+              "date": "2026-11-23",
+              "rank": 26,
+              "rank_fraction": 0.05165289256198347,
+              "score": 77.41,
+              "universe_count": 485
+            },
+            {
+              "date": "2026-11-24",
+              "rank": 10,
+              "rank_fraction": 0.01859504132231405,
+              "score": 85.7,
+              "universe_count": 485
+            },
+            {
+              "date": "2026-11-25",
+              "rank": 15,
+              "rank_fraction": 0.028925619834710745,
+              "score": 88.58,
+              "universe_count": 485
+            },
+            {
+              "date": "2026-11-27",
+              "rank": 10,
+              "rank_fraction": 0.01859504132231405,
+              "score": 90.19,
+              "universe_count": 485
+            },
+            {
+              "date": "2026-11-30",
+              "rank": 20,
+              "rank_fraction": 0.03925619834710744,
+              "score": 86.63,
+              "universe_count": 485
+            },
+            {
+              "date": "2026-12-01",
+              "rank": 56,
+              "rank_fraction": 0.11363636363636363,
+              "score": 80.03,
+              "universe_count": 485
+            }
+          ],
+          "score": 80.03,
+          "score_slope": 0.5,
+          "tie_order": "SYMBOL_ASCENDING",
+          "universe_policy": "CURRENT_TRACK_SNAPSHOT"
+        },
+        "reason": "NO_TRIGGER",
+        "remaining_quantity": 8.0,
+        "signal_date": "2026-12-01",
+        "symbol": "A"
+      },
+      {
+        "entry_date": "2026-11-24",
+        "observation": {
+          "close": 163.070007,
+          "previous_close": 164.059998,
+          "rank": 28,
+          "rank_fraction_definition": "(rank-1)/(N-1)",
+          "rank_slope": 0.0024203069657615112,
+          "ready": true,
+          "samples": [
+            {
+              "date": "2026-11-23",
+              "rank": 17,
+              "rank_fraction": 0.03305785123966942,
+              "score": 79.27,
+              "universe_count": 485
+            },
+            {
+              "date": "2026-11-24",
+              "rank": 9,
+              "rank_fraction": 0.01652892561983471,
+              "score": 85.88,
+              "universe_count": 485
+            },
+            {
+              "date": "2026-11-25",
+              "rank": 20,
+              "rank_fraction": 0.03925619834710744,
+              "score": 87.77,
+              "universe_count": 485
+            },
+            {
+              "date": "2026-11-27",
+              "rank": 15,
+              "rank_fraction": 0.028925619834710745,
+              "score": 89.52,
+              "universe_count": 485
+            },
+            {
+              "date": "2026-11-30",
+              "rank": 6,
+              "rank_fraction": 0.010330578512396695,
+              "score": 90.53,
+              "universe_count": 485
+            },
+            {
+              "date": "2026-12-01",
+              "rank": 28,
+              "rank_fraction": 0.05578512396694215,
+              "score": 85.1,
+              "universe_count": 485
+            }
+          ],
+          "score": 85.1,
+          "score_slope": 1.2814285714285716,
+          "tie_order": "SYMBOL_ASCENDING",
+          "universe_policy": "CURRENT_TRACK_SNAPSHOT"
+        },
+        "reason": "NO_TRIGGER",
+        "remaining_quantity": 18.0,
+        "signal_date": "2026-12-01",
+        "symbol": "EPAM"
+      },
+      {
+        "entry_date": "2026-11-24",
+        "observation": {
+          "close": 709.840027,
+          "previous_close": 709.23999,
+          "rank": 34,
+          "rank_fraction_definition": "(rank-1)/(N-1)",
+          "rank_slope": -0.004250295159386071,
+          "ready": true,
+          "samples": [
+            {
+              "date": "2026-11-23",
+              "rank": 41,
+              "rank_fraction": 0.08264462809917356,
+              "score": 75.16,
+              "universe_count": 485
+            },
+            {
+              "date": "2026-11-24",
+              "rank": 22,
+              "rank_fraction": 0.04338842975206612,
+              "score": 82.47,
+              "universe_count": 485
+            },
+            {
+              "date": "2026-11-25",
+              "rank": 16,
+              "rank_fraction": 0.030991735537190084,
+              "score": 88.34,
+              "universe_count": 485
+            },
+            {
+              "date": "2026-11-27",
+              "rank": 21,
+              "rank_fraction": 0.04132231404958678,
+              "score": 88.72,
+              "universe_count": 485
+            },
+            {
+              "date": "2026-11-30",
+              "rank": 8,
+              "rank_fraction": 0.014462809917355372,
+              "score": 89.84,
+              "universe_count": 485
+            },
+            {
+              "date": "2026-12-01",
+              "rank": 34,
+              "rank_fraction": 0.06818181818181818,
+              "score": 83.25,
+              "universe_count": 485
+            }
+          ],
+          "score": 83.25,
+          "score_slope": 1.798285714285715,
+          "tie_order": "SYMBOL_ASCENDING",
+          "universe_policy": "CURRENT_TRACK_SNAPSHOT"
+        },
+        "reason": "NO_TRIGGER",
+        "remaining_quantity": 4.0,
+        "signal_date": "2026-12-01",
+        "symbol": "IDXX"
+      }
+    ],
+    "status": "EVALUATED",
+    "version": "LSS07-SP500-FROZEN-1.0"
+  },
+  "recommendation_only": true,
+  "recommendations": [
+    {
+      "action": "HOLD",
+      "reason": "canonical_position_hold",
+      "symbol": "A",
+      "target_shares": "8.0"
+    },
+    {
+      "action": "HOLD",
+      "reason": "sideways_existing_position_hold",
+      "symbol": "EPAM",
+      "target_shares": "18.0"
+    },
+    {
+      "action": "HOLD",
+      "reason": "sideways_existing_position_hold",
+      "symbol": "IDXX",
+      "target_shares": "4.0"
+    }
+  ],
+  "signal_date": "2026-12-01",
+  "strategy_version": "LSS07-SP500-FROZEN-1.0"
+}
