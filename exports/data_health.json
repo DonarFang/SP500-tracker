@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T06:27:31.146543-05:00",
-  "generated_at_display": "2026年12月1日 06:27 ET",
+  "generated_at": "2026-12-02T08:50:25.408968-05:00",
+  "generated_at_display": "2026年12月2日 08:50 ET",
   "data_status": "PASS",
   "universe_count": 506,
-  "valid_symbols": 488,
+  "valid_symbols": 489,
   "failed_symbols": 14,
-  "history_coverage_pct": 96.4,
-  "latest_data_date": "2026-11-30",
+  "history_coverage_pct": 96.6,
+  "latest_data_date": "2026-12-01",
   "signal_engine_enabled": true,
   "checks": {
     "universe": {
@@ -18,19 +18,19 @@
     },
     "history": {
       "check": "history",
-      "valid_symbols": 488,
+      "valid_symbols": 489,
       "failed_symbols": 14,
-      "incomplete": 4,
+      "incomplete": 3,
       "total": 506,
-      "coverage_pct": 96.4,
+      "coverage_pct": 96.6,
       "status": "PASS",
-      "message": "覆盖率 96.4% (488/506 只达标 ≥450bars)"
+      "message": "覆盖率 96.6% (489/506 只达标 ≥450bars)"
     },
     "freshness": {
       "check": "freshness",
-      "latest_date": "2026-11-30",
+      "latest_date": "2026-12-01",
       "status": "PASS",
-      "message": "最新日期：2026-11-30"
+      "message": "最新日期：2026-12-01"
     }
   }
 }
