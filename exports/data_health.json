@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T08:50:25.408968-05:00",
-  "generated_at_display": "2026年12月2日 08:50 ET",
+  "generated_at": "2026-12-02T12:08:20.831290-05:00",
+  "generated_at_display": "2026年12月2日 12:08 ET",
   "data_status": "PASS",
   "universe_count": 506,
   "valid_symbols": 489,
   "failed_symbols": 14,
   "history_coverage_pct": 96.6,
-  "latest_data_date": "2026-12-01",
+  "latest_data_date": "2026-12-02",
   "signal_engine_enabled": true,
   "checks": {
     "universe": {
@@ -28,9 +28,9 @@
     },
     "freshness": {
       "check": "freshness",
-      "latest_date": "2026-12-01",
+      "latest_date": "2026-12-02",
       "status": "PASS",
-      "message": "最新日期：2026-12-01"
+      "message": "最新日期：2026-12-02"
     }
   }
 }
