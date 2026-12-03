@@ -1,51 +1,6 @@
 {
-  "calendar_health": {
-    "ANNUAL_PREPARATION": {
-      "checked_utc": "2026-12-02T18:11:36.550077+00:00",
-      "current_year": 2026,
-      "next_year": 2027,
-      "preparation_enabled": true,
-      "rule": "NOVEMBER_START_14_DAY_INTERVAL",
-      "trading_calendar_note": "Shared trading calendar is frozen; insufficient year coverage blocks activation.",
-      "years": {
-        "2026": {
-          "available": true,
-          "error": "ValueError:SOURCE_UNAVAILABLE:BLS:['HTTPError:HTTP Error 403: Forbidden']",
-          "last_attempt_utc": "2026-12-01T11:44:38.650168+00:00",
-          "next_attempt_utc": "2026-12-15T11:44:38.650168+00:00",
-          "pending_changes": false,
-          "review_status": "FAILED",
-          "year": 2026
-        },
-        "2027": {
-          "available": true,
-          "error": "ValueError:SOURCE_UNAVAILABLE:BLS:['HTTPError:HTTP Error 403: Forbidden']",
-          "last_attempt_utc": "2026-12-01T11:44:38.650168+00:00",
-          "next_attempt_utc": "2026-12-15T11:44:38.650168+00:00",
-          "pending_changes": false,
-          "review_status": "FAILED",
-          "year": 2027
-        }
-      }
-    },
-    "LOCAL": {
-      "calendar_mode": "LOCAL_VERIFIED",
-      "coverage_end": "2026-12-31",
-      "coverage_start": "2026-01-01",
-      "last_attempt_utc": "2026-12-01T11:44:38.650168+00:00",
-      "pending_changes": false,
-      "review_due_utc": "2026-12-01T05:04:05.337740+00:00",
-      "review_error": "ValueError:SOURCE_UNAVAILABLE:BLS:['HTTPError:HTTP Error 403: Forbidden']",
-      "review_overdue": true,
-      "review_status": "FAILED",
-      "verified_utc": "2026-11-17T05:04:05.337740+00:00",
-      "year": 2026
-    }
-  },
-  "checked_utc": "2026-12-02T18:11:37.180396+00:00",
-  "feature_date": "2026-12-01",
+  "checked_utc": "2026-12-03T00:21:58.506666+00:00",
+  "error": "'2026-12-02'",
   "model": "J4_joint",
-  "prediction_id": "540f2f9caff7a184a7a7150b89f18d9dfb794fef6dc2c6768aa141d8198f4f2c",
-  "status": "READY",
-  "target_date": "2026-12-02"
+  "status": "BLOCKED"
 }
