@@ -1,0 +1,43 @@
+{
+  "records": [
+    {
+      "actual_action": null,
+      "actual_price": null,
+      "actual_shares": null,
+      "expected_execution_date": "2026-12-04",
+      "notes": "",
+      "recommended_action": "EXIT",
+      "recommended_shares": "0.0",
+      "reconciliation_id": "2026-12-03::2026-12-04::A::EXIT",
+      "signal_date": "2026-12-03",
+      "status": "PENDING",
+      "symbol": "A"
+    },
+    {
+      "actual_action": null,
+      "actual_price": null,
+      "actual_shares": null,
+      "expected_execution_date": "2026-12-04",
+      "notes": "",
+      "recommended_action": "HOLD",
+      "recommended_shares": null,
+      "reconciliation_id": "2026-12-03::2026-12-04::EPAM::HOLD",
+      "signal_date": "2026-12-03",
+      "status": "INFORMATIONAL",
+      "symbol": "EPAM"
+    },
+    {
+      "actual_action": null,
+      "actual_price": null,
+      "actual_shares": null,
+      "expected_execution_date": "2026-12-04",
+      "notes": "",
+      "recommended_action": "REDUCE",
+      "recommended_shares": "2.0",
+      "reconciliation_id": "2026-12-03::2026-12-04::IDXX::REDUCE",
+      "signal_date": "2026-12-03",
+      "status": "PENDING",
+      "symbol": "IDXX"
+    }
+  ]
+}

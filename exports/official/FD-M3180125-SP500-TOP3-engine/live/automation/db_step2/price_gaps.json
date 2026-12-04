@@ -1,9 +1,35 @@
 {
-  "attempts": [],
+  "attempts": [
+    {
+      "attempt": 1,
+      "remaining_dates": [],
+      "symbol": "A"
+    },
+    {
+      "attempt": 1,
+      "remaining_dates": [],
+      "symbol": "EPAM"
+    },
+    {
+      "attempt": 1,
+      "remaining_dates": [],
+      "symbol": "IDXX"
+    }
+  ],
   "gaps_after": {},
-  "gaps_before": {},
+  "gaps_before": {
+    "A": [
+      "2026-12-03"
+    ],
+    "EPAM": [
+      "2026-12-03"
+    ],
+    "IDXX": [
+      "2026-12-03"
+    ]
+  },
   "pending_dates": [
-    "2026-12-02"
+    "2026-12-03"
   ],
   "required_symbols": [
     "A",
