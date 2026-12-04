@@ -100,7 +100,22 @@
     "target_date": "2026-12-02"
   },
   {
-    "actual": null,
+    "actual": {
+      "class": "light",
+      "date": "2026-12-03",
+      "loss": 0.007537845251745308,
+      "model": "J4_joint",
+      "prediction_id": "d1fa06703a3e5c939a8cf89de078ad3a08454e48abb30f6e404f87d76868b982",
+      "previous_close": 7401.259765625,
+      "recorded_utc": "2026-12-04T03:07:28.203317+00:00",
+      "source": {
+        "raw": "SPX.gz",
+        "retrieved_utc": "2026-12-04T03:07:26.966519+00:00",
+        "sha256": "a48d1fc56b3eabc781bead2da76ad2a964a26e75a1e7a5a2d55306e92e3f9471",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1y&interval=1d&includePrePost=false"
+      },
+      "target_low": 7345.47021484375
+    },
     "events": [],
     "evidence_class": "BEFORE_TARGET_OPEN",
     "final_grade": "light",
@@ -108,5 +123,21 @@
     "model_grade": "light",
     "prediction_id": "d1fa06703a3e5c939a8cf89de078ad3a08454e48abb30f6e404f87d76868b982",
     "target_date": "2026-12-03"
+  },
+  {
+    "actual": null,
+    "events": [
+      [
+        "2026-12-04",
+        "NFP",
+        "发布日"
+      ]
+    ],
+    "evidence_class": "BEFORE_TARGET_OPEN",
+    "final_grade": "severe",
+    "model": "J4_joint",
+    "model_grade": "light",
+    "prediction_id": "9e8aef9bd6c6dfa3dd33ad396f89c1aa267730f74c114bad6d6cc127f0b75669",
+    "target_date": "2026-12-04"
   }
 ]
