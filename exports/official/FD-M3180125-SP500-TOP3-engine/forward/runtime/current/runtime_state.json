@@ -1,9 +1,9 @@
 {
   "account": {
     "cash": 190594.09623864657,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "metadata": {
-      "last_execution_date": "2026-12-02",
+      "last_execution_date": "2026-12-03",
       "sim_end_liquidation_replayed": false,
       "sim_end_performed": false,
       "source": "AE_STEP1_CANONICAL_5Y_NORMAL_EOD",
@@ -15,9 +15,9 @@
       "EPAM": {
         "avg_cost": 164.974807998,
         "entry_date": "2026-11-24",
-        "last_price": 165.550003,
-        "last_update_date": "2026-12-02",
-        "market_value": 27322.65921341046,
+        "last_price": 166.570007,
+        "last_update_date": "2026-12-03",
+        "market_value": 27491.002440129192,
         "metadata": {
           "candidate_top_n": 10,
           "capital_fraction_of_tradable_cash": 0.3,
@@ -56,14 +56,14 @@
         },
         "quantity": 165.04173191353226,
         "symbol": "EPAM",
-        "unrealized_pnl": 94.93117931809016
+        "unrealized_pnl": 263.2744060368207
       },
       "IDXX": {
         "avg_cost": 714.093385005,
         "entry_date": "2026-11-24",
-        "last_price": 720.919983,
-        "last_update_date": "2026-12-02",
-        "market_value": 27488.019975607334,
+        "last_price": 712.049988,
+        "last_update_date": "2026-12-03",
+        "market_value": 27149.81517411338,
         "metadata": {
           "candidate_top_n": 10,
           "capital_fraction_of_tradable_cash": 0.3,
@@ -102,14 +102,14 @@
         },
         "quantity": 38.129085923267205,
         "symbol": "IDXX",
-        "unrealized_pnl": 260.2919415149603
+        "unrealized_pnl": -77.9128599789909
       },
       "TFX": {
         "avg_cost": 168.61844699699998,
         "entry_date": "2026-11-24",
-        "last_price": 166.949997,
-        "last_update_date": "2026-12-02",
-        "market_value": 26958.314434537595,
+        "last_price": 164.449997,
+        "last_update_date": "2026-12-03",
+        "market_value": 26554.62598112394,
         "metadata": {
           "candidate_top_n": 10,
           "capital_fraction_of_tradable_cash": 0.3,
@@ -148,11 +148,11 @@
         },
         "quantity": 161.47538136546115,
         "symbol": "TFX",
-        "unrealized_pnl": -269.4135995547746
+        "unrealized_pnl": -673.1020529684274
       }
     },
-    "positions_value": 81768.99362355539,
-    "total_equity": 272363.08986220194
+    "positions_value": 81195.44359536651,
+    "total_equity": 271789.5398340131
   },
   "closed_trades": [
     {
@@ -1095,12 +1095,19 @@
       "open_positions_count": 3,
       "positions_value": 81768.99362355539,
       "total_equity": 272363.08986220194
+    },
+    {
+      "cash": 190594.09623864657,
+      "date": "2026-12-03",
+      "open_positions_count": 3,
+      "positions_value": 81195.44359536651,
+      "total_equity": 271789.5398340131
     }
   ],
   "first_forward_market_date": "2026-06-17",
-  "last_committed_date": "2026-12-02",
+  "last_committed_date": "2026-12-03",
   "metadata": {
-    "last_commit_date": "2026-12-02",
+    "last_commit_date": "2026-12-03",
     "last_decision_source": "E1RCoreEngine.step",
     "seed_contract_sha256": "c0e022679963499320b7c80a169fee33a8615e19f45a88cfcae13e151f11dadf",
     "seed_semantics": "PRE_SIM_END_CONTINUOUS_ACCOUNT_STATE",
