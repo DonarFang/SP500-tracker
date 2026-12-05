@@ -1,0 +1,312 @@
+{
+  "branch": "SIDEWAYS_MA_CONFLICT",
+  "candidate_count": 485,
+  "date": "2026-12-04",
+  "inputs": {
+    "canonical_engine_entry": true,
+    "entry_capacity": 0,
+    "external_regime_injected": false,
+    "external_strategy_inputs": false,
+    "gate_state": "RISK_OFF",
+    "market_entry_allowed": false,
+    "market_state": "CASH_MODE"
+  },
+  "market_regime": "SIDEWAYS",
+  "metadata": {
+    "capped_atr_stop": {
+      "display_name": "E1R CAPPED-ATR Engine",
+      "engine_id": "FD-M3180125-SP500-TOP3-engine",
+      "strict_cycle_state": true,
+      "triggered": [],
+      "variant_id": "E1R_CAPPED_ATR_A0_V1"
+    },
+    "external_regime_injected": false,
+    "external_strategy_inputs": false,
+    "ls60_exit_mode": "exit",
+    "lss07": {
+      "changed_symbols": [],
+      "effective_signal_date": "2026-10-07",
+      "evaluations": [
+        {
+          "entry_date": "2026-11-24",
+          "observation": {
+            "close": 165.520004,
+            "previous_close": 166.570007,
+            "rank": 20,
+            "rank_fraction_definition": "(rank-1)/(N-1)",
+            "rank_slope": 0.004005891016200296,
+            "ready": true,
+            "samples": [
+              {
+                "date": "2026-11-27",
+                "rank": 15,
+                "rank_fraction": 0.0288659793814433,
+                "score": 89.52,
+                "universe_count": 486
+              },
+              {
+                "date": "2026-11-30",
+                "rank": 6,
+                "rank_fraction": 0.010309278350515464,
+                "score": 90.53,
+                "universe_count": 486
+              },
+              {
+                "date": "2026-12-01",
+                "rank": 28,
+                "rank_fraction": 0.05567010309278351,
+                "score": 85.1,
+                "universe_count": 486
+              },
+              {
+                "date": "2026-12-02",
+                "rank": 38,
+                "rank_fraction": 0.07628865979381444,
+                "score": 83.87,
+                "universe_count": 486
+              },
+              {
+                "date": "2026-12-03",
+                "rank": 17,
+                "rank_fraction": 0.032989690721649485,
+                "score": 88.88,
+                "universe_count": 486
+              },
+              {
+                "date": "2026-12-04",
+                "rank": 20,
+                "rank_fraction": 0.03917525773195876,
+                "score": 88.58,
+                "universe_count": 486
+              }
+            ],
+            "score": 88.58,
+            "score_slope": -0.3108571428571427,
+            "tie_order": "SYMBOL_ASCENDING",
+            "universe_policy": "CURRENT_TRACK_SNAPSHOT"
+          },
+          "reason": "NO_TRIGGER",
+          "remaining_quantity": 165.04173191353226,
+          "signal_date": "2026-12-04",
+          "symbol": "EPAM"
+        },
+        {
+          "entry_date": "2026-11-24",
+          "observation": {
+            "close": 721.02002,
+            "previous_close": 712.049988,
+            "rank": 27,
+            "rank_fraction_definition": "(rank-1)/(N-1)",
+            "rank_slope": 0.00801178203240059,
+            "ready": true,
+            "samples": [
+              {
+                "date": "2026-11-27",
+                "rank": 21,
+                "rank_fraction": 0.041237113402061855,
+                "score": 88.72,
+                "universe_count": 486
+              },
+              {
+                "date": "2026-11-30",
+                "rank": 8,
+                "rank_fraction": 0.01443298969072165,
+                "score": 89.84,
+                "universe_count": 486
+              },
+              {
+                "date": "2026-12-01",
+                "rank": 34,
+                "rank_fraction": 0.06804123711340206,
+                "score": 83.25,
+                "universe_count": 486
+              },
+              {
+                "date": "2026-12-02",
+                "rank": 26,
+                "rank_fraction": 0.05154639175257732,
+                "score": 85.89,
+                "universe_count": 486
+              },
+              {
+                "date": "2026-12-03",
+                "rank": 46,
+                "rank_fraction": 0.09278350515463918,
+                "score": 83.94,
+                "universe_count": 486
+              },
+              {
+                "date": "2026-12-04",
+                "rank": 27,
+                "rank_fraction": 0.05360824742268041,
+                "score": 87.35,
+                "universe_count": 486
+              }
+            ],
+            "score": 87.35,
+            "score_slope": -0.6260000000000011,
+            "tie_order": "SYMBOL_ASCENDING",
+            "universe_policy": "CURRENT_TRACK_SNAPSHOT"
+          },
+          "reason": "NO_TRIGGER",
+          "remaining_quantity": 38.129085923267205,
+          "signal_date": "2026-12-04",
+          "symbol": "IDXX"
+        },
+        {
+          "entry_date": "2026-11-24",
+          "observation": {
+            "close": 168.940002,
+            "previous_close": 164.449997,
+            "rank": 49,
+            "rank_fraction_definition": "(rank-1)/(N-1)",
+            "rank_slope": 0.029042709867452134,
+            "ready": true,
+            "samples": [
+              {
+                "date": "2026-11-27",
+                "rank": 1,
+                "rank_fraction": 0.0,
+                "score": 95.53,
+                "universe_count": 486
+              },
+              {
+                "date": "2026-11-30",
+                "rank": 11,
+                "rank_fraction": 0.020618556701030927,
+                "score": 88.59,
+                "universe_count": 486
+              },
+              {
+                "date": "2026-12-01",
+                "rank": 56,
+                "rank_fraction": 0.1134020618556701,
+                "score": 80.08,
+                "universe_count": 486
+              },
+              {
+                "date": "2026-12-02",
+                "rank": 69,
+                "rank_fraction": 0.1402061855670103,
+                "score": 78.77,
+                "universe_count": 486
+              },
+              {
+                "date": "2026-12-03",
+                "rank": 91,
+                "rank_fraction": 0.18556701030927836,
+                "score": 76.58,
+                "universe_count": 486
+              },
+              {
+                "date": "2026-12-04",
+                "rank": 49,
+                "rank_fraction": 0.09896907216494845,
+                "score": 84.9,
+                "universe_count": 486
+              }
+            ],
+            "score": 84.9,
+            "score_slope": -2.5854285714285714,
+            "tie_order": "SYMBOL_ASCENDING",
+            "universe_policy": "CURRENT_TRACK_SNAPSHOT"
+          },
+          "reason": "NO_TRIGGER",
+          "remaining_quantity": 161.47538136546115,
+          "signal_date": "2026-12-04",
+          "symbol": "TFX"
+        }
+      ],
+      "status": "EVALUATED",
+      "version": "LSS07-SP500-FROZEN-1.0"
+    },
+    "max_positions": 3,
+    "min_holding_days": 10,
+    "ranking_source": "SidewaysCore.rank_date",
+    "reference_top3": [
+      {
+        "rank": 1,
+        "regime": "SIDEWAYS",
+        "score": 250.63246637996605,
+        "symbol": "ZS"
+      },
+      {
+        "rank": 2,
+        "regime": "SIDEWAYS",
+        "score": 197.95659702687192,
+        "symbol": "PANW"
+      },
+      {
+        "rank": 3,
+        "regime": "SIDEWAYS",
+        "score": 165.91262540452715,
+        "symbol": "FTNT"
+      }
+    ],
+    "route": {
+      "branch": "SIDEWAYS_MA_CONFLICT",
+      "date": "2026-12-04",
+      "metadata": {
+        "combination_valid": true,
+        "no_strategy_decision": true,
+        "router_shell_only": true
+      },
+      "reason": "route_sideways_ma_conflict",
+      "spx_regime": "SIDEWAYS",
+      "subclass": "MA_CONFLICT"
+    },
+    "single_step_decision": true
+  },
+  "order_intents": [
+    {
+      "branch": "SIDEWAYS_MA_CONFLICT",
+      "date": "2026-12-04",
+      "intent_type": "HOLD",
+      "metadata": {
+        "origin_branch": "SIDEWAYS_MA_CONFLICT",
+        "sideways_add_disabled": false
+      },
+      "quantity_delta": 0.0,
+      "reason": "sideways_existing_position_hold",
+      "side": null,
+      "symbol": "EPAM",
+      "target_quantity": 165.04173191353226
+    },
+    {
+      "branch": "SIDEWAYS_MA_CONFLICT",
+      "date": "2026-12-04",
+      "intent_type": "HOLD",
+      "metadata": {
+        "origin_branch": "SIDEWAYS_MA_CONFLICT",
+        "sideways_add_disabled": false
+      },
+      "quantity_delta": 0.0,
+      "reason": "sideways_existing_position_hold",
+      "side": null,
+      "symbol": "IDXX",
+      "target_quantity": 38.129085923267205
+    },
+    {
+      "branch": "SIDEWAYS_MA_CONFLICT",
+      "date": "2026-12-04",
+      "intent_type": "HOLD",
+      "metadata": {
+        "origin_branch": "SIDEWAYS_MA_CONFLICT",
+        "sideways_add_disabled": false
+      },
+      "quantity_delta": 0.0,
+      "reason": "sideways_existing_position_hold",
+      "side": null,
+      "symbol": "TFX",
+      "target_quantity": 161.47538136546115
+    }
+  ],
+  "reasons": [
+    "canonical_regime_generator",
+    "engine_market_state_and_gate",
+    "engine_router_and_strategy",
+    "route_sideways_ma_conflict"
+  ],
+  "regime_subclass": "MA_CONFLICT",
+  "selected_symbols": []
+}
