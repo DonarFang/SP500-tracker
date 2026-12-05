@@ -1,0 +1,43 @@
+{
+  "records": [
+    {
+      "actual_action": null,
+      "actual_price": null,
+      "actual_shares": null,
+      "expected_execution_date": "2026-12-07",
+      "notes": "",
+      "recommended_action": "HOLD",
+      "recommended_shares": null,
+      "reconciliation_id": "2026-12-04::2026-12-07::EPAM::HOLD",
+      "signal_date": "2026-12-04",
+      "status": "INFORMATIONAL",
+      "symbol": "EPAM"
+    },
+    {
+      "actual_action": null,
+      "actual_price": null,
+      "actual_shares": null,
+      "expected_execution_date": "2026-12-07",
+      "notes": "",
+      "recommended_action": "HOLD",
+      "recommended_shares": null,
+      "reconciliation_id": "2026-12-04::2026-12-07::IDXX::HOLD",
+      "signal_date": "2026-12-04",
+      "status": "INFORMATIONAL",
+      "symbol": "IDXX"
+    },
+    {
+      "actual_action": null,
+      "actual_price": null,
+      "actual_shares": null,
+      "expected_execution_date": "2026-12-07",
+      "notes": "",
+      "recommended_action": "BUY",
+      "recommended_shares": "10.204081563924824",
+      "reconciliation_id": "2026-12-04::2026-12-07::ZS::BUY",
+      "signal_date": "2026-12-04",
+      "status": "PENDING",
+      "symbol": "ZS"
+    }
+  ]
+}

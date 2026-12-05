@@ -1,38 +1,11 @@
 {
-  "attempts": [
-    {
-      "attempt": 1,
-      "remaining_dates": [],
-      "symbol": "A"
-    },
-    {
-      "attempt": 1,
-      "remaining_dates": [],
-      "symbol": "EPAM"
-    },
-    {
-      "attempt": 1,
-      "remaining_dates": [],
-      "symbol": "IDXX"
-    }
-  ],
+  "attempts": [],
   "gaps_after": {},
-  "gaps_before": {
-    "A": [
-      "2026-12-03"
-    ],
-    "EPAM": [
-      "2026-12-03"
-    ],
-    "IDXX": [
-      "2026-12-03"
-    ]
-  },
+  "gaps_before": {},
   "pending_dates": [
-    "2026-12-03"
+    "2026-12-04"
   ],
   "required_symbols": [
-    "A",
     "EPAM",
     "IDXX",
     "NDX",
