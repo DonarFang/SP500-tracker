@@ -10,70 +10,62 @@
   {
     "symbol": "BIIB",
     "rank": 2,
-    "leader_score": 82.44,
-    "momentum_score": 66.4,
+    "leader_score": 82.41,
+    "momentum_score": 66.3,
     "trend_health": 80.0,
     "rs_score": 98.0
   },
   {
     "symbol": "RBLX",
     "rank": 3,
-    "leader_score": 80.8,
-    "momentum_score": 60.8,
+    "leader_score": 80.73,
+    "momentum_score": 60.6,
     "trend_health": 80.0,
     "rs_score": 98.8
   },
   {
     "symbol": "REGN",
     "rank": 4,
-    "leader_score": 80.25,
-    "momentum_score": 50.1,
+    "leader_score": 80.18,
+    "momentum_score": 49.9,
     "trend_health": 95.0,
     "rs_score": 97.4
   },
   {
     "symbol": "CBOE",
     "rank": 5,
-    "leader_score": 80.11,
-    "momentum_score": 48.8,
+    "leader_score": 80.04,
+    "momentum_score": 48.6,
     "trend_health": 95.0,
     "rs_score": 98.2
   },
   {
     "symbol": "ZS",
     "rank": 6,
-    "leader_score": 79.63,
-    "momentum_score": 65.7,
+    "leader_score": 79.56,
+    "momentum_score": 65.5,
     "trend_health": 67.5,
     "rs_score": 99.4
   },
   {
     "symbol": "CLX",
     "rank": 7,
-    "leader_score": 79.55,
-    "momentum_score": 48.9,
+    "leader_score": 79.51,
+    "momentum_score": 48.8,
     "trend_health": 95.0,
     "rs_score": 96.7
   },
   {
     "symbol": "MRNA",
     "rank": 8,
-    "leader_score": 79.47,
-    "momentum_score": 56.1,
+    "leader_score": 79.44,
+    "momentum_score": 56.0,
     "trend_health": 80.0,
     "rs_score": 99.6
   },
   {
-    "symbol": "ACN",
-    "rank": 9,
-    "leader_score": 78.75,
-    "momentum_score": 56.1,
-    "trend_health": 80.0,
-    "rs_score": 97.8
-  },
-  {
     "symbol": "EPAM",
-    "rank": 10,
+    "rank": 9,
     "leader_score": 78.73,
     "momentum_score": 44.4,
     "trend_health": 95.0,
@@ -81,11 +73,19 @@
   },
   {
     "symbol": "IDXX",
-    "rank": 11,
+    "rank": 10,
     "leader_score": 78.72,
     "momentum_score": 43.9,
     "trend_health": 95.0,
     "rs_score": 99.0
+  },
+  {
+    "symbol": "ACN",
+    "rank": 11,
+    "leader_score": 78.69,
+    "momentum_score": 55.9,
+    "trend_health": 80.0,
+    "rs_score": 97.8
   },
   {
     "symbol": "VLTO",
@@ -98,16 +98,16 @@
   {
     "symbol": "EW",
     "rank": 13,
-    "leader_score": 78.5,
-    "momentum_score": 46.6,
+    "leader_score": 78.47,
+    "momentum_score": 46.5,
     "trend_health": 95.0,
     "rs_score": 96.1
   },
   {
     "symbol": "DLTR",
     "rank": 14,
-    "leader_score": 78.48,
-    "momentum_score": 50.8,
+    "leader_score": 78.45,
+    "momentum_score": 50.7,
     "trend_health": 90.0,
     "rs_score": 95.5
   },
@@ -122,8 +122,8 @@
   {
     "symbol": "LLY",
     "rank": 16,
-    "leader_score": 78.37,
-    "momentum_score": 46.0,
+    "leader_score": 78.34,
+    "momentum_score": 45.9,
     "trend_health": 95.0,
     "rs_score": 96.3
   },
@@ -138,16 +138,16 @@
   {
     "symbol": "TYL",
     "rank": 18,
-    "leader_score": 77.98,
-    "momentum_score": 46.5,
+    "leader_score": 77.95,
+    "momentum_score": 46.4,
     "trend_health": 95.0,
     "rs_score": 94.9
   },
   {
     "symbol": "VTRS",
     "rank": 19,
-    "leader_score": 77.84,
-    "momentum_score": 48.6,
+    "leader_score": 77.81,
+    "momentum_score": 48.5,
     "trend_health": 95.0,
     "rs_score": 92.7
   },
@@ -216,16 +216,8 @@
     "rs_score": 92.9
   },
   {
-    "symbol": "CDW",
-    "rank": 28,
-    "leader_score": 76.98,
-    "momentum_score": 54.4,
-    "trend_health": 90.0,
-    "rs_score": 88.6
-  },
-  {
     "symbol": "POOL",
-    "rank": 29,
+    "rank": 28,
     "leader_score": 76.93,
     "momentum_score": 44.4,
     "trend_health": 95.0,
@@ -233,11 +225,19 @@
   },
   {
     "symbol": "PTC",
-    "rank": 30,
+    "rank": 29,
     "leader_score": 76.92,
     "momentum_score": 42.1,
     "trend_health": 90.0,
     "rs_score": 99.2
+  },
+  {
+    "symbol": "CDW",
+    "rank": 30,
+    "leader_score": 76.91,
+    "momentum_score": 54.2,
+    "trend_health": 90.0,
+    "rs_score": 88.6
   },
   {
     "symbol": "MAR",
@@ -282,8 +282,8 @@
   {
     "symbol": "KR",
     "rank": 36,
-    "leader_score": 76.56,
-    "momentum_score": 50.1,
+    "leader_score": 76.53,
+    "momentum_score": 50.0,
     "trend_health": 93.7,
     "rs_score": 89.0
   },
@@ -322,8 +322,8 @@
   {
     "symbol": "AJG",
     "rank": 41,
-    "leader_score": 76.03,
-    "momentum_score": 46.3,
+    "leader_score": 76.0,
+    "momentum_score": 46.2,
     "trend_health": 95.0,
     "rs_score": 90.2
   },
@@ -386,8 +386,8 @@
   {
     "symbol": "STZ",
     "rank": 49,
-    "leader_score": 75.18,
-    "momentum_score": 45.9,
+    "leader_score": 75.14,
+    "momentum_score": 45.8,
     "trend_health": 95.0,
     "rs_score": 88.4
   },
@@ -400,20 +400,20 @@
     "rs_score": 96.9
   },
   {
-    "symbol": "LMT",
-    "rank": 51,
-    "leader_score": 74.99,
-    "momentum_score": 48.6,
-    "trend_health": 94.0,
-    "rs_score": 86.2
-  },
-  {
     "symbol": "DPZ",
-    "rank": 52,
-    "leader_score": 74.97,
-    "momentum_score": 46.2,
+    "rank": 51,
+    "leader_score": 74.94,
+    "momentum_score": 46.1,
     "trend_health": 100.0,
     "rs_score": 84.5
+  },
+  {
+    "symbol": "LMT",
+    "rank": 52,
+    "leader_score": 74.92,
+    "momentum_score": 48.4,
+    "trend_health": 94.0,
+    "rs_score": 86.2
   },
   {
     "symbol": "EXR",
@@ -442,8 +442,8 @@
   {
     "symbol": "TSN",
     "rank": 56,
-    "leader_score": 74.65,
-    "momentum_score": 46.6,
+    "leader_score": 74.61,
+    "momentum_score": 46.5,
     "trend_health": 90.0,
     "rs_score": 89.6
   },
@@ -458,8 +458,8 @@
   {
     "symbol": "PAYC",
     "rank": 58,
-    "leader_score": 74.5,
-    "momentum_score": 53.3,
+    "leader_score": 74.46,
+    "momentum_score": 53.2,
     "trend_health": 84.8,
     "rs_score": 86.6
   },
@@ -474,24 +474,24 @@
   {
     "symbol": "ZBH",
     "rank": 60,
-    "leader_score": 73.89,
-    "momentum_score": 46.8,
+    "leader_score": 73.85,
+    "momentum_score": 46.7,
     "trend_health": 94.5,
     "rs_score": 84.7
   },
   {
     "symbol": "AWK",
     "rank": 61,
-    "leader_score": 73.88,
-    "momentum_score": 49.7,
+    "leader_score": 73.84,
+    "momentum_score": 49.6,
     "trend_health": 93.6,
     "rs_score": 82.7
   },
   {
     "symbol": "WAT",
     "rank": 62,
-    "leader_score": 73.75,
-    "momentum_score": 46.6,
+    "leader_score": 73.71,
+    "momentum_score": 46.5,
     "trend_health": 91.5,
     "rs_score": 86.4
   },
@@ -530,16 +530,16 @@
   {
     "symbol": "NET",
     "rank": 67,
-    "leader_score": 73.21,
-    "momentum_score": 67.4,
+    "leader_score": 73.17,
+    "momentum_score": 67.3,
     "trend_health": 59.6,
     "rs_score": 86.8
   },
   {
     "symbol": "UPS",
     "rank": 68,
-    "leader_score": 73.19,
-    "momentum_score": 46.3,
+    "leader_score": 73.16,
+    "momentum_score": 46.2,
     "trend_health": 95.0,
     "rs_score": 83.1
   },
@@ -578,26 +578,26 @@
   {
     "symbol": "MO",
     "rank": 73,
-    "leader_score": 72.59,
-    "momentum_score": 48.9,
+    "leader_score": 72.56,
+    "momentum_score": 48.8,
     "trend_health": 91.2,
     "rs_score": 81.7
   },
   {
-    "symbol": "AXTA",
-    "rank": 74,
-    "leader_score": 72.56,
-    "momentum_score": 49.7,
-    "trend_health": 94.6,
-    "rs_score": 78.8
-  },
-  {
     "symbol": "EIX",
-    "rank": 75,
+    "rank": 74,
     "leader_score": 72.53,
     "momentum_score": 45.5,
     "trend_health": 100.0,
     "rs_score": 79.0
+  },
+  {
+    "symbol": "AXTA",
+    "rank": 75,
+    "leader_score": 72.5,
+    "momentum_score": 49.5,
+    "trend_health": 94.6,
+    "rs_score": 78.8
   },
   {
     "symbol": "SPGI",
@@ -626,8 +626,8 @@
   {
     "symbol": "TGT",
     "rank": 79,
-    "leader_score": 72.21,
-    "momentum_score": 48.7,
+    "leader_score": 72.17,
+    "momentum_score": 48.6,
     "trend_health": 90.9,
     "rs_score": 81.1
   },
@@ -682,16 +682,16 @@
   {
     "symbol": "TMO",
     "rank": 86,
-    "leader_score": 71.69,
-    "momentum_score": 47.0,
+    "leader_score": 71.66,
+    "momentum_score": 46.9,
     "trend_health": 86.4,
     "rs_score": 84.1
   },
   {
     "symbol": "DHR",
     "rank": 87,
-    "leader_score": 71.64,
-    "momentum_score": 46.2,
+    "leader_score": 71.6,
+    "momentum_score": 46.1,
     "trend_health": 87.0,
     "rs_score": 84.3
   },
@@ -720,20 +720,20 @@
     "rs_score": 84.9
   },
   {
-    "symbol": "CPAY",
-    "rank": 91,
-    "leader_score": 71.12,
-    "momentum_score": 46.6,
-    "trend_health": 94.1,
-    "rs_score": 78.2
-  },
-  {
     "symbol": "NCLH",
-    "rank": 92,
-    "leader_score": 71.12,
-    "momentum_score": 42.3,
+    "rank": 91,
+    "leader_score": 71.09,
+    "momentum_score": 42.2,
     "trend_health": 80.0,
     "rs_score": 90.8
+  },
+  {
+    "symbol": "CPAY",
+    "rank": 92,
+    "leader_score": 71.08,
+    "momentum_score": 46.5,
+    "trend_health": 94.1,
+    "rs_score": 78.2
   },
   {
     "symbol": "CL",
@@ -762,8 +762,8 @@
   {
     "symbol": "BAX",
     "rank": 96,
-    "leader_score": 70.45,
-    "momentum_score": 47.1,
+    "leader_score": 70.42,
+    "momentum_score": 47.0,
     "trend_health": 93.0,
     "rs_score": 76.8
   },
