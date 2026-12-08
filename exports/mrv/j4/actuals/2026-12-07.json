@@ -1,0 +1,16 @@
+{
+  "class": "moderate",
+  "date": "2026-12-07",
+  "loss": 0.013210768797059019,
+  "model": "J4_joint",
+  "prediction_id": "12578360cf5e49febf0c75174cfb1f7c7438e70e6e217a7dea7599102026561f",
+  "previous_close": 7297.06982421875,
+  "recorded_utc": "2026-12-08T08:10:28.399414+00:00",
+  "source": {
+    "raw": "SPX.gz",
+    "retrieved_utc": "2026-12-08T08:10:27.927185+00:00",
+    "sha256": "7b2bf0e781c05c57151a14fa38a372231bee39246bdf380447acbf243c4fb126",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1y&interval=1d&includePrePost=false"
+  },
+  "target_low": 7200.669921875
+}
