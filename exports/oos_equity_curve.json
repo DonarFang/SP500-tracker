@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T10:53:09.501245+00:00",
-  "generated_at_display": "2026年12月4日 05:53 ET",
+  "generated_at": "2026-12-08T07:21:52.643313+00:00",
+  "generated_at_display": "2026年12月8日 02:21 ET",
   "strategy_id": "E1_AUDITED_G4_MINHOLD10",
   "initial_capital": 100000,
   "curve": [
@@ -545,6 +545,14 @@
       "equity": 54505.37,
       "cash": 0.02,
       "holdings_value": 54505.35,
+      "n_positions": 3,
+      "source": "LIVE_FORWARD"
+    },
+    {
+      "date": "2026-12-08",
+      "equity": 47841.58,
+      "cash": 0.02,
+      "holdings_value": 47841.56,
       "n_positions": 3,
       "source": "LIVE_FORWARD"
     }
