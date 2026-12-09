@@ -1,8 +1,8 @@
 {
   "cash": 190594.09623864657,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "metadata": {
-    "last_execution_date": "2026-12-07",
+    "last_execution_date": "2026-12-08",
     "sim_end_liquidation_replayed": false,
     "sim_end_performed": false,
     "source": "AE_STEP1_CANONICAL_5Y_NORMAL_EOD",
@@ -14,9 +14,9 @@
     "EPAM": {
       "avg_cost": 164.974807998,
       "entry_date": "2026-11-24",
-      "last_price": 165.039993,
-      "last_update_date": "2026-12-07",
-      "market_value": 27238.486279717243,
+      "last_price": 163.25,
+      "last_update_date": "2026-12-08",
+      "market_value": 26943.06273488414,
       "metadata": {
         "candidate_top_n": 10,
         "capital_fraction_of_tradable_cash": 0.3,
@@ -55,14 +55,14 @@
       },
       "quantity": 165.04173191353226,
       "symbol": "EPAM",
-      "unrealized_pnl": 10.758245624870545
+      "unrealized_pnl": -284.6652992082304
     },
     "IDXX": {
       "avg_cost": 714.093385005,
       "entry_date": "2026-11-24",
-      "last_price": 718.380005,
-      "last_update_date": "2026-12-07",
-      "market_value": 27391.172936202125,
+      "last_price": 722.320007,
+      "last_update_date": "2026-12-08",
+      "market_value": 27541.40161099797,
       "metadata": {
         "candidate_top_n": 10,
         "capital_fraction_of_tradable_cash": 0.3,
@@ -101,14 +101,14 @@
       },
       "quantity": 38.129085923267205,
       "symbol": "IDXX",
-      "unrealized_pnl": 163.44490210975113
+      "unrealized_pnl": 313.67357690559766
     },
     "TFX": {
       "avg_cost": 168.61844699699998,
       "entry_date": "2026-11-24",
-      "last_price": 169.220001,
-      "last_update_date": "2026-12-07",
-      "market_value": 27324.864196138715,
+      "last_price": 166.320007,
+      "last_update_date": "2026-12-08",
+      "market_value": 26856.58655903117,
       "metadata": {
         "candidate_top_n": 10,
         "capital_fraction_of_tradable_cash": 0.3,
@@ -147,9 +147,9 @@
       },
       "quantity": 161.47538136546115,
       "symbol": "TFX",
-      "unrealized_pnl": 97.13616204634769
+      "unrealized_pnl": -371.1414750612002
     }
   },
-  "positions_value": 81954.52341205809,
-  "total_equity": 272548.61965070467
+  "positions_value": 81341.05090491328,
+  "total_equity": 271935.1471435599
 }
