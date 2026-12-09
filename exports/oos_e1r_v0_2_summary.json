@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T08:01:12.256423+00:00",
-  "generated_at_display": "2026-12-08 08:01 local",
+  "generated_at": "2026-12-09T06:18:01.628658+00:00",
+  "generated_at_display": "2026-12-09 06:18 local",
   "status_date": "2026-06-18",
   "strategy_id": "E1R_REGIME_AWARE_V0_2",
   "version": "v0.2",
@@ -46,7 +46,7 @@
   "preservation_guard": {
     "active": true,
     "reason": "KICKOFF_READY paper orders/positions must not be erased before LIVE_FORWARD.",
-    "preserved_at": "2026-12-08T08:01:12.258741+00:00",
+    "preserved_at": "2026-12-09T06:18:01.632039+00:00",
     "core_script": "scripts/run_e1r_v0_2_forward_performance_core.py"
   }
 }
