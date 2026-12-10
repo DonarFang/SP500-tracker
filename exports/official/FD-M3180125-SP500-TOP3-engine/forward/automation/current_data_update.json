@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "engine_id": "FD-M3180125-SP500-TOP3-engine",
   "decision": "PASS_ENGINE_FORWARD_DAILY_INCREMENTAL_PRICE_UPDATE",
-  "generated_at": "2026-12-09T07:49:46.550006+00:00",
+  "generated_at": "2026-12-10T11:02:43.784834+00:00",
   "provider": "Yahoo Finance via yfinance",
   "price_root": "data/fw_prices",
   "catalogue_source": "existing data/fw_prices filenames",
@@ -506,15 +506,15 @@
     "_SOX.json",
     "_VIX.json"
   ],
-  "expected_latest_market_date": "2026-12-08",
+  "expected_latest_market_date": "2026-12-09",
   "required_index_latest_dates": {
-    "_GSPC.json": "2026-12-08",
-    "_NDX.json": "2026-12-08",
-    "_SOX.json": "2026-12-08",
-    "_VIX.json": "2026-12-08"
+    "_GSPC.json": "2026-12-09",
+    "_NDX.json": "2026-12-09",
+    "_SOX.json": "2026-12-09",
+    "_VIX.json": "2026-12-09"
   },
   "stale_required_indices": {},
   "invalid_ohlc_files": {},
   "latest_date_min": "2026-08-10",
-  "latest_date_max": "2026-12-08"
+  "latest_date_max": "2026-12-09"
 }

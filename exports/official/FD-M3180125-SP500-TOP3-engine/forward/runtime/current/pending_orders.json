@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "branch": "SIDEWAYS_MA_CONFLICT",
+    "intent_type": "REDUCE",
+    "metadata": {
+      "no_auto_restore": true,
+      "origin_branch": "SIDEWAYS_MA_CONFLICT",
+      "reduce_fraction": 0.5
+    },
+    "order_id": "7f8148381ff231a6ad88be5b60d100f47480f2ef55fef819527dd80f447da739",
+    "quantity_delta": -82.52086595676613,
+    "reason": "sideways_stock_rule_reduce",
+    "sequence": 1,
+    "side": "SELL",
+    "signal_date": "2026-12-09",
+    "status": "PENDING",
+    "symbol": "EPAM",
+    "target_quantity": null
+  }
+]
