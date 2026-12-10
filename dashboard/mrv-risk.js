@@ -81,11 +81,22 @@
       const snapshots=await Promise.all(years.map(y=>scheduleYear(y).catch(()=>({events:[],warn:true,missing:true,note:y+' 年日历不可用，该年度的发布日及其后续交易日可能遗漏。'}))));
       if(seq!==outlookSeq)return;
       const rows=rows14(win,snapshots.flatMap(s=>s.events),session);
-      const notes=snapshots.map(s=>'<p class="'+(s.warn?'mrv-warning':'mrv-muted')+'">'+esc(s.note)+'</p>').join('');
-      const table=rows.length?'<div class="mrv-table"><table><thead><tr><th>美东日期</th><th>重要事件 / 观察原因</th></tr></thead><tbody>'+rows.map(([d,items])=>'<tr><td>'+d+'（周'+'日一二三四五六'[weekday(d)]+'）</td><td>'+[...items].map(esc).join('<br>')+'</td></tr>').join('')+'</tbody></table></div>':
+      const notes=snapshots.map(s=>'<span>'+esc(s.note)+'</span>').join(' ');
+      const warn=snapshots.some(s=>s.warn);
+      const notice='<p class="'+(warn?'mrv-warning j4-notice':'mrv-muted')+'">'+notes+(snapshots.some(s=>s.warn&&!s.missing)?' 近期改期可能尚未纳入。':'')+'</p>';
+      // Split only the text cells produced by rows14; do not rederive any event dates.
+      const table=rows.length?'<div class="mrv-table"><table><thead><tr><th scope="col">美东日期</th><th scope="col">当天发布</th><th scope="col">发布后首个交易日</th></tr></thead><tbody>'+rows.map(([d,items])=>{
+        const released=[],following=[];
+        for(const item of items){
+          const [label,kind]=item.split(' · ');
+          if(kind.startsWith('发布后首个交易日'))following.push(esc(label+kind.slice('发布后首个交易日'.length)));
+          else released.push(esc(label+kind.slice('发布日'.length)));
+        }
+        return '<tr><th scope="row">'+esc(d.slice(5).replace('-','/'))+'（周'+'日一二三四五六'[weekday(d)]+'）'+(d===start?'<small class="j4-today">今天</small>':'')+'</th><td>'+(released.join('<br>')||'—')+'</td><td>'+(following.join('<br>')||'—')+'</td></tr>';
+      }).join('')+'</tbody></table></div>':
         '<p>'+ (snapshots.some(s=>s.missing)?'日历覆盖不完整，无法确认此期间是否有事件。':'现用日历未列出这三类发布日或其后首个交易日。')+'</p>';
-      paint14(lead+table+notes);
-    }catch(e){if(seq===outlookSeq)paint14(lead+'<p class="mrv-warning">两周展望暂不可用（'+esc(e.message)+'），请点“刷新风险”重试。</p>');}
+      paint14(lead+notice+table);
+    }catch(e){if(seq===outlookSeq)paint14(lead+'<p class="mrv-warning">两周展望暂不可用（'+esc(e.message)+'），请点“刷新显示”重试。</p>');}
   }
   function render(data) {
     if(!current || !current.isConnected)return;
@@ -104,17 +115,34 @@
     const next=annual?.years?.[String(annual.next_year)];
     const annualLabel=next?.available?(next.pending_changes?'已备妥，发现变更待复核':'已备妥'):next?.review_status==='FAILED'?'尚未备妥，获取或验证未通过':'等待首次检查';
     const grade=p && names[p.final_grade] ? p.final_grade : null;
-    current.innerHTML=`<div class="mrv-heading"><div><span class="mrv-eyebrow">MRV · J4 · 下一交易日市场风险</span><h2>市场风险观察 · J4</h2></div><button type="button" class="mrv-refresh">刷新风险</button></div>
-      <p class="mrv-status ${blocked||stale?'mrv-warning':''}" role="status">${esc(state)}${blocked?' · '+esc(error||s?.error||'尚无有效输出'):''}</p>
+    const dateLabel=d=>esc(d)+'（周'+'日一二三四五六'[weekday(d)]+'，美东）';
+    const same=p && p.model_grade===p.final_grade;
+    const events=p?.events||[];
+    const up=p && !same && events.length>0 && grade==='severe';
+    const trigger=events.map(([date,code,kind])=>esc((evNames[code]||code)+' · '+kind+(kind==='发布日'?'':'（'+date+' 发布）'))).join('；');
+    const openIds=[...current.querySelectorAll('details[open][data-key]')].map(d=>d.dataset.key);
+    const heading=p?(blocked||stale||ended?'上次留存预警':'最终预警'):'最终预警';
+    const normal=same?'与 J4 原始预警一致':up?'事件日历上调':'以留存结果为准';
+    const badge=blocked||stale||ended?'mrv-warning':'mrv-status';
+    current.innerHTML=`<div class="mrv-heading"><h2>市场风险观察 · J4</h2><button type="button" class="mrv-refresh">刷新显示</button></div>
+      <div class="j4-hero">
+        ${p?`<p class="j4-date">目标交易日 · ${dateLabel(p.target_date)}</p>
+        <div class="j4-verdict"><div><span class="mrv-muted">${heading}</span><strong class="mrv-grade mrv-${esc(grade)}">${esc(names[grade]||'不可用')}</strong></div>
+        <div class="j4-companion"><span>J4 原始预警：<b>${esc(names[p.model_grade])}</b></span><span class="j4-tag">${normal}</span></div></div>
+        <p class="j4-reason">${events.length?'事件依据：'+trigger+'。':(calendarOverdue||localCalendar?.pending_changes?'现用日历未列出目标日事件窗口；改期情况仍待确认。':'现用日历未列出目标日事件窗口。')}</p>`:'<p>尚未生成有效风险预测。请检查每日运行证据。</p>'}
+        <p role="status" class="mrv-muted">${p?'依据 '+esc(p.feature_date)+' 收盘数据 · ':''}<span class="${badge}">${esc(state)}${blocked?' · '+esc(error||s?.error||'尚无有效输出'):''}</span></p>
+      </div>
+      <section class="j4-outlook" data-mrv-outlook aria-label="未来两周重要数据与事件">${outlookHTML}</section>
+      <footer class="j4-audit"><p class="mrv-muted">观察模型；历史验证未达全部目标。报轻度仍可能发生中度下跌。三档概率尚未校准。</p>
+      ${p?`<details data-key="method"><summary>计算口径与来源</summary><dl><dt>非轻度分数 / 轻度门槛</dt><dd>${esc(p.score_nonmild.toFixed(6))} / ${esc(p.thresholds[0].toFixed(6))}</dd><dt>严重分数 / 严重门槛</dt><dd>${esc(p.score_severe.toFixed(6))} / ${esc(p.thresholds[1].toFixed(6))}。先判严重（严格大于），否则非轻度分数不超过轻度门槛则报轻度，其余报中度。分数不是概率。</dd><dt>留存时间（UTC）</dt><dd>${esc(p.generated_utc)}${p.is_revision?' · 修订版，首次记录保留':''}</dd><dt>风险定义</dt><dd>D=max(0,1−T+1盘中最低价/T收盘价)。严重 D&gt;2.5%；中度 1.2%&lt;D≤2.5%；轻度 D≤1.2%。</dd><dt>数据</dt><dd>SPX 日线与 CBOE VIX 收盘值；BLS、Fed 发布日历。仅 T 收盘及以前价格，无盘前输入。</dd></dl></details>`:''}
+      <details data-key="calendar"><summary>日历状态与来源</summary>
       ${localCalendar?`<p class="${calendarOverdue||localCalendar.pending_changes?'mrv-warning':'mrv-muted'}">事件日历：本地核实版，每14天复核。上次核实 ${esc(localCalendar.verified_utc?.slice(0,10))}；下次复核 ${esc(localCalendar.review_due_utc?.slice(0,10))}；覆盖至 ${esc(localCalendar.coverage_end)}。${localCalendar.pending_changes?' 检测到日期变更，等待核实；暂沿用原日历。':calendarOverdue?' 复核逾期，暂沿用原日历；近期改期可能尚未纳入。':''}</p>`:cacheNames.length?`<p class="mrv-warning">此记录使用旧版事件日历缓存，请等待新版每日运行。</p>`:''}
       ${annual?.preparation_enabled?`<p class="${next?.available&&!next?.pending_changes?'mrv-muted':'mrv-warning'}">跨年准备：${esc(annual.next_year)} 年事件日历${esc(annualLabel)}。每14天检查。${next?.next_attempt_utc?'下次尝试 '+esc(next.next_attempt_utc.slice(0,10))+'。':''}${next?.error?'原因：'+esc(next.error):''}</p>`:''}
-      ${p?`<div class="mrv-main"><div><span class="mrv-muted">${blocked||stale?'上次记录':'T+1 风险预警'} · ${esc(p.target_date)}</span><div class="mrv-grade mrv-${esc(grade)}">${esc(names[grade]||'不可用')}</div><span class="mrv-muted">依据 T=${esc(p.feature_date)} 收盘数据</span></div><div><span class="mrv-muted">J4 原始预警</span><strong> ${esc(names[p.model_grade])}</strong></div></div>
-      <p>${p.events?.length?'日历上调：'+esc(p.events.map(e=>e[1]+' '+e[0]+'（'+e[2]+'）').join(' / '))+'，最终按严重观察。':(calendarOverdue||localCalendar?.pending_changes?'现用日历未列出发布日或其下一交易日；复核逾期或变更待确认。':'目标日不在已核实的 CPI、非农、FOMC 发布日及其下一交易日窗口。')}</p>
-      <p class="mrv-muted">观察模型；历史验证未达全部目标。报轻度仍可能发生中度下跌。三档概率尚未校准。</p>
-      <details><summary>计算口径与来源</summary><dl><dt>非轻度分数 / 轻度门槛</dt><dd>${esc(p.score_nonmild.toFixed(6))} / ${esc(p.thresholds[0].toFixed(6))}</dd><dt>严重分数 / 严重门槛</dt><dd>${esc(p.score_severe.toFixed(6))} / ${esc(p.thresholds[1].toFixed(6))}。先判严重（严格大于），否则非轻度分数不超过轻度门槛则报轻度，其余报中度。分数不是概率。</dd><dt>留存时间（UTC）</dt><dd>${esc(p.generated_utc)}${p.is_revision?' · 修订版，首次记录保留':''}</dd><dt>风险定义</dt><dd>D=max(0,1−T+1盘中最低价/T收盘价)。严重 D&gt;2.5%；中度 1.2%&lt;D≤2.5%；轻度 D≤1.2%。</dd><dt>事件日历核验</dt><dd>${esc(JSON.stringify(health))}</dd><dt>数据</dt><dd>SPX 日线与 CBOE VIX 收盘值；BLS、Fed 发布日历。仅 T 收盘及以前价格，无盘前输入。</dd></dl></details>`:'<p>尚未生成有效风险预测。请检查每日运行证据。</p>'}
-      <section data-mrv-outlook aria-label="未来两周重要数据与事件">${outlookHTML}</section>
+      <dl><dt>预警记录的日历核验</dt><dd>${esc(JSON.stringify(health))}</dd></dl></details>
+      <details data-key="history"><summary>J4 最近首次留存记录</summary><div class="mrv-table"><table><thead><tr><th>目标日</th><th>预警</th><th>实际</th><th>记录性质</th></tr></thead><tbody>${(Array.isArray(h)?h:[]).slice(-20).reverse().map(r=>`<tr><td>${esc(r.target_date)}</td><td>${esc(names[r.final_grade])}</td><td>${esc(r.actual?names[r.actual.class]:'待成熟')}</td><td>${r.evidence_class==='BEFORE_TARGET_OPEN'?'开盘前留存':'事后补算'}</td></tr>`).join('')}</tbody></table></div></details>
       <p><a class="mrv-muted" href="${esc(new URL('history.json',endpoint).href)}">查看 LINEAR4 历史记录（旧口径）</a></p>
-      <details><summary>J4 最近首次留存记录</summary><div class="mrv-table"><table><thead><tr><th>目标日</th><th>预警</th><th>实际</th><th>记录性质</th></tr></thead><tbody>${(Array.isArray(h)?h:[]).slice(-20).reverse().map(r=>`<tr><td>${esc(r.target_date)}</td><td>${esc(names[r.final_grade])}</td><td>${esc(r.actual?names[r.actual.class]:'待成熟')}</td><td>${r.evidence_class==='BEFORE_TARGET_OPEN'?'开盘前留存':'事后补算'}</td></tr>`).join('')}</tbody></table></div></details>`;
+      </footer>`;
+    for(const d of current.querySelectorAll('details[data-key]'))d.open=openIds.includes(d.dataset.key);
     current.querySelector('button').addEventListener('click',load);
   }
   async function load() {
@@ -132,6 +160,25 @@
     grid.insertAdjacentElement('afterend',current);current.textContent='正在加载 MRV 风险预测…';
     if(cached)render(cached);else load();
   }
+  const style=document.createElement('style');
+  style.textContent=`
+    #mrv-market-risk .j4-hero{margin:12px 0 18px}
+    #mrv-market-risk .j4-hero p,#mrv-market-risk .j4-outlook p{margin:5px 0;line-height:1.5}
+    #mrv-market-risk .j4-date{font-weight:600}
+    #mrv-market-risk .j4-verdict,#mrv-market-risk .j4-verdict>div{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px}
+    #mrv-market-risk .j4-verdict{justify-content:flex-start;gap:8px 22px;margin:3px 0}
+    #mrv-market-risk .j4-verdict .mrv-grade{line-height:1.2;margin:0}
+    #mrv-market-risk .j4-tag,#mrv-market-risk .j4-today{display:inline-block;font-size:12px;padding:2px 7px;border-radius:6px;background:#373a33;color:#e4e6dc}
+    #mrv-market-risk .j4-today{margin-left:4px;color:#b2ddcf}
+    #mrv-market-risk .j4-outlook{padding:16px 0;border-block:1px solid #41433b}
+    #mrv-market-risk .j4-outlook h3{margin:0}
+    #mrv-market-risk .j4-outlook .j4-notice{padding-left:8px;border-left:2px solid currentColor;margin-top:8px}
+    #mrv-market-risk .j4-outlook th,#mrv-market-risk .j4-outlook td{vertical-align:top}
+    #mrv-market-risk .j4-audit{margin-top:12px}
+    #mrv-market-risk .j4-audit details{margin-top:8px;padding-top:8px}
+    @media(max-width:600px){#mrv-market-risk .j4-outlook th,#mrv-market-risk .j4-outlook td{padding:7px 4px}#mrv-market-risk .mrv-refresh{white-space:nowrap}}
+  `;
+  document.head.append(style);
   new MutationObserver(mount).observe(document.body,{subtree:true,childList:true});mount();
   setInterval(()=>{refresh14();if(cached)render(cached);},60000);
 })();
