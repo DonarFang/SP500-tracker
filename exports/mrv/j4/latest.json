@@ -2,7 +2,7 @@
   "bundle_id": "af3c8b0bf1e761f239f9918b74be4cf78b9682f496c0470eb9747eb19b28ac87",
   "calendar_health": {
     "ANNUAL_PREPARATION": {
-      "checked_utc": "2026-12-09T07:39:56.654662+00:00",
+      "checked_utc": "2026-12-10T10:54:45.641074+00:00",
       "current_year": 2026,
       "next_year": 2027,
       "preparation_enabled": true,
@@ -43,31 +43,35 @@
       "year": 2026
     }
   },
-  "data_ready_utc": "2026-12-09T23:00:00+00:00",
+  "data_ready_utc": "2026-12-10T23:00:00+00:00",
   "event_calendar_sha256": "20c3aa0b9fe4673d7228f145b1ca66dba0691c7cd0264a1015ef0c2998157906",
   "events": [
     [
       "2026-12-09",
       "FOMC",
+      "发布后首个交易日"
+    ],
+    [
+      "2026-12-10",
+      "CPI",
       "发布日"
     ]
   ],
   "evidence_class": "BEFORE_TARGET_OPEN",
-  "feature_date": "2026-12-08",
+  "feature_date": "2026-12-09",
   "final_grade": "severe",
-  "generated_utc": "2026-12-09T07:39:57.311778+00:00",
-  "input_hash": "c37b7275edd574e05a8dc4683ea5170bcb6a413be164188b4ca603f5b0f65149",
+  "generated_utc": "2026-12-10T10:54:46.549241+00:00",
+  "input_hash": "ef298adb7462fa465f4cd3682f6832059fd79abe0bd81153d275a7d693c87288",
   "is_revision": false,
   "model": "J4_joint",
   "model_grade": "light",
-  "prediction_id": "e3b7056a1e5f0e6d89c095a3ecdcc747906ffe6f9588843942cc2820b1fd5e0b",
-  "previous_close": 7257.080078125,
+  "prediction_id": "c44bacf16580fe1ac8be2769e647df2a39ab41f8fd0cfe6a57cd1bf5084eeb57",
+  "previous_close": 7258.06982421875,
   "probabilities": null,
   "probability_status": "NOT_CALIBRATED",
-  "score_nonmild": 0.29435307890854,
-  "score_severe": 0.03850908600505463,
+  "score_nonmild": 0.32360682953158876,
+  "score_severe": 0.022589583945060752,
   "source_sessions": [
-    "2026-11-02",
     "2026-11-03",
     "2026-11-04",
     "2026-11-05",
@@ -92,24 +96,25 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "sources": {
     "SPX": {
       "raw": "SPX.gz",
-      "retrieved_utc": "2026-12-09T07:39:56.790531+00:00",
-      "sha256": "891ca142aa44264622c8437ebce20001ceb1830c68fe323633e0682cd35daec9",
+      "retrieved_utc": "2026-12-10T10:54:46.058194+00:00",
+      "sha256": "98a01f8378edfa2e2af4784d45b9db3001fb9028ce8fc2341ee6f290c9e1b032",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1y&interval=1d&includePrePost=false"
     },
     "VIX": {
       "raw": "VIX.gz",
-      "retrieved_utc": "2026-12-09T07:39:57.227726+00:00",
-      "sha256": "9964b6b479d512a4d149fa96962e0f1f23b30bafe40833e965afe89c6c7737c7",
+      "retrieved_utc": "2026-12-10T10:54:46.435451+00:00",
+      "sha256": "463b7ccff0ecf898643dcf373bdeb6322a317b1f4411c43e4ac72e964af9c501",
       "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
     }
   },
-  "target_close_utc": "2026-12-09T21:00:00+00:00",
-  "target_date": "2026-12-09",
+  "target_close_utc": "2026-12-10T21:00:00+00:00",
+  "target_date": "2026-12-10",
   "thresholds": [
     0.44217573607205674,
     0.10410867628915446
