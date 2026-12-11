@@ -243,7 +243,22 @@
     "target_date": "2026-12-09"
   },
   {
-    "actual": null,
+    "actual": {
+      "class": "severe",
+      "date": "2026-12-10",
+      "loss": 0.030228408882435345,
+      "model": "J4_joint",
+      "prediction_id": "c44bacf16580fe1ac8be2769e647df2a39ab41f8fd0cfe6a57cd1bf5084eeb57",
+      "previous_close": 7258.06982421875,
+      "recorded_utc": "2026-12-11T08:58:57.095436+00:00",
+      "source": {
+        "raw": "SPX.gz",
+        "retrieved_utc": "2026-12-11T08:58:56.510598+00:00",
+        "sha256": "27788022fa35c6019b2d118e0812163521f0bd775f27fd2560d881c2ca4eecde",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1y&interval=1d&includePrePost=false"
+      },
+      "target_low": 7038.669921875
+    },
     "events": [
       [
         "2026-12-09",
@@ -262,5 +277,21 @@
     "model_grade": "light",
     "prediction_id": "c44bacf16580fe1ac8be2769e647df2a39ab41f8fd0cfe6a57cd1bf5084eeb57",
     "target_date": "2026-12-10"
+  },
+  {
+    "actual": null,
+    "events": [
+      [
+        "2026-12-10",
+        "CPI",
+        "发布后首个交易日"
+      ]
+    ],
+    "evidence_class": "BEFORE_TARGET_OPEN",
+    "final_grade": "severe",
+    "model": "J4_joint",
+    "model_grade": "light",
+    "prediction_id": "bc2715ed9442f8bfcbead1cf62d6b9dd793e83e46c6ecca0617773322039aa43",
+    "target_date": "2026-12-11"
   }
 ]
