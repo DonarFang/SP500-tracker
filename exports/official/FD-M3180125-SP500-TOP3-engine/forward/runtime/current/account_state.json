@@ -1,8 +1,8 @@
 {
-  "cash": 190594.09623864657,
-  "date": "2026-12-09",
+  "cash": 203465.19546986636,
+  "date": "2026-12-10",
   "metadata": {
-    "last_execution_date": "2026-12-09",
+    "last_execution_date": "2026-12-10",
     "sim_end_liquidation_replayed": false,
     "sim_end_performed": false,
     "source": "AE_STEP1_CANONICAL_5Y_NORMAL_EOD",
@@ -14,9 +14,9 @@
     "EPAM": {
       "avg_cost": 164.974807998,
       "entry_date": "2026-11-24",
-      "last_price": 159.75,
-      "last_update_date": "2026-12-09",
-      "market_value": 26365.416673186777,
+      "last_price": 157.710007,
+      "last_update_date": "2026-12-10",
+      "market_value": 13014.366347687648,
       "metadata": {
         "candidate_top_n": 10,
         "capital_fraction_of_tradable_cash": 0.3,
@@ -45,24 +45,28 @@
         "entry_subclass": "MA_CONFLICT",
         "entry_type": "E1R_SIDEWAYS_MA_CONFLICT",
         "fill_id": "3178401f187495b822ad4ec883a15d057586e423d098690681912c89ad569fa6",
+        "last_fill_id": "1c1d842cd087fbb492b362b3fc2a180e1b18138583e5fccebe37bf68680200d3",
+        "last_order_id": "7f8148381ff231a6ad88be5b60d100f47480f2ef55fef819527dd80f447da739",
         "order_id": "c317ca98e977301025cd3495a5bdd9d28536be05b5b779eb5ab9729bb45a2ab9",
         "origin_branch": "SIDEWAYS_MA_CONFLICT",
-        "remaining_cost_basis": 27227.72803409237,
+        "realized_cost_basis": 13613.864017046186,
+        "realized_pnl": -742.7647858263931,
+        "remaining_cost_basis": 13613.864017046186,
         "sideways_entry_rank": 1,
         "sideways_entry_score": 120.36648152100926,
-        "size_units": 1.0,
+        "size_units": 0.5,
         "target_fraction_of_tradable_cash": 0.1
       },
-      "quantity": 165.04173191353226,
+      "quantity": 82.52086595676613,
       "symbol": "EPAM",
-      "unrealized_pnl": -862.3113609055933
+      "unrealized_pnl": -599.4976693585387
     },
     "IDXX": {
       "avg_cost": 714.093385005,
       "entry_date": "2026-11-24",
-      "last_price": 719.469971,
-      "last_update_date": "2026-12-09",
-      "market_value": 27432.732343469565,
+      "last_price": 707.590027,
+      "last_update_date": "2026-12-10",
+      "market_value": 26979.76093792996,
       "metadata": {
         "candidate_top_n": 10,
         "capital_fraction_of_tradable_cash": 0.3,
@@ -101,14 +105,14 @@
       },
       "quantity": 38.129085923267205,
       "symbol": "IDXX",
-      "unrealized_pnl": 205.00430937719116
+      "unrealized_pnl": -247.96709616241242
     },
     "TFX": {
       "avg_cost": 168.61844699699998,
       "entry_date": "2026-11-24",
-      "last_price": 167.899994,
-      "last_update_date": "2026-12-09",
-      "market_value": 27111.715562408637,
+      "last_price": 163.509995,
+      "last_update_date": "2026-12-10",
+      "market_value": 26402.838799689645,
       "metadata": {
         "candidate_top_n": 10,
         "capital_fraction_of_tradable_cash": 0.3,
@@ -147,9 +151,9 @@
       },
       "quantity": 161.47538136546115,
       "symbol": "TFX",
-      "unrealized_pnl": -116.01247168373122
+      "unrealized_pnl": -824.8892344027225
     }
   },
-  "positions_value": 80909.86457906498,
-  "total_equity": 271503.96081771154
+  "positions_value": 66396.96608530726,
+  "total_equity": 269862.16155517363
 }
