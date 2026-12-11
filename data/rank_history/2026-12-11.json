@@ -338,10 +338,10 @@
   {
     "symbol": "LMT",
     "rank": 43,
-    "leader_score": 86.06,
+    "leader_score": 85.98,
     "momentum_score": 80.1,
     "trend_health": 95.0,
-    "rs_score": 85.7
+    "rs_score": 85.5
   },
   {
     "symbol": "EPAM",
@@ -648,8 +648,16 @@
     "rs_score": 82.1
   },
   {
-    "symbol": "AJG",
+    "symbol": "CAH",
     "rank": 82,
+    "leader_score": 81.75,
+    "momentum_score": 78.5,
+    "trend_health": 80.0,
+    "rs_score": 85.7
+  },
+  {
+    "symbol": "AJG",
+    "rank": 83,
     "leader_score": 81.73,
     "momentum_score": 76.7,
     "trend_health": 85.0,
@@ -657,7 +665,7 @@
   },
   {
     "symbol": "MTD",
-    "rank": 83,
+    "rank": 84,
     "leader_score": 81.7,
     "momentum_score": 78.6,
     "trend_health": 67.8,
@@ -665,19 +673,11 @@
   },
   {
     "symbol": "HD",
-    "rank": 84,
+    "rank": 85,
     "leader_score": 81.69,
     "momentum_score": 77.5,
     "trend_health": 85.0,
     "rs_score": 83.3
-  },
-  {
-    "symbol": "CAH",
-    "rank": 85,
-    "leader_score": 81.66,
-    "momentum_score": 78.7,
-    "trend_health": 80.0,
-    "rs_score": 85.3
   },
   {
     "symbol": "GWW",
@@ -688,20 +688,20 @@
     "rs_score": 82.9
   },
   {
-    "symbol": "VMC",
-    "rank": 87,
-    "leader_score": 81.53,
-    "momentum_score": 78.1,
-    "trend_health": 80.0,
-    "rs_score": 85.5
-  },
-  {
     "symbol": "GEHC",
-    "rank": 88,
+    "rank": 87,
     "leader_score": 81.47,
     "momentum_score": 73.0,
     "trend_health": 72.5,
     "rs_score": 94.5
+  },
+  {
+    "symbol": "VMC",
+    "rank": 88,
+    "leader_score": 81.45,
+    "momentum_score": 78.1,
+    "trend_health": 80.0,
+    "rs_score": 85.3
   },
   {
     "symbol": "PAYC",
