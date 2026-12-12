@@ -1,0 +1,39 @@
+{
+  "actual_cash": "4165.80",
+  "calculated_cash": "94165.80",
+  "cash_difference": "-90000.00",
+  "positions": {
+    "EPAM": {
+      "average_cost": "163.20",
+      "cost_basis": "2937.60",
+      "last_price": "155.080002",
+      "market_value": "2791.440036",
+      "position_source": "USER_CONFIRMED_TRANSACTION_LEDGER",
+      "shares": "18",
+      "unrealized_pnl": "-146.159964"
+    },
+    "IDXX": {
+      "average_cost": "698.40",
+      "cost_basis": "1396.800",
+      "last_price": "710.580017",
+      "market_value": "1421.1600340",
+      "position_source": "USER_CONFIRMED_TRANSACTION_LEDGER",
+      "shares": "2.0",
+      "unrealized_pnl": "24.3600340"
+    },
+    "ZS": {
+      "average_cost": "283",
+      "cost_basis": "566.0",
+      "last_price": "257.980011",
+      "market_value": "515.9600220",
+      "position_source": "USER_CONFIRMED_TRANSACTION_LEDGER",
+      "shares": "2.0",
+      "unrealized_pnl": "-50.0399780"
+    }
+  },
+  "positions_value": "4728.5600920",
+  "realized_pnl": "-933.800",
+  "total_equity": "8894.3600920",
+  "trading_pnl": "-1105.6399080",
+  "unrealized_pnl": "-171.8399080"
+}

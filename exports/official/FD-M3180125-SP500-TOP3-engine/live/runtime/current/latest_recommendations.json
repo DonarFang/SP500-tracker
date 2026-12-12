@@ -1,7 +1,7 @@
 {
   "automatic_execution": false,
   "effective_signal_date": "2026-10-07",
-  "expected_execution_date": "2026-12-11",
+  "expected_execution_date": "2026-12-14",
   "lss07": {
     "changed_symbols": [],
     "effective_signal_date": "2026-10-07",
@@ -9,20 +9,13 @@
       {
         "entry_date": "2026-11-24",
         "observation": {
-          "close": 157.710007,
-          "previous_close": 159.75,
-          "rank": 94,
+          "close": 155.080002,
+          "previous_close": 157.710007,
+          "rank": 107,
           "rank_fraction_definition": "(rank-1)/(N-1)",
-          "rank_slope": 0.04451003541912632,
+          "rank_slope": 0.03919716646989375,
           "ready": true,
           "samples": [
-            {
-              "date": "2026-12-03",
-              "rank": 17,
-              "rank_fraction": 0.03305785123966942,
-              "score": 88.88,
-              "universe_count": 485
-            },
             {
               "date": "2026-12-04",
               "rank": 20,
@@ -57,35 +50,35 @@
               "rank_fraction": 0.1921487603305785,
               "score": 67.03,
               "universe_count": 485
+            },
+            {
+              "date": "2026-12-11",
+              "rank": 107,
+              "rank_fraction": 0.2190082644628099,
+              "score": 65.12,
+              "universe_count": 485
             }
           ],
-          "score": 67.03,
-          "score_slope": -5.016857142857142,
+          "score": 65.12,
+          "score_slope": -5.2231428571428555,
           "tie_order": "SYMBOL_ASCENDING",
           "universe_policy": "CURRENT_TRACK_SNAPSHOT"
         },
         "reason": "NO_TRIGGER",
         "remaining_quantity": 18.0,
-        "signal_date": "2026-12-10",
+        "signal_date": "2026-12-11",
         "symbol": "EPAM"
       },
       {
         "entry_date": "2026-11-24",
         "observation": {
-          "close": 707.590027,
-          "previous_close": 719.469971,
-          "rank": 35,
+          "close": 710.580017,
+          "previous_close": 707.590027,
+          "rank": 33,
           "rank_fraction_definition": "(rank-1)/(N-1)",
-          "rank_slope": -0.004309327036599763,
+          "rank_slope": 0.00023612750885478238,
           "ready": true,
           "samples": [
-            {
-              "date": "2026-12-03",
-              "rank": 46,
-              "rank_fraction": 0.09297520661157024,
-              "score": 83.94,
-              "universe_count": 485
-            },
             {
               "date": "2026-12-04",
               "rank": 27,
@@ -120,35 +113,35 @@
               "rank_fraction": 0.07024793388429752,
               "score": 78.53,
               "universe_count": 485
+            },
+            {
+              "date": "2026-12-11",
+              "rank": 33,
+              "rank_fraction": 0.06611570247933884,
+              "score": 77.94,
+              "universe_count": 485
             }
           ],
-          "score": 78.53,
-          "score_slope": -1.0734285714285705,
+          "score": 77.94,
+          "score_slope": -1.8957142857142855,
           "tie_order": "SYMBOL_ASCENDING",
           "universe_policy": "CURRENT_TRACK_SNAPSHOT"
         },
         "reason": "NO_TRIGGER",
         "remaining_quantity": 2.0,
-        "signal_date": "2026-12-10",
+        "signal_date": "2026-12-11",
         "symbol": "IDXX"
       },
       {
         "entry_date": "2026-12-07",
         "observation": {
-          "close": 262.329987,
-          "previous_close": 275.070007,
-          "rank": 55,
+          "close": 257.980011,
+          "previous_close": 262.329987,
+          "rank": 96,
           "rank_fraction_definition": "(rank-1)/(N-1)",
-          "rank_slope": 0.03270365997638725,
+          "rank_slope": 0.04114521841794569,
           "ready": true,
           "samples": [
-            {
-              "date": "2026-12-03",
-              "rank": 1,
-              "rank_fraction": 0.0,
-              "score": 94.92,
-              "universe_count": 485
-            },
             {
               "date": "2026-12-04",
               "rank": 1,
@@ -183,16 +176,23 @@
               "rank_fraction": 0.1115702479338843,
               "score": 72.24,
               "universe_count": 485
+            },
+            {
+              "date": "2026-12-11",
+              "rank": 96,
+              "rank_fraction": 0.1962809917355372,
+              "score": 66.12,
+              "universe_count": 485
             }
           ],
-          "score": 72.24,
-          "score_slope": -5.077714285714286,
+          "score": 66.12,
+          "score_slope": -6.220571428571428,
           "tie_order": "SYMBOL_ASCENDING",
           "universe_policy": "CURRENT_TRACK_SNAPSHOT"
         },
         "reason": "NO_TRIGGER",
-        "remaining_quantity": 5.0,
-        "signal_date": "2026-12-10",
+        "remaining_quantity": 2.0,
+        "signal_date": "2026-12-11",
         "symbol": "ZS"
       }
     ],
@@ -217,9 +217,9 @@
       "action": "REDUCE",
       "reason": "sideways_stock_rule_reduce",
       "symbol": "ZS",
-      "target_shares": "2.5"
+      "target_shares": "1.0"
     }
   ],
-  "signal_date": "2026-12-10",
+  "signal_date": "2026-12-11",
   "strategy_version": "LSS07-SP500-FROZEN-1.0"
 }
