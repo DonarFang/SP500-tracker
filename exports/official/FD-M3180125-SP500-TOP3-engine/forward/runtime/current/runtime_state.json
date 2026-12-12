@@ -1,9 +1,9 @@
 {
   "account": {
-    "cash": 203465.19546986636,
-    "date": "2026-12-10",
+    "cash": 223077.00602836983,
+    "date": "2026-12-11",
     "metadata": {
-      "last_execution_date": "2026-12-10",
+      "last_execution_date": "2026-12-11",
       "sim_end_liquidation_replayed": false,
       "sim_end_performed": false,
       "source": "AE_STEP1_CANONICAL_5Y_NORMAL_EOD",
@@ -15,9 +15,9 @@
       "EPAM": {
         "avg_cost": 164.974807998,
         "entry_date": "2026-11-24",
-        "last_price": 157.710007,
-        "last_update_date": "2026-12-10",
-        "market_value": 13014.366347687648,
+        "last_price": 155.080002,
+        "last_update_date": "2026-12-11",
+        "market_value": 6398.668028808512,
         "metadata": {
           "candidate_top_n": 10,
           "capital_fraction_of_tradable_cash": 0.3,
@@ -46,28 +46,28 @@
           "entry_subclass": "MA_CONFLICT",
           "entry_type": "E1R_SIDEWAYS_MA_CONFLICT",
           "fill_id": "3178401f187495b822ad4ec883a15d057586e423d098690681912c89ad569fa6",
-          "last_fill_id": "1c1d842cd087fbb492b362b3fc2a180e1b18138583e5fccebe37bf68680200d3",
-          "last_order_id": "7f8148381ff231a6ad88be5b60d100f47480f2ef55fef819527dd80f447da739",
+          "last_fill_id": "5bd60db6e38a804bbdee2ccf6a86e47e65396fe08f525de5346c1f13c7f2b609",
+          "last_order_id": "e58917477020006daa1efa1c697b51de034c5a356dffc29f085a16a5433684a0",
           "order_id": "c317ca98e977301025cd3495a5bdd9d28536be05b5b779eb5ab9729bb45a2ab9",
           "origin_branch": "SIDEWAYS_MA_CONFLICT",
-          "realized_cost_basis": 13613.864017046186,
-          "realized_pnl": -742.7647858263931,
-          "remaining_cost_basis": 13613.864017046186,
+          "realized_cost_basis": 20420.796025569278,
+          "realized_pnl": -1238.2173002929842,
+          "remaining_cost_basis": 6806.932008523093,
           "sideways_entry_rank": 1,
           "sideways_entry_score": 120.36648152100926,
           "size_units": 0.5,
           "target_fraction_of_tradable_cash": 0.1
         },
-        "quantity": 82.52086595676613,
+        "quantity": 41.260432978383065,
         "symbol": "EPAM",
-        "unrealized_pnl": -599.4976693585387
+        "unrealized_pnl": -408.26397971458096
       },
       "IDXX": {
         "avg_cost": 714.093385005,
         "entry_date": "2026-11-24",
-        "last_price": 707.590027,
-        "last_update_date": "2026-12-10",
-        "market_value": 26979.76093792996,
+        "last_price": 710.580017,
+        "last_update_date": "2026-12-11",
+        "market_value": 27093.76652354967,
         "metadata": {
           "candidate_top_n": 10,
           "capital_fraction_of_tradable_cash": 0.3,
@@ -106,14 +106,14 @@
         },
         "quantity": 38.129085923267205,
         "symbol": "IDXX",
-        "unrealized_pnl": -247.96709616241242
+        "unrealized_pnl": -133.9615105427014
       },
       "TFX": {
         "avg_cost": 168.61844699699998,
         "entry_date": "2026-11-24",
-        "last_price": 163.509995,
-        "last_update_date": "2026-12-10",
-        "market_value": 26402.838799689645,
+        "last_price": 166.979996,
+        "last_update_date": "2026-12-11",
+        "market_value": 13481.579267251589,
         "metadata": {
           "candidate_top_n": 10,
           "capital_fraction_of_tradable_cash": 0.3,
@@ -142,21 +142,25 @@
           "entry_subclass": "MA_CONFLICT",
           "entry_type": "E1R_SIDEWAYS_MA_CONFLICT",
           "fill_id": "7865987308673ef61cc819e6d6f3d42f2bc8efc07bf19054f11162f96dc0de22",
+          "last_fill_id": "6d8686552a2c6dcadbd4c3587b120f86628607eef70c8baa8fabd25bcb61e703",
+          "last_order_id": "7167ddd4017ab3929cdde466057a11f510c60d542a66079dff60ba8e9c75adf8",
           "order_id": "92932d5bd7e362629f46081fd43f684ca2a6ab224380dfa74a67a9308d390107",
           "origin_branch": "SIDEWAYS_MA_CONFLICT",
-          "remaining_cost_basis": 27227.728034092368,
+          "realized_cost_basis": 13613.864017046184,
+          "realized_pnl": -313.5329525992131,
+          "remaining_cost_basis": 13613.864017046184,
           "sideways_entry_rank": 3,
           "sideways_entry_score": 100.81724290332515,
-          "size_units": 1.0,
+          "size_units": 0.5,
           "target_fraction_of_tradable_cash": 0.1
         },
-        "quantity": 161.47538136546115,
+        "quantity": 80.73769068273057,
         "symbol": "TFX",
-        "unrealized_pnl": -824.8892344027225
+        "unrealized_pnl": -132.28474979459577
       }
     },
-    "positions_value": 66396.96608530726,
-    "total_equity": 269862.16155517363
+    "positions_value": 46974.013819609776,
+    "total_equity": 270051.0198479796
   },
   "closed_trades": [
     {
@@ -1141,12 +1145,19 @@
       "open_positions_count": 3,
       "positions_value": 66396.96608530726,
       "total_equity": 269862.16155517363
+    },
+    {
+      "cash": 223077.00602836983,
+      "date": "2026-12-11",
+      "open_positions_count": 3,
+      "positions_value": 46974.013819609776,
+      "total_equity": 270051.0198479796
     }
   ],
   "first_forward_market_date": "2026-06-17",
-  "last_committed_date": "2026-12-10",
+  "last_committed_date": "2026-12-11",
   "metadata": {
-    "last_commit_date": "2026-12-10",
+    "last_commit_date": "2026-12-11",
     "last_decision_source": "E1RCoreEngine.step",
     "seed_contract_sha256": "c0e022679963499320b7c80a169fee33a8615e19f45a88cfcae13e151f11dadf",
     "seed_semantics": "PRE_SIM_END_CONTINUOUS_ACCOUNT_STATE",
@@ -1165,32 +1176,14 @@
         "origin_branch": "SIDEWAYS_MA_CONFLICT",
         "reduce_fraction": 0.5
       },
-      "order_id": "e58917477020006daa1efa1c697b51de034c5a356dffc29f085a16a5433684a0",
-      "quantity_delta": -41.260432978383065,
+      "order_id": "2bdf6861ca8c82ce58fa550268b3b54dc5ecf300eacbf1de81134c35200e09ab",
+      "quantity_delta": -20.630216489191533,
       "reason": "sideways_stock_rule_reduce",
       "sequence": 1,
       "side": "SELL",
-      "signal_date": "2026-12-10",
+      "signal_date": "2026-12-11",
       "status": "PENDING",
       "symbol": "EPAM",
-      "target_quantity": null
-    },
-    {
-      "branch": "SIDEWAYS_MA_CONFLICT",
-      "intent_type": "REDUCE",
-      "metadata": {
-        "no_auto_restore": true,
-        "origin_branch": "SIDEWAYS_MA_CONFLICT",
-        "reduce_fraction": 0.5
-      },
-      "order_id": "7167ddd4017ab3929cdde466057a11f510c60d542a66079dff60ba8e9c75adf8",
-      "quantity_delta": -80.73769068273057,
-      "reason": "sideways_stock_rule_reduce",
-      "sequence": 2,
-      "side": "SELL",
-      "signal_date": "2026-12-10",
-      "status": "PENDING",
-      "symbol": "TFX",
       "target_quantity": null
     }
   ],

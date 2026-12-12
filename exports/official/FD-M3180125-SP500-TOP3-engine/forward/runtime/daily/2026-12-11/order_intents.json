@@ -1,0 +1,45 @@
+[
+  {
+    "branch": "SIDEWAYS_MA_CONFLICT",
+    "date": "2026-12-11",
+    "intent_type": "REDUCE",
+    "metadata": {
+      "no_auto_restore": true,
+      "origin_branch": "SIDEWAYS_MA_CONFLICT",
+      "reduce_fraction": 0.5
+    },
+    "quantity_delta": -20.630216489191533,
+    "reason": "sideways_stock_rule_reduce",
+    "side": "SELL",
+    "symbol": "EPAM",
+    "target_quantity": null
+  },
+  {
+    "branch": "SIDEWAYS_MA_CONFLICT",
+    "date": "2026-12-11",
+    "intent_type": "HOLD",
+    "metadata": {
+      "origin_branch": "SIDEWAYS_MA_CONFLICT",
+      "sideways_add_disabled": false
+    },
+    "quantity_delta": 0.0,
+    "reason": "sideways_existing_position_hold",
+    "side": null,
+    "symbol": "IDXX",
+    "target_quantity": 38.129085923267205
+  },
+  {
+    "branch": "SIDEWAYS_MA_CONFLICT",
+    "date": "2026-12-11",
+    "intent_type": "HOLD",
+    "metadata": {
+      "origin_branch": "SIDEWAYS_MA_CONFLICT",
+      "sideways_add_disabled": false
+    },
+    "quantity_delta": 0.0,
+    "reason": "sideways_existing_position_hold",
+    "side": null,
+    "symbol": "TFX",
+    "target_quantity": 80.73769068273057
+  }
+]
