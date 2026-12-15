@@ -1,0 +1,27 @@
+{
+  "closed_trades": [],
+  "resolved_orders": [
+    {
+      "branch": "SIDEWAYS_MA_CONFLICT",
+      "execution_date": "2026-12-14",
+      "fill_id": "3df065033619d29376578d9bed11423eab7af61dffbb41eecaa6ad28280c1571",
+      "intent_type": "REDUCE",
+      "metadata": {
+        "no_auto_restore": true,
+        "origin_branch": "SIDEWAYS_MA_CONFLICT",
+        "reduce_fraction": 0.5
+      },
+      "order_id": "2bdf6861ca8c82ce58fa550268b3b54dc5ecf300eacbf1de81134c35200e09ab",
+      "quantity_delta": -20.630216489191533,
+      "reason": "sideways_stock_rule_reduce",
+      "sequence": 1,
+      "side": "SELL",
+      "signal_date": "2026-12-11",
+      "status": "FILLED",
+      "symbol": "EPAM",
+      "target_quantity": null
+    }
+  ],
+  "sim_end_performed": false,
+  "skipped_orders": []
+}

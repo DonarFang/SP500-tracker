@@ -7,14 +7,32 @@
       "origin_branch": "SIDEWAYS_MA_CONFLICT",
       "reduce_fraction": 0.5
     },
-    "order_id": "2bdf6861ca8c82ce58fa550268b3b54dc5ecf300eacbf1de81134c35200e09ab",
-    "quantity_delta": -20.630216489191533,
+    "order_id": "f2c01620b27bd10289d9b6b6e039a5c40fc69a646979daf6246e872f2c3efb29",
+    "quantity_delta": -10.315108244595766,
     "reason": "sideways_stock_rule_reduce",
     "sequence": 1,
     "side": "SELL",
-    "signal_date": "2026-12-11",
+    "signal_date": "2026-12-14",
     "status": "PENDING",
     "symbol": "EPAM",
+    "target_quantity": null
+  },
+  {
+    "branch": "SIDEWAYS_MA_CONFLICT",
+    "intent_type": "REDUCE",
+    "metadata": {
+      "no_auto_restore": true,
+      "origin_branch": "SIDEWAYS_MA_CONFLICT",
+      "reduce_fraction": 0.5
+    },
+    "order_id": "76074c655c2144254edf90ea38b625c55e0a216f44d0b197d312522044c02242",
+    "quantity_delta": -19.064542961633602,
+    "reason": "sideways_stock_rule_reduce",
+    "sequence": 2,
+    "side": "SELL",
+    "signal_date": "2026-12-14",
+    "status": "PENDING",
+    "symbol": "IDXX",
     "target_quantity": null
   }
 ]

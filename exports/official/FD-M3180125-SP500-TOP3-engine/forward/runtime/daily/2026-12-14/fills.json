@@ -1,0 +1,21 @@
+[
+  {
+    "date": "2026-12-14",
+    "gross_amount": 3134.7181957355438,
+    "metadata": {
+      "branch": "SIDEWAYS_MA_CONFLICT",
+      "engine_id": "FD-M3180125-SP500-TOP3-engine",
+      "fill_id": "3df065033619d29376578d9bed11423eab7af61dffbb41eecaa6ad28280c1571",
+      "intent_type": "REDUCE",
+      "order_id": "2bdf6861ca8c82ce58fa550268b3b54dc5ecf300eacbf1de81134c35200e09ab",
+      "signal_date": "2026-12-11",
+      "sim_end": false
+    },
+    "price": 151.947905994,
+    "quantity": 20.630216489191533,
+    "reason": "T1_REDUCE_EXECUTED",
+    "side": "SELL",
+    "status": "FILLED",
+    "symbol": "EPAM"
+  }
+]

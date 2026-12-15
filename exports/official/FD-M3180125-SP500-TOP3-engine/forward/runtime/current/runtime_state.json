@@ -1,9 +1,9 @@
 {
   "account": {
-    "cash": 223077.00602836983,
-    "date": "2026-12-11",
+    "cash": 226211.72422410536,
+    "date": "2026-12-14",
     "metadata": {
-      "last_execution_date": "2026-12-11",
+      "last_execution_date": "2026-12-14",
       "sim_end_liquidation_replayed": false,
       "sim_end_performed": false,
       "source": "AE_STEP1_CANONICAL_5Y_NORMAL_EOD",
@@ -15,9 +15,9 @@
       "EPAM": {
         "avg_cost": 164.974807998,
         "entry_date": "2026-11-24",
-        "last_price": 155.080002,
-        "last_update_date": "2026-12-11",
-        "market_value": 6398.668028808512,
+        "last_price": 152.380005,
+        "last_update_date": "2026-12-14",
+        "market_value": 3143.6324917740885,
         "metadata": {
           "candidate_top_n": 10,
           "capital_fraction_of_tradable_cash": 0.3,
@@ -46,28 +46,28 @@
           "entry_subclass": "MA_CONFLICT",
           "entry_type": "E1R_SIDEWAYS_MA_CONFLICT",
           "fill_id": "3178401f187495b822ad4ec883a15d057586e423d098690681912c89ad569fa6",
-          "last_fill_id": "5bd60db6e38a804bbdee2ccf6a86e47e65396fe08f525de5346c1f13c7f2b609",
-          "last_order_id": "e58917477020006daa1efa1c697b51de034c5a356dffc29f085a16a5433684a0",
+          "last_fill_id": "3df065033619d29376578d9bed11423eab7af61dffbb41eecaa6ad28280c1571",
+          "last_order_id": "2bdf6861ca8c82ce58fa550268b3b54dc5ecf300eacbf1de81134c35200e09ab",
           "order_id": "c317ca98e977301025cd3495a5bdd9d28536be05b5b779eb5ab9729bb45a2ab9",
           "origin_branch": "SIDEWAYS_MA_CONFLICT",
-          "realized_cost_basis": 20420.796025569278,
-          "realized_pnl": -1238.2173002929842,
-          "remaining_cost_basis": 6806.932008523093,
+          "realized_cost_basis": 23824.262029830825,
+          "realized_pnl": -1506.9651088189871,
+          "remaining_cost_basis": 3403.4660042615465,
           "sideways_entry_rank": 1,
           "sideways_entry_score": 120.36648152100926,
           "size_units": 0.5,
           "target_fraction_of_tradable_cash": 0.1
         },
-        "quantity": 41.260432978383065,
+        "quantity": 20.630216489191533,
         "symbol": "EPAM",
-        "unrealized_pnl": -408.26397971458096
+        "unrealized_pnl": -259.8335124874581
       },
       "IDXX": {
         "avg_cost": 714.093385005,
         "entry_date": "2026-11-24",
-        "last_price": 710.580017,
-        "last_update_date": "2026-12-11",
-        "market_value": 27093.76652354967,
+        "last_price": 692.530029,
+        "last_update_date": "2026-12-14",
+        "market_value": 26405.53698018373,
         "metadata": {
           "candidate_top_n": 10,
           "capital_fraction_of_tradable_cash": 0.3,
@@ -106,14 +106,14 @@
         },
         "quantity": 38.129085923267205,
         "symbol": "IDXX",
-        "unrealized_pnl": -133.9615105427014
+        "unrealized_pnl": -822.1910539086427
       },
       "TFX": {
         "avg_cost": 168.61844699699998,
         "entry_date": "2026-11-24",
-        "last_price": 166.979996,
-        "last_update_date": "2026-12-11",
-        "market_value": 13481.579267251589,
+        "last_price": 165.149994,
+        "last_update_date": "2026-12-14",
+        "market_value": 13333.82913182681,
         "metadata": {
           "candidate_top_n": 10,
           "capital_fraction_of_tradable_cash": 0.3,
@@ -156,11 +156,11 @@
         },
         "quantity": 80.73769068273057,
         "symbol": "TFX",
-        "unrealized_pnl": -132.28474979459577
+        "unrealized_pnl": -280.0348852193747
       }
     },
-    "positions_value": 46974.013819609776,
-    "total_equity": 270051.0198479796
+    "positions_value": 42882.998603784625,
+    "total_equity": 269094.72282788996
   },
   "closed_trades": [
     {
@@ -1152,12 +1152,19 @@
       "open_positions_count": 3,
       "positions_value": 46974.013819609776,
       "total_equity": 270051.0198479796
+    },
+    {
+      "cash": 226211.72422410536,
+      "date": "2026-12-14",
+      "open_positions_count": 3,
+      "positions_value": 42882.998603784625,
+      "total_equity": 269094.72282788996
     }
   ],
   "first_forward_market_date": "2026-06-17",
-  "last_committed_date": "2026-12-11",
+  "last_committed_date": "2026-12-14",
   "metadata": {
-    "last_commit_date": "2026-12-11",
+    "last_commit_date": "2026-12-14",
     "last_decision_source": "E1RCoreEngine.step",
     "seed_contract_sha256": "c0e022679963499320b7c80a169fee33a8615e19f45a88cfcae13e151f11dadf",
     "seed_semantics": "PRE_SIM_END_CONTINUOUS_ACCOUNT_STATE",
@@ -1176,14 +1183,32 @@
         "origin_branch": "SIDEWAYS_MA_CONFLICT",
         "reduce_fraction": 0.5
       },
-      "order_id": "2bdf6861ca8c82ce58fa550268b3b54dc5ecf300eacbf1de81134c35200e09ab",
-      "quantity_delta": -20.630216489191533,
+      "order_id": "f2c01620b27bd10289d9b6b6e039a5c40fc69a646979daf6246e872f2c3efb29",
+      "quantity_delta": -10.315108244595766,
       "reason": "sideways_stock_rule_reduce",
       "sequence": 1,
       "side": "SELL",
-      "signal_date": "2026-12-11",
+      "signal_date": "2026-12-14",
       "status": "PENDING",
       "symbol": "EPAM",
+      "target_quantity": null
+    },
+    {
+      "branch": "SIDEWAYS_MA_CONFLICT",
+      "intent_type": "REDUCE",
+      "metadata": {
+        "no_auto_restore": true,
+        "origin_branch": "SIDEWAYS_MA_CONFLICT",
+        "reduce_fraction": 0.5
+      },
+      "order_id": "76074c655c2144254edf90ea38b625c55e0a216f44d0b197d312522044c02242",
+      "quantity_delta": -19.064542961633602,
+      "reason": "sideways_stock_rule_reduce",
+      "sequence": 2,
+      "side": "SELL",
+      "signal_date": "2026-12-14",
+      "status": "PENDING",
+      "symbol": "IDXX",
       "target_quantity": null
     }
   ],
