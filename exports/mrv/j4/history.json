@@ -310,7 +310,22 @@
     "target_date": "2026-12-11"
   },
   {
-    "actual": null,
+    "actual": {
+      "class": "light",
+      "date": "2026-12-14",
+      "loss": 0.011672515858048321,
+      "model": "J4_joint",
+      "prediction_id": "43063baef915aa475beb264e385d5df916c681537aa6deec11834dd52caa8350",
+      "previous_close": 7066.169921875,
+      "recorded_utc": "2026-12-15T07:21:51.104541+00:00",
+      "source": {
+        "raw": "SPX.gz",
+        "retrieved_utc": "2026-12-15T07:21:50.669074+00:00",
+        "sha256": "c11eb0209612450373c0f0f704c1464f858d2cf87567a98ff0962c4f891846e8",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1y&interval=1d&includePrePost=false"
+      },
+      "target_low": 6983.68994140625
+    },
     "events": [],
     "evidence_class": "BEFORE_TARGET_OPEN",
     "final_grade": "light",
@@ -318,5 +333,15 @@
     "model_grade": "light",
     "prediction_id": "43063baef915aa475beb264e385d5df916c681537aa6deec11834dd52caa8350",
     "target_date": "2026-12-14"
+  },
+  {
+    "actual": null,
+    "events": [],
+    "evidence_class": "BEFORE_TARGET_OPEN",
+    "final_grade": "light",
+    "model": "J4_joint",
+    "model_grade": "light",
+    "prediction_id": "8c8a3b2c4f95f818bc8a4fa2afdda3c85f9b981908eec6b1f7810b9a82f22305",
+    "target_date": "2026-12-15"
   }
 ]
