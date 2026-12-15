@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-15T07:21:50.547566+00:00",
+  "checked_utc": "2026-12-15T16:44:45.204462+00:00",
   "current_year": 2026,
   "next_year": 2027,
   "preparation_enabled": true,
@@ -8,20 +8,20 @@
   "years": {
     "2026": {
       "available": true,
-      "error": "ValueError:SOURCE_UNAVAILABLE:BLS:['HTTPError:HTTP Error 403: Forbidden']",
-      "last_attempt_utc": "2026-12-01T11:44:38.650168+00:00",
-      "next_attempt_utc": "2026-12-15T11:44:38.650168+00:00",
+      "error": null,
+      "last_attempt_utc": "2026-12-15T16:44:45.204462+00:00",
+      "next_attempt_utc": "2026-12-29T16:44:45.204462+00:00",
       "pending_changes": false,
-      "review_status": "FAILED",
+      "review_status": "VERIFIED_UNCHANGED",
       "year": 2026
     },
     "2027": {
       "available": true,
-      "error": "ValueError:SOURCE_UNAVAILABLE:BLS:['HTTPError:HTTP Error 403: Forbidden']",
-      "last_attempt_utc": "2026-12-01T11:44:38.650168+00:00",
-      "next_attempt_utc": "2026-12-15T11:44:38.650168+00:00",
+      "error": null,
+      "last_attempt_utc": "2026-12-15T16:44:45.204462+00:00",
+      "next_attempt_utc": "2026-12-29T16:44:45.204462+00:00",
       "pending_changes": false,
-      "review_status": "FAILED",
+      "review_status": "VERIFIED_UNCHANGED",
       "year": 2027
     }
   }

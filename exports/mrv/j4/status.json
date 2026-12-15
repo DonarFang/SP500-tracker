@@ -1,7 +1,7 @@
 {
   "calendar_health": {
     "ANNUAL_PREPARATION": {
-      "checked_utc": "2026-12-15T07:21:50.547566+00:00",
+      "checked_utc": "2026-12-15T16:44:45.204462+00:00",
       "current_year": 2026,
       "next_year": 2027,
       "preparation_enabled": true,
@@ -10,20 +10,20 @@
       "years": {
         "2026": {
           "available": true,
-          "error": "ValueError:SOURCE_UNAVAILABLE:BLS:['HTTPError:HTTP Error 403: Forbidden']",
-          "last_attempt_utc": "2026-12-01T11:44:38.650168+00:00",
-          "next_attempt_utc": "2026-12-15T11:44:38.650168+00:00",
+          "error": null,
+          "last_attempt_utc": "2026-12-15T16:44:45.204462+00:00",
+          "next_attempt_utc": "2026-12-29T16:44:45.204462+00:00",
           "pending_changes": false,
-          "review_status": "FAILED",
+          "review_status": "VERIFIED_UNCHANGED",
           "year": 2026
         },
         "2027": {
           "available": true,
-          "error": "ValueError:SOURCE_UNAVAILABLE:BLS:['HTTPError:HTTP Error 403: Forbidden']",
-          "last_attempt_utc": "2026-12-01T11:44:38.650168+00:00",
-          "next_attempt_utc": "2026-12-15T11:44:38.650168+00:00",
+          "error": null,
+          "last_attempt_utc": "2026-12-15T16:44:45.204462+00:00",
+          "next_attempt_utc": "2026-12-29T16:44:45.204462+00:00",
           "pending_changes": false,
-          "review_status": "FAILED",
+          "review_status": "VERIFIED_UNCHANGED",
           "year": 2027
         }
       }
@@ -32,17 +32,17 @@
       "calendar_mode": "LOCAL_VERIFIED",
       "coverage_end": "2026-12-31",
       "coverage_start": "2026-01-01",
-      "last_attempt_utc": "2026-12-01T11:44:38.650168+00:00",
+      "last_attempt_utc": "2026-12-15T16:44:45.204462+00:00",
       "pending_changes": false,
-      "review_due_utc": "2026-12-01T05:04:05.337740+00:00",
-      "review_error": "ValueError:SOURCE_UNAVAILABLE:BLS:['HTTPError:HTTP Error 403: Forbidden']",
-      "review_overdue": true,
-      "review_status": "FAILED",
-      "verified_utc": "2026-11-17T05:04:05.337740+00:00",
+      "review_due_utc": "2026-12-29T16:44:45.711975+00:00",
+      "review_error": null,
+      "review_overdue": false,
+      "review_status": "VERIFIED_UNCHANGED",
+      "verified_utc": "2026-12-15T16:44:45.711975+00:00",
       "year": 2026
     }
   },
-  "checked_utc": "2026-12-15T07:21:51.104541+00:00",
+  "checked_utc": "2026-12-15T16:44:46.883397+00:00",
   "feature_date": "2026-12-14",
   "model": "J4_joint",
   "prediction_id": "8c8a3b2c4f95f818bc8a4fa2afdda3c85f9b981908eec6b1f7810b9a82f22305",

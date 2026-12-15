@@ -1,7 +1,21 @@
 {
-  "attempted_utc": "2026-12-01T11:44:38.650168+00:00",
-  "error": "ValueError:SOURCE_UNAVAILABLE:BLS:['HTTPError:HTTP Error 403: Forbidden']",
-  "next_attempt_utc": "2026-12-15T11:44:38.650168+00:00",
-  "status": "FAILED",
+  "attempted_utc": "2026-12-15T16:44:45.204462+00:00",
+  "candidate": "data/mrv/event-calendar/reviews/2027-20261215T164445Z-dc2101/candidate.json",
+  "changes": {
+    "added": [],
+    "removed": []
+  },
+  "compatibility": {
+    "evidence_class": "ENGINEERING_ONLY",
+    "feature_date": "2026-12-31",
+    "golden": 49,
+    "model": "J4_joint",
+    "status": "PASS",
+    "target_date": "2027-01-04",
+    "year": 2027
+  },
+  "error": null,
+  "next_attempt_utc": "2026-12-29T16:44:45.204462+00:00",
+  "status": "VERIFIED_UNCHANGED",
   "year": 2027
 }
