@@ -1,0 +1,47 @@
+{
+  "closed_trades": [],
+  "resolved_orders": [
+    {
+      "branch": "SIDEWAYS_MA_CONFLICT",
+      "execution_date": "2026-12-15",
+      "fill_id": "8499ce181e37c27106c5b1d209d860adc94a0427008cf3e7c3d0358321b94010",
+      "intent_type": "REDUCE",
+      "metadata": {
+        "no_auto_restore": true,
+        "origin_branch": "SIDEWAYS_MA_CONFLICT",
+        "reduce_fraction": 0.5
+      },
+      "order_id": "f2c01620b27bd10289d9b6b6e039a5c40fc69a646979daf6246e872f2c3efb29",
+      "quantity_delta": -10.315108244595766,
+      "reason": "sideways_stock_rule_reduce",
+      "sequence": 1,
+      "side": "SELL",
+      "signal_date": "2026-12-14",
+      "status": "FILLED",
+      "symbol": "EPAM",
+      "target_quantity": null
+    },
+    {
+      "branch": "SIDEWAYS_MA_CONFLICT",
+      "execution_date": "2026-12-15",
+      "fill_id": "e0531de555b4056f37f8877aabc98a0de87f1eb9f25965b648082401a95133ed",
+      "intent_type": "REDUCE",
+      "metadata": {
+        "no_auto_restore": true,
+        "origin_branch": "SIDEWAYS_MA_CONFLICT",
+        "reduce_fraction": 0.5
+      },
+      "order_id": "76074c655c2144254edf90ea38b625c55e0a216f44d0b197d312522044c02242",
+      "quantity_delta": -19.064542961633602,
+      "reason": "sideways_stock_rule_reduce",
+      "sequence": 2,
+      "side": "SELL",
+      "signal_date": "2026-12-14",
+      "status": "FILLED",
+      "symbol": "IDXX",
+      "target_quantity": null
+    }
+  ],
+  "sim_end_performed": false,
+  "skipped_orders": []
+}
