@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T11:24:16.886798-05:00",
-  "generated_at_display": "2026年12月15日 11:24 ET",
+  "generated_at": "2026-12-16T04:40:57.403004-05:00",
+  "generated_at_display": "2026年12月16日 04:40 ET",
   "data_source": "Yahoo Finance",
   "phase": "2",
   "market": {
@@ -11,14 +11,14 @@
     "spx_slope20": -0.001221,
     "pct_above_ma50": -6.97,
     "advance_decline": 0.39,
-    "date": "2026-12-15",
-    "advance_count": 138,
-    "decline_count": 350,
-    "notes": "上涨138只 下跌350只",
+    "date": "2026-12-16",
+    "advance_count": 137,
+    "decline_count": 351,
+    "notes": "上涨137只 下跌351只",
     "state_zh": "防御模式",
     "state_icon": "⛔",
     "state_color": "#993C1D",
-    "market_score": 9.2,
+    "market_score": 13.0,
     "score_breakdown": {
       "SPX": {
         "score": 5.0,
@@ -36,20 +36,20 @@
         "above_ma50": false
       },
       "VIX": {
-        "score": 20,
+        "score": 45,
         "weight": "15%",
-        "vix_state": "高恐惧",
-        "vix_color": "#D85A30"
+        "vix_state": "偏高",
+        "vix_color": "#BA7517"
       }
     },
     "leadership_confirmed": false,
     "leadership_label": "Leadership Unconfirmed ⚠️",
-    "vix_state": "高恐惧",
-    "vix_color": "#D85A30",
+    "vix_state": "偏高",
+    "vix_color": "#BA7517",
     "spx_score": 5.0,
     "ndx_score": 5.0,
     "sox_score": 13.0,
-    "vix_score": 20,
+    "vix_score": 45,
     "indices": {
       "SPX": {
         "code": "SPX",
@@ -597,21 +597,20 @@
         "name": "波动率指数",
         "desc": "市场恐惧/情绪指标",
         "available": true,
-        "price": 25.14,
-        "change_pct": 2.15,
-        "change": 0.53,
-        "ma20": 24.42,
-        "ma50": 21.07,
-        "ma200": 18.84,
-        "above_ma20": true,
+        "price": 24.21,
+        "change_pct": -3.7,
+        "change": -0.93,
+        "ma20": 24.41,
+        "ma50": 21.25,
+        "ma200": 18.83,
+        "above_ma20": false,
         "above_ma50": true,
         "above_ma200": true,
-        "slope20": -0.012457,
+        "slope20": -0.012503,
         "high52w": 35.89,
         "low52w": 13.47,
-        "pct_from_high": 29.95,
+        "pct_from_high": 32.54,
         "chart_dates": [
-          "2026-09-23",
           "2026-09-24",
           "2026-09-25",
           "2026-09-28",
@@ -670,10 +669,10 @@
           "2026-12-10",
           "2026-12-11",
           "2026-12-14",
-          "2026-12-15"
+          "2026-12-15",
+          "2026-12-16"
         ],
         "chart_prices": [
-          15.18,
           15.67,
           14.87,
           16.07,
@@ -732,10 +731,10 @@
           21.35,
           27.2,
           24.61,
-          25.14
+          25.14,
+          24.21
         ],
         "chart_ma20": [
-          15.6,
           15.65,
           15.68,
           15.73,
@@ -794,10 +793,10 @@
           23.96,
           24.35,
           24.44,
-          24.42
+          24.42,
+          24.41
         ],
         "chart_ma50": [
-          16.07,
           16.05,
           15.97,
           15.92,
@@ -856,10 +855,11 @@
           20.45,
           20.69,
           20.87,
-          21.07
+          21.07,
+          21.25
         ],
-        "vix_state": "高恐惧",
-        "vix_color": "#D85A30",
+        "vix_state": "偏高",
+        "vix_color": "#BA7517",
         "vix_trend": "下降"
       },
       "SOX": {
