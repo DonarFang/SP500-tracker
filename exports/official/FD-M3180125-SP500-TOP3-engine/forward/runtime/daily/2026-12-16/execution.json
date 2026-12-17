@@ -1,0 +1,67 @@
+{
+  "closed_trades": [],
+  "resolved_orders": [
+    {
+      "branch": "SIDEWAYS_MA_CONFLICT",
+      "execution_date": "2026-12-16",
+      "fill_id": "166150e7ee8e37c1131543c979549645c5837e01c172ba52e83154049726a2e7",
+      "intent_type": "REDUCE",
+      "metadata": {
+        "no_auto_restore": true,
+        "origin_branch": "SIDEWAYS_MA_CONFLICT",
+        "reduce_fraction": 0.5
+      },
+      "order_id": "69ce00f71224a79eb3af327ac10c50744e2573da7d078e41729c13e401787948",
+      "quantity_delta": -5.157554122297883,
+      "reason": "sideways_stock_rule_reduce",
+      "sequence": 1,
+      "side": "SELL",
+      "signal_date": "2026-12-15",
+      "status": "FILLED",
+      "symbol": "EPAM",
+      "target_quantity": null
+    },
+    {
+      "branch": "SIDEWAYS_MA_CONFLICT",
+      "execution_date": "2026-12-16",
+      "fill_id": "d5e554166301717e549153b40c88bf03f1e86f39364b8aa8fcbd28dafea6143f",
+      "intent_type": "REDUCE",
+      "metadata": {
+        "no_auto_restore": true,
+        "origin_branch": "SIDEWAYS_MA_CONFLICT",
+        "reduce_fraction": 0.5
+      },
+      "order_id": "1f709e46b0f1ec94704144dce3ebbabece940a9ba28cc19cdd67f4ca7a92afdb",
+      "quantity_delta": -9.532271480816801,
+      "reason": "sideways_stock_rule_reduce",
+      "sequence": 2,
+      "side": "SELL",
+      "signal_date": "2026-12-15",
+      "status": "FILLED",
+      "symbol": "IDXX",
+      "target_quantity": null
+    },
+    {
+      "branch": "SIDEWAYS_MA_CONFLICT",
+      "execution_date": "2026-12-16",
+      "fill_id": "7e757fa22d872505e8d7cda57f47e3d7f9581cad3a6055ae91d8c7cad948e565",
+      "intent_type": "REDUCE",
+      "metadata": {
+        "no_auto_restore": true,
+        "origin_branch": "SIDEWAYS_MA_CONFLICT",
+        "reduce_fraction": 0.5
+      },
+      "order_id": "1aee94ac0722dc8ecf525bbcea8dcbb0f3b8b083d98a171a2c0f939fa8c4f249",
+      "quantity_delta": -40.36884534136529,
+      "reason": "sideways_stock_rule_reduce",
+      "sequence": 3,
+      "side": "SELL",
+      "signal_date": "2026-12-15",
+      "status": "FILLED",
+      "symbol": "TFX",
+      "target_quantity": null
+    }
+  ],
+  "sim_end_performed": false,
+  "skipped_orders": []
+}
