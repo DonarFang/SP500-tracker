@@ -1,7 +1,7 @@
 {
   "automatic_execution": false,
   "effective_signal_date": "2026-10-07",
-  "expected_execution_date": "2026-12-16",
+  "expected_execution_date": "2026-12-17",
   "lss07": {
     "changed_symbols": [],
     "effective_signal_date": "2026-10-07",
@@ -9,20 +9,13 @@
       {
         "entry_date": "2026-11-24",
         "observation": {
-          "close": 147.910004,
-          "previous_close": 152.380005,
-          "rank": 93,
+          "close": 146.25,
+          "previous_close": 147.910004,
+          "rank": 136,
           "rank_fraction_definition": "(rank-1)/(N-1)",
-          "rank_slope": 0.0020070838252656455,
+          "rank_slope": 0.0015938606847697783,
           "ready": true,
           "samples": [
-            {
-              "date": "2026-12-08",
-              "rank": 75,
-              "rank_fraction": 0.15289256198347106,
-              "score": 78.52,
-              "universe_count": 485
-            },
             {
               "date": "2026-12-09",
               "rank": 130,
@@ -57,98 +50,35 @@
               "rank_fraction": 0.19008264462809918,
               "score": 60.86,
               "universe_count": 485
+            },
+            {
+              "date": "2026-12-16",
+              "rank": 136,
+              "rank_fraction": 0.27892561983471076,
+              "score": 56.27,
+              "universe_count": 485
             }
           ],
-          "score": 60.86,
-          "score_slope": -3.177428571428571,
+          "score": 56.27,
+          "score_slope": -2.4182857142857146,
           "tie_order": "SYMBOL_ASCENDING",
           "universe_policy": "CURRENT_TRACK_SNAPSHOT"
         },
-        "reason": "NO_TRIGGER",
+        "reason": "CANONICAL_FULL_EXIT_PRIORITY",
         "remaining_quantity": 4.0,
-        "signal_date": "2026-12-15",
+        "signal_date": "2026-12-16",
         "symbol": "EPAM"
-      },
-      {
-        "entry_date": "2026-11-24",
-        "observation": {
-          "close": 690.549988,
-          "previous_close": 692.530029,
-          "rank": 46,
-          "rank_fraction_definition": "(rank-1)/(N-1)",
-          "rank_slope": 0.01015348288075561,
-          "ready": true,
-          "samples": [
-            {
-              "date": "2026-12-08",
-              "rank": 34,
-              "rank_fraction": 0.06818181818181818,
-              "score": 83.59,
-              "universe_count": 485
-            },
-            {
-              "date": "2026-12-09",
-              "rank": 23,
-              "rank_fraction": 0.045454545454545456,
-              "score": 84.39,
-              "universe_count": 485
-            },
-            {
-              "date": "2026-12-10",
-              "rank": 35,
-              "rank_fraction": 0.07024793388429752,
-              "score": 78.53,
-              "universe_count": 485
-            },
-            {
-              "date": "2026-12-11",
-              "rank": 33,
-              "rank_fraction": 0.06611570247933884,
-              "score": 77.94,
-              "universe_count": 485
-            },
-            {
-              "date": "2026-12-14",
-              "rank": 61,
-              "rank_fraction": 0.12396694214876033,
-              "score": 69.23,
-              "universe_count": 485
-            },
-            {
-              "date": "2026-12-15",
-              "rank": 46,
-              "rank_fraction": 0.09297520661157024,
-              "score": 67.73,
-              "universe_count": 485
-            }
-          ],
-          "score": 67.73,
-          "score_slope": -3.582,
-          "tie_order": "SYMBOL_ASCENDING",
-          "universe_policy": "CURRENT_TRACK_SNAPSHOT"
-        },
-        "reason": "NO_TRIGGER",
-        "remaining_quantity": 1.0,
-        "signal_date": "2026-12-15",
-        "symbol": "IDXX"
       },
       {
         "entry_date": "2026-12-07",
         "observation": {
-          "close": 258.480011,
-          "previous_close": 253.710007,
-          "rank": 90,
+          "close": 262.149994,
+          "previous_close": 258.480011,
+          "rank": 52,
           "rank_fraction_definition": "(rank-1)/(N-1)",
-          "rank_slope": 0.030283353010625735,
+          "rank_slope": -0.004604486422668242,
           "ready": true,
           "samples": [
-            {
-              "date": "2026-12-08",
-              "rank": 13,
-              "rank_fraction": 0.024793388429752067,
-              "score": 89.74,
-              "universe_count": 485
-            },
             {
               "date": "2026-12-09",
               "rank": 94,
@@ -183,16 +113,23 @@
               "rank_fraction": 0.18388429752066116,
               "score": 61.06,
               "universe_count": 485
+            },
+            {
+              "date": "2026-12-16",
+              "rank": 52,
+              "rank_fraction": 0.10537190082644628,
+              "score": 69.77,
+              "universe_count": 485
             }
           ],
-          "score": 61.06,
-          "score_slope": -5.428285714285713,
+          "score": 69.77,
+          "score_slope": -1.7297142857142862,
           "tie_order": "SYMBOL_ASCENDING",
           "universe_policy": "CURRENT_TRACK_SNAPSHOT"
         },
         "reason": "NO_TRIGGER",
         "remaining_quantity": 1.0,
-        "signal_date": "2026-12-15",
+        "signal_date": "2026-12-16",
         "symbol": "ZS"
       }
     ],
@@ -202,24 +139,24 @@
   "recommendation_only": true,
   "recommendations": [
     {
-      "action": "REDUCE",
-      "reason": "sideways_stock_rule_reduce",
+      "action": "EXIT",
+      "reason": "sideways_stock_rule_exit",
       "symbol": "EPAM",
-      "target_shares": "2.0"
-    },
-    {
-      "action": "REDUCE",
-      "reason": "sideways_stock_rule_reduce",
-      "symbol": "IDXX",
-      "target_shares": "0.5"
+      "target_shares": "0.0"
     },
     {
       "action": "REDUCE",
       "reason": "sideways_stock_rule_reduce",
       "symbol": "ZS",
       "target_shares": "0.5"
+    },
+    {
+      "action": "BUY",
+      "reason": "sideways_ma_conflict_ranked_entry",
+      "symbol": "RBLX",
+      "target_shares": "42.70947369290921"
     }
   ],
-  "signal_date": "2026-12-15",
+  "signal_date": "2026-12-16",
   "strategy_version": "LSS07-SP500-FROZEN-1.0"
 }

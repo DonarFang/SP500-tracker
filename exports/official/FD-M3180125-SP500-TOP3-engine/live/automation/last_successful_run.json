@@ -1,22 +1,22 @@
 {
   "actual_trades_recorded": false,
   "artifact_hashes": {
-    "account_state.json": "d889902c5b4a6a0be1862f870a5228e0a5051f749cad5bfb15dd2a6a0840ed20",
-    "active_positions.json": "ba12f86541c0c877c97b19fa984a21b1f0117cb56ff1bd5fd759831db75028bf",
-    "engine_recommendations.json": "daa7c9846056a264b0c9660a5ccdb22ea754a2db45563c7eefef901dcfb3a45e",
-    "equity.json": "5fe9e8bbcc2b3a099bb0260cc6d132e639a50d1065972f488784043b2407d544",
-    "manifest.json": "b37d4a2cb127e6d45db867d7e9165f037016edb4cce453caa620c75d3e23699b",
+    "account_state.json": "b6f7db1d861bc12dc46fba96a0c32da971bd1639f1532426d4d5772d2421fffb",
+    "active_positions.json": "d2c5f21c9cf8018bd45204bc74f3864f9beb50d3736b84bada00e924971f5607",
+    "engine_recommendations.json": "ee42ce966543b27e303922ab807e1904251be44e56c8c86ec34b449b24702426",
+    "equity.json": "922485b7710b3c7bb27837f7c2d5b38872e4ba669553755a3814512d4e0d9fef",
+    "manifest.json": "d2b3b91292c9c47a61febd31b9d074f3d79acf022653523af5b4a28bf2b6981e",
     "manual_transactions.json": "93edefb73b34dd55784da00019648fac8faf9ed250d7c3f03aded7d10c2473b6",
-    "market_status.json": "4ce5d258e5cff695640a8e0e6c98fc50d8242a1a2e0c38dc209e3fad1194038e",
-    "reconciliation.json": "e6c94df95ee4ea94a72d878ea18db324ccdc7e7fd214d2d07b92d3f60d99de16",
-    "reference_top3.json": "75dcef69ab9a889c68e6ab458b642e4efa45a5f8d004fca1f3590bfda65823a6"
+    "market_status.json": "dcc78ba4460a02d4f09360a9881e1958b2ba78b9ae682fe1469d35875d933bbc",
+    "reconciliation.json": "a4745a6bf3894fb87c9ac1a3cab15111a23401fd36dd7d33293f62d9b1225a71",
+    "reference_top3.json": "b4eff21a5c5c77e294b25a67e8f4e30fe29e59d94ee997e24344eb073857884a"
   },
   "automatic_execution_enabled": false,
-  "completed_at": "2026-12-16T15:42:57.797931+00:00",
+  "completed_at": "2026-12-17T06:25:54.542535+00:00",
   "decision": "PASS_LIVE_ACTIVE_DAILY",
-  "expected_execution_date": "2026-12-16",
-  "market_date": "2026-12-15",
+  "expected_execution_date": "2026-12-17",
+  "market_date": "2026-12-16",
   "opening_activated": true,
-  "result_hash": "454bd290d6051c015f11fe908186dbebb88f992e4d340b3346b55d6c022efbcb",
+  "result_hash": "e2f34bc09d94c81c62cf7688212890a2d424e7075128b1e06b36a3420993495a",
   "run_mode": "ACTIVE_RECOMMENDATION_ONLY"
 }
