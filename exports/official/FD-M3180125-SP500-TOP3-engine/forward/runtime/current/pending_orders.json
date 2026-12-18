@@ -1,36 +1,32 @@
 [
   {
     "branch": "SIDEWAYS_MA_CONFLICT",
-    "intent_type": "EXIT",
+    "intent_type": "BUY",
     "metadata": {
-      "origin_branch": "SIDEWAYS_MA_CONFLICT"
-    },
-    "order_id": "eb77ba40fcc3e1bfb74909a97ad1d73cdc83aefa8546c90fa7b3ea042addbd33",
-    "quantity_delta": null,
-    "reason": "sideways_stock_rule_exit",
-    "sequence": 1,
-    "side": "SELL",
-    "signal_date": "2026-12-16",
-    "status": "PENDING",
-    "symbol": "EPAM",
-    "target_quantity": 0.0
-  },
-  {
-    "branch": "SIDEWAYS_MA_CONFLICT",
-    "intent_type": "REDUCE",
-    "metadata": {
-      "no_auto_restore": true,
+      "candidate_top_n": 10,
+      "capital_fraction_of_tradable_cash": 0.3,
+      "capped_atr_entry": {
+        "atr20": 3.8567995499999994,
+        "atr_as_of": "2026-12-17",
+        "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
+        "variant_id": "E1R_CAPPED_ATR_A0_V1"
+      },
+      "entry_regime": "SIDEWAYS",
+      "entry_subclass": "MA_CONFLICT",
+      "entry_type": "E1R_SIDEWAYS_MA_CONFLICT",
       "origin_branch": "SIDEWAYS_MA_CONFLICT",
-      "reduce_fraction": 0.5
+      "sideways_entry_rank": 1,
+      "sideways_entry_score": 214.4879962392463,
+      "target_fraction_of_tradable_cash": 0.1
     },
-    "order_id": "5fa3a6db6bce7f6c1f1e8e5c8c6cdd6589137e39e518db9b8068fd14b85e4f70",
-    "quantity_delta": -4.766135740408401,
-    "reason": "sideways_stock_rule_reduce",
-    "sequence": 2,
-    "side": "SELL",
-    "signal_date": "2026-12-16",
+    "order_id": "7fc350686ea254f48a3f2db522d5b0f143c20e53796d7b023787bb9050bc8b78",
+    "quantity_delta": null,
+    "reason": "sideways_ma_conflict_ranked_entry",
+    "sequence": 1,
+    "side": "BUY",
+    "signal_date": "2026-12-17",
     "status": "PENDING",
-    "symbol": "IDXX",
+    "symbol": "RBLX",
     "target_quantity": null
   }
 ]

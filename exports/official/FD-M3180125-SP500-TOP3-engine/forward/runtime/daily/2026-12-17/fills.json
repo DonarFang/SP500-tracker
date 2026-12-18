@@ -1,0 +1,40 @@
+[
+  {
+    "date": "2026-12-17",
+    "gross_amount": 750.1373957510972,
+    "metadata": {
+      "branch": "SIDEWAYS_MA_CONFLICT",
+      "engine_id": "FD-M3180125-SP500-TOP3-engine",
+      "fill_id": "128bba38f4433405b9cd4d6d65237f2664bfd3f6d2b117058460b33e3d9e1847",
+      "intent_type": "EXIT",
+      "order_id": "eb77ba40fcc3e1bfb74909a97ad1d73cdc83aefa8546c90fa7b3ea042addbd33",
+      "signal_date": "2026-12-16",
+      "sim_end": false
+    },
+    "price": 145.444406004,
+    "quantity": 5.157554122297883,
+    "reason": "T1_EXIT_EXECUTED",
+    "side": "SELL",
+    "status": "FILLED",
+    "symbol": "EPAM"
+  },
+  {
+    "date": "2026-12-17",
+    "gross_amount": 3279.916994451049,
+    "metadata": {
+      "branch": "SIDEWAYS_MA_CONFLICT",
+      "engine_id": "FD-M3180125-SP500-TOP3-engine",
+      "fill_id": "da66f7a081e61f629bc96b65613eab4898014601b812b56ce1c03da294a915af",
+      "intent_type": "REDUCE",
+      "order_id": "5fa3a6db6bce7f6c1f1e8e5c8c6cdd6589137e39e518db9b8068fd14b85e4f70",
+      "signal_date": "2026-12-16",
+      "sim_end": false
+    },
+    "price": 688.171125015,
+    "quantity": 4.766135740408401,
+    "reason": "T1_REDUCE_EXECUTED",
+    "side": "SELL",
+    "status": "FILLED",
+    "symbol": "IDXX"
+  }
+]
