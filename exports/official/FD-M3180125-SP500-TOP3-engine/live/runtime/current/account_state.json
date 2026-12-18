@@ -1,6 +1,6 @@
 {
-  "actual_cash": "7964.000",
-  "calculated_cash": "97964.000",
+  "actual_cash": "8224.000",
+  "calculated_cash": "98224.000",
   "cash_difference": "-90000.000",
   "positions": {
     "EPAM": {
@@ -11,20 +11,11 @@
       "position_source": "USER_CONFIRMED_TRANSACTION_LEDGER",
       "shares": "4.0",
       "unrealized_pnl": "-55.8800160"
-    },
-    "ZS": {
-      "average_cost": "283",
-      "cost_basis": "283.0",
-      "last_price": "268.910004",
-      "market_value": "268.9100040",
-      "position_source": "USER_CONFIRMED_TRANSACTION_LEDGER",
-      "shares": "1.0",
-      "unrealized_pnl": "-14.0899960"
     }
   },
-  "positions_value": "865.8299880",
-  "realized_pnl": "-1100.200",
-  "total_equity": "8829.8299880",
-  "trading_pnl": "-1170.1700120",
-  "unrealized_pnl": "-69.9700120"
+  "positions_value": "596.9199840",
+  "realized_pnl": "-1123.200",
+  "total_equity": "8820.9199840",
+  "trading_pnl": "-1179.0800160",
+  "unrealized_pnl": "-55.8800160"
 }
