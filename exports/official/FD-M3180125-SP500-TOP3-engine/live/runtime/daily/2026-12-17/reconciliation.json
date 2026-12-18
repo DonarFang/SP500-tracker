@@ -1,0 +1,43 @@
+{
+  "records": [
+    {
+      "actual_action": null,
+      "actual_price": null,
+      "actual_shares": null,
+      "expected_execution_date": "2026-12-18",
+      "notes": "",
+      "recommended_action": "REDUCE",
+      "recommended_shares": "2.0",
+      "reconciliation_id": "2026-12-17::2026-12-18::EPAM::REDUCE",
+      "signal_date": "2026-12-17",
+      "status": "PENDING",
+      "symbol": "EPAM"
+    },
+    {
+      "actual_action": null,
+      "actual_price": null,
+      "actual_shares": null,
+      "expected_execution_date": "2026-12-18",
+      "notes": "",
+      "recommended_action": "REDUCE",
+      "recommended_shares": "0.5",
+      "reconciliation_id": "2026-12-17::2026-12-18::ZS::REDUCE",
+      "signal_date": "2026-12-17",
+      "status": "PENDING",
+      "symbol": "ZS"
+    },
+    {
+      "actual_action": null,
+      "actual_price": null,
+      "actual_shares": null,
+      "expected_execution_date": "2026-12-18",
+      "notes": "",
+      "recommended_action": "BUY",
+      "recommended_shares": "41.502516445053864",
+      "reconciliation_id": "2026-12-17::2026-12-18::RBLX::BUY",
+      "signal_date": "2026-12-17",
+      "status": "PENDING",
+      "symbol": "RBLX"
+    }
+  ]
+}
