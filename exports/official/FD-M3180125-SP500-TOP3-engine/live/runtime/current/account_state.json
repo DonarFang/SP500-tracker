@@ -1,6 +1,6 @@
 {
-  "actual_cash": "8224.000",
-  "calculated_cash": "98224.000",
+  "actual_cash": "5233.600",
+  "calculated_cash": "95233.600",
   "cash_difference": "-90000.000",
   "positions": {
     "EPAM": {
@@ -11,9 +11,18 @@
       "position_source": "USER_CONFIRMED_TRANSACTION_LEDGER",
       "shares": "4.0",
       "unrealized_pnl": "-55.8800160"
+    },
+    "RBLX": {
+      "average_cost": "71.20",
+      "cost_basis": "2990.40",
+      "last_price": "71.20",
+      "market_value": "2990.40",
+      "position_source": "USER_CONFIRMED_TRANSACTION_LEDGER",
+      "shares": "42",
+      "unrealized_pnl": "0.00"
     }
   },
-  "positions_value": "596.9199840",
+  "positions_value": "3587.3199840",
   "realized_pnl": "-1123.200",
   "total_equity": "8820.9199840",
   "trading_pnl": "-1179.0800160",
