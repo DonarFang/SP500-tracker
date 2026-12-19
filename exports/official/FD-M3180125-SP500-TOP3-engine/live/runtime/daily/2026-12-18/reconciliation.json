@@ -1,0 +1,43 @@
+{
+  "records": [
+    {
+      "actual_action": null,
+      "actual_price": null,
+      "actual_shares": null,
+      "expected_execution_date": "2026-12-21",
+      "notes": "",
+      "recommended_action": "REDUCE",
+      "recommended_shares": "1.0",
+      "reconciliation_id": "2026-12-18::2026-12-21::EPAM::REDUCE",
+      "signal_date": "2026-12-18",
+      "status": "PENDING",
+      "symbol": "EPAM"
+    },
+    {
+      "actual_action": null,
+      "actual_price": null,
+      "actual_shares": null,
+      "expected_execution_date": "2026-12-21",
+      "notes": "",
+      "recommended_action": "HOLD",
+      "recommended_shares": null,
+      "reconciliation_id": "2026-12-18::2026-12-21::RBLX::HOLD",
+      "signal_date": "2026-12-18",
+      "status": "INFORMATIONAL",
+      "symbol": "RBLX"
+    },
+    {
+      "actual_action": null,
+      "actual_price": null,
+      "actual_shares": null,
+      "expected_execution_date": "2026-12-21",
+      "notes": "",
+      "recommended_action": "BUY",
+      "recommended_shares": "16.046254159543526",
+      "reconciliation_id": "2026-12-18::2026-12-21::CHTR::BUY",
+      "signal_date": "2026-12-18",
+      "status": "PENDING",
+      "symbol": "CHTR"
+    }
+  ]
+}
