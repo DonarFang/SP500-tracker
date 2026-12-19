@@ -1,23 +1,23 @@
 {
   "account": {
-    "cash": 258622.5079361679,
-    "date": "2026-12-17",
+    "cash": 232760.25714255113,
+    "date": "2026-12-18",
     "metadata": {
-      "last_execution_date": "2026-12-17",
+      "last_execution_date": "2026-12-18",
       "sim_end_liquidation_replayed": false,
       "sim_end_performed": false,
       "source": "AE_STEP1_CANONICAL_5Y_NORMAL_EOD",
       "strategy_display_name": "E1R CAPPED-ATR Engine",
       "strategy_variant": "E1R_CAPPED_ATR_A0_V1"
     },
-    "open_positions_count": 2,
+    "open_positions_count": 3,
     "positions": {
       "IDXX": {
         "avg_cost": 714.093385005,
         "entry_date": "2026-11-24",
-        "last_price": 706.900024,
-        "last_update_date": "2026-12-17",
-        "market_value": 3369.181469281956,
+        "last_price": 710.72998,
+        "last_update_date": "2026-12-18",
+        "market_value": 3387.4355594577473,
         "metadata": {
           "candidate_top_n": 10,
           "capital_fraction_of_tradable_cash": 0.3,
@@ -60,14 +60,60 @@
         },
         "quantity": 4.766135740408401,
         "symbol": "IDXX",
-        "unrealized_pnl": -34.284534979590255
+        "unrealized_pnl": -16.030444803799014
+      },
+      "RBLX": {
+        "avg_cost": 72.90283200199998,
+        "entry_date": "2026-12-18",
+        "last_price": 71.849998,
+        "last_update_date": "2026-12-18",
+        "market_value": 25488.758348178955,
+        "metadata": {
+          "candidate_top_n": 10,
+          "capital_fraction_of_tradable_cash": 0.3,
+          "capped_atr_entry": {
+            "atr20": 3.8567995499999994,
+            "atr_as_of": "2026-12-17",
+            "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
+            "variant_id": "E1R_CAPPED_ATR_A0_V1"
+          },
+          "capped_atr_stop": {
+            "a0": 72.90283200199998,
+            "add_updates_stop_anchor": false,
+            "atr20": 3.8567995499999994,
+            "atr_as_of": "2026-12-17",
+            "atr_frozen_for_cycle": true,
+            "block_same_day_reentry_after_hard_stop": false,
+            "distance": 11.570398649999998,
+            "distance_fraction": 0.15870986534079473,
+            "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
+            "trigger_price": 61.33243335199998,
+            "variant_id": "E1R_CAPPED_ATR_A0_V1"
+          },
+          "entry_execution_price": 72.90283200199998,
+          "entry_regime": "SIDEWAYS",
+          "entry_shares": 354.7496041430503,
+          "entry_subclass": "MA_CONFLICT",
+          "entry_type": "E1R_SIDEWAYS_MA_CONFLICT",
+          "fill_id": "bbf1bc9a71fc254b55565524b8aee8ad4c28807791f1d33e588446b5c110caa6",
+          "order_id": "7fc350686ea254f48a3f2db522d5b0f143c20e53796d7b023787bb9050bc8b78",
+          "origin_branch": "SIDEWAYS_MA_CONFLICT",
+          "remaining_cost_basis": 25862.250793616793,
+          "sideways_entry_rank": 1,
+          "sideways_entry_score": 214.4879962392463,
+          "size_units": 1.0,
+          "target_fraction_of_tradable_cash": 0.1
+        },
+        "quantity": 354.7496041430503,
+        "symbol": "RBLX",
+        "unrealized_pnl": -373.49244543783743
       },
       "TFX": {
         "avg_cost": 168.61844699699998,
         "entry_date": "2026-11-24",
-        "last_price": 165.0,
-        "last_update_date": "2026-12-17",
-        "market_value": 6660.859481325272,
+        "last_price": 165.360001,
+        "last_update_date": "2026-12-18",
+        "market_value": 6675.39230601701,
         "metadata": {
           "candidate_top_n": 10,
           "capital_fraction_of_tradable_cash": 0.3,
@@ -110,11 +156,11 @@
         },
         "quantity": 40.36884534136529,
         "symbol": "TFX",
-        "unrealized_pnl": -146.07252719781977
+        "unrealized_pnl": -131.53970250608248
       }
     },
-    "positions_value": 10030.040950607228,
-    "total_equity": 268652.54888677516
+    "positions_value": 35551.58621365371,
+    "total_equity": 268311.84335620486
   },
   "closed_trades": [
     {
@@ -1148,12 +1194,19 @@
       "open_positions_count": 2,
       "positions_value": 10030.040950607228,
       "total_equity": 268652.54888677516
+    },
+    {
+      "cash": 232760.25714255113,
+      "date": "2026-12-18",
+      "open_positions_count": 3,
+      "positions_value": 35551.58621365371,
+      "total_equity": 268311.84335620486
     }
   ],
   "first_forward_market_date": "2026-06-17",
-  "last_committed_date": "2026-12-17",
+  "last_committed_date": "2026-12-18",
   "metadata": {
-    "last_commit_date": "2026-12-17",
+    "last_commit_date": "2026-12-18",
     "last_decision_source": "E1RCoreEngine.step",
     "seed_contract_sha256": "c0e022679963499320b7c80a169fee33a8615e19f45a88cfcae13e151f11dadf",
     "seed_semantics": "PRE_SIM_END_CONTINUOUS_ACCOUNT_STATE",
@@ -1163,38 +1216,7 @@
     "sim_end_replayed": false,
     "unknown_pending_resolution": "EXPIRED_UNPROVEN_AT_FORWARD_BOUNDARY"
   },
-  "pending_orders": [
-    {
-      "branch": "SIDEWAYS_MA_CONFLICT",
-      "intent_type": "BUY",
-      "metadata": {
-        "candidate_top_n": 10,
-        "capital_fraction_of_tradable_cash": 0.3,
-        "capped_atr_entry": {
-          "atr20": 3.8567995499999994,
-          "atr_as_of": "2026-12-17",
-          "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
-          "variant_id": "E1R_CAPPED_ATR_A0_V1"
-        },
-        "entry_regime": "SIDEWAYS",
-        "entry_subclass": "MA_CONFLICT",
-        "entry_type": "E1R_SIDEWAYS_MA_CONFLICT",
-        "origin_branch": "SIDEWAYS_MA_CONFLICT",
-        "sideways_entry_rank": 1,
-        "sideways_entry_score": 214.4879962392463,
-        "target_fraction_of_tradable_cash": 0.1
-      },
-      "order_id": "7fc350686ea254f48a3f2db522d5b0f143c20e53796d7b023787bb9050bc8b78",
-      "quantity_delta": null,
-      "reason": "sideways_ma_conflict_ranked_entry",
-      "sequence": 1,
-      "side": "BUY",
-      "signal_date": "2026-12-17",
-      "status": "PENDING",
-      "symbol": "RBLX",
-      "target_quantity": null
-    }
-  ],
+  "pending_orders": [],
   "schema_version": "1.0.0",
   "seed_date": "2026-06-16"
 }

@@ -1,0 +1,44 @@
+[
+  {
+    "branch": "SIDEWAYS_MA_CONFLICT",
+    "date": "2026-12-18",
+    "intent_type": "HOLD",
+    "metadata": {
+      "origin_branch": "SIDEWAYS_MA_CONFLICT",
+      "sideways_add_disabled": false
+    },
+    "quantity_delta": 0.0,
+    "reason": "sideways_existing_position_hold",
+    "side": null,
+    "symbol": "IDXX",
+    "target_quantity": 4.766135740408401
+  },
+  {
+    "branch": "SIDEWAYS_MA_CONFLICT",
+    "date": "2026-12-18",
+    "intent_type": "HOLD",
+    "metadata": {
+      "origin_branch": "SIDEWAYS_MA_CONFLICT",
+      "sideways_add_disabled": true
+    },
+    "quantity_delta": 0.0,
+    "reason": "sideways_add_disabled_hold",
+    "side": null,
+    "symbol": "RBLX",
+    "target_quantity": 354.7496041430503
+  },
+  {
+    "branch": "SIDEWAYS_MA_CONFLICT",
+    "date": "2026-12-18",
+    "intent_type": "HOLD",
+    "metadata": {
+      "origin_branch": "SIDEWAYS_MA_CONFLICT",
+      "sideways_add_disabled": false
+    },
+    "quantity_delta": 0.0,
+    "reason": "sideways_existing_position_hold",
+    "side": null,
+    "symbol": "TFX",
+    "target_quantity": 40.36884534136529
+  }
+]
