@@ -1,1 +1,53 @@
-[]
+[
+  {
+    "branch": "SIDEWAYS_MA_CONFLICT",
+    "intent_type": "EXIT",
+    "metadata": {
+      "forced_branch_exit": true,
+      "origin_branch": "SIDEWAYS_MA_CONFLICT"
+    },
+    "order_id": "0ffebf967eea17490d9308eb7742b252ffcc06a096e865e33353de592c1a3310",
+    "quantity_delta": null,
+    "reason": "sideways_ma_conflict_deactivated",
+    "sequence": 1,
+    "side": "SELL",
+    "signal_date": "2026-12-21",
+    "status": "PENDING",
+    "symbol": "IDXX",
+    "target_quantity": 0.0
+  },
+  {
+    "branch": "SIDEWAYS_MA_CONFLICT",
+    "intent_type": "EXIT",
+    "metadata": {
+      "forced_branch_exit": true,
+      "origin_branch": "SIDEWAYS_MA_CONFLICT"
+    },
+    "order_id": "a5a9b851d2286ebf3a485fbd454f6856838b504fc7409f03892f2c49bb9e120e",
+    "quantity_delta": null,
+    "reason": "sideways_ma_conflict_deactivated",
+    "sequence": 2,
+    "side": "SELL",
+    "signal_date": "2026-12-21",
+    "status": "PENDING",
+    "symbol": "RBLX",
+    "target_quantity": 0.0
+  },
+  {
+    "branch": "SIDEWAYS_MA_CONFLICT",
+    "intent_type": "EXIT",
+    "metadata": {
+      "forced_branch_exit": true,
+      "origin_branch": "SIDEWAYS_MA_CONFLICT"
+    },
+    "order_id": "127a7b67abf6edbf250d6ba48f738f1b653d2bb8e526db0fa6aaf885123925db",
+    "quantity_delta": null,
+    "reason": "sideways_ma_conflict_deactivated",
+    "sequence": 3,
+    "side": "SELL",
+    "signal_date": "2026-12-21",
+    "status": "PENDING",
+    "symbol": "TFX",
+    "target_quantity": 0.0
+  }
+]

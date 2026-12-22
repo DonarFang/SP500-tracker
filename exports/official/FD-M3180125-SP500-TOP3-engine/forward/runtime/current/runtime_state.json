@@ -1,9 +1,9 @@
 {
   "account": {
     "cash": 232760.25714255113,
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "metadata": {
-      "last_execution_date": "2026-12-18",
+      "last_execution_date": "2026-12-21",
       "sim_end_liquidation_replayed": false,
       "sim_end_performed": false,
       "source": "AE_STEP1_CANONICAL_5Y_NORMAL_EOD",
@@ -15,9 +15,9 @@
       "IDXX": {
         "avg_cost": 714.093385005,
         "entry_date": "2026-11-24",
-        "last_price": 710.72998,
-        "last_update_date": "2026-12-18",
-        "market_value": 3387.4355594577473,
+        "last_price": 719.280029,
+        "last_update_date": "2026-12-21",
+        "market_value": 3428.186253578891,
         "metadata": {
           "candidate_top_n": 10,
           "capital_fraction_of_tradable_cash": 0.3,
@@ -60,14 +60,14 @@
         },
         "quantity": 4.766135740408401,
         "symbol": "IDXX",
-        "unrealized_pnl": -16.030444803799014
+        "unrealized_pnl": 24.72024931734437
       },
       "RBLX": {
         "avg_cost": 72.90283200199998,
         "entry_date": "2026-12-18",
-        "last_price": 71.849998,
-        "last_update_date": "2026-12-18",
-        "market_value": 25488.758348178955,
+        "last_price": 78.080002,
+        "last_update_date": "2026-12-21",
+        "market_value": 27698.849800988573,
         "metadata": {
           "candidate_top_n": 10,
           "capital_fraction_of_tradable_cash": 0.3,
@@ -106,14 +106,14 @@
         },
         "quantity": 354.7496041430503,
         "symbol": "RBLX",
-        "unrealized_pnl": -373.49244543783743
+        "unrealized_pnl": 1836.5990073717803
       },
       "TFX": {
         "avg_cost": 168.61844699699998,
         "entry_date": "2026-11-24",
-        "last_price": 165.360001,
-        "last_update_date": "2026-12-18",
-        "market_value": 6675.39230601701,
+        "last_price": 162.710007,
+        "last_update_date": "2026-12-21",
+        "market_value": 6568.415108075463,
         "metadata": {
           "candidate_top_n": 10,
           "capital_fraction_of_tradable_cash": 0.3,
@@ -156,11 +156,11 @@
         },
         "quantity": 40.36884534136529,
         "symbol": "TFX",
-        "unrealized_pnl": -131.53970250608248
+        "unrealized_pnl": -238.5169004476293
       }
     },
-    "positions_value": 35551.58621365371,
-    "total_equity": 268311.84335620486
+    "positions_value": 37695.45116264292,
+    "total_equity": 270455.70830519404
   },
   "closed_trades": [
     {
@@ -1201,12 +1201,19 @@
       "open_positions_count": 3,
       "positions_value": 35551.58621365371,
       "total_equity": 268311.84335620486
+    },
+    {
+      "cash": 232760.25714255113,
+      "date": "2026-12-21",
+      "open_positions_count": 3,
+      "positions_value": 37695.45116264292,
+      "total_equity": 270455.70830519404
     }
   ],
   "first_forward_market_date": "2026-06-17",
-  "last_committed_date": "2026-12-18",
+  "last_committed_date": "2026-12-21",
   "metadata": {
-    "last_commit_date": "2026-12-18",
+    "last_commit_date": "2026-12-21",
     "last_decision_source": "E1RCoreEngine.step",
     "seed_contract_sha256": "c0e022679963499320b7c80a169fee33a8615e19f45a88cfcae13e151f11dadf",
     "seed_semantics": "PRE_SIM_END_CONTINUOUS_ACCOUNT_STATE",
@@ -1216,7 +1223,59 @@
     "sim_end_replayed": false,
     "unknown_pending_resolution": "EXPIRED_UNPROVEN_AT_FORWARD_BOUNDARY"
   },
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "branch": "SIDEWAYS_MA_CONFLICT",
+      "intent_type": "EXIT",
+      "metadata": {
+        "forced_branch_exit": true,
+        "origin_branch": "SIDEWAYS_MA_CONFLICT"
+      },
+      "order_id": "0ffebf967eea17490d9308eb7742b252ffcc06a096e865e33353de592c1a3310",
+      "quantity_delta": null,
+      "reason": "sideways_ma_conflict_deactivated",
+      "sequence": 1,
+      "side": "SELL",
+      "signal_date": "2026-12-21",
+      "status": "PENDING",
+      "symbol": "IDXX",
+      "target_quantity": 0.0
+    },
+    {
+      "branch": "SIDEWAYS_MA_CONFLICT",
+      "intent_type": "EXIT",
+      "metadata": {
+        "forced_branch_exit": true,
+        "origin_branch": "SIDEWAYS_MA_CONFLICT"
+      },
+      "order_id": "a5a9b851d2286ebf3a485fbd454f6856838b504fc7409f03892f2c49bb9e120e",
+      "quantity_delta": null,
+      "reason": "sideways_ma_conflict_deactivated",
+      "sequence": 2,
+      "side": "SELL",
+      "signal_date": "2026-12-21",
+      "status": "PENDING",
+      "symbol": "RBLX",
+      "target_quantity": 0.0
+    },
+    {
+      "branch": "SIDEWAYS_MA_CONFLICT",
+      "intent_type": "EXIT",
+      "metadata": {
+        "forced_branch_exit": true,
+        "origin_branch": "SIDEWAYS_MA_CONFLICT"
+      },
+      "order_id": "127a7b67abf6edbf250d6ba48f738f1b653d2bb8e526db0fa6aaf885123925db",
+      "quantity_delta": null,
+      "reason": "sideways_ma_conflict_deactivated",
+      "sequence": 3,
+      "side": "SELL",
+      "signal_date": "2026-12-21",
+      "status": "PENDING",
+      "symbol": "TFX",
+      "target_quantity": 0.0
+    }
+  ],
   "schema_version": "1.0.0",
   "seed_date": "2026-06-16"
 }
