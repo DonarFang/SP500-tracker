@@ -1,51 +1,6 @@
 {
-  "calendar_health": {
-    "ANNUAL_PREPARATION": {
-      "checked_utc": "2026-12-23T03:17:53.821487+00:00",
-      "current_year": 2026,
-      "next_year": 2027,
-      "preparation_enabled": true,
-      "rule": "NOVEMBER_START_14_DAY_INTERVAL",
-      "trading_calendar_note": "Shared trading calendar is frozen; insufficient year coverage blocks activation.",
-      "years": {
-        "2026": {
-          "available": true,
-          "error": null,
-          "last_attempt_utc": "2026-12-15T16:44:45.204462+00:00",
-          "next_attempt_utc": "2026-12-29T16:44:45.204462+00:00",
-          "pending_changes": false,
-          "review_status": "VERIFIED_UNCHANGED",
-          "year": 2026
-        },
-        "2027": {
-          "available": true,
-          "error": null,
-          "last_attempt_utc": "2026-12-15T16:44:45.204462+00:00",
-          "next_attempt_utc": "2026-12-29T16:44:45.204462+00:00",
-          "pending_changes": false,
-          "review_status": "VERIFIED_UNCHANGED",
-          "year": 2027
-        }
-      }
-    },
-    "LOCAL": {
-      "calendar_mode": "LOCAL_VERIFIED",
-      "coverage_end": "2026-12-31",
-      "coverage_start": "2026-01-01",
-      "last_attempt_utc": "2026-12-15T16:44:45.204462+00:00",
-      "pending_changes": false,
-      "review_due_utc": "2026-12-29T16:44:45.711975+00:00",
-      "review_error": null,
-      "review_overdue": false,
-      "review_status": "VERIFIED_UNCHANGED",
-      "verified_utc": "2026-12-15T16:44:45.711975+00:00",
-      "year": 2026
-    }
-  },
-  "checked_utc": "2026-12-23T03:17:54.440170+00:00",
-  "feature_date": "2026-12-22",
+  "checked_utc": "2026-12-23T08:44:06.902985+00:00",
+  "error": "'2026-12-22'",
   "model": "J4_joint",
-  "prediction_id": "5b68b271be38bd1937f013b449d420581f5d5334dc48f2413bf66095cefc5bc0",
-  "status": "READY",
-  "target_date": "2026-12-23"
+  "status": "BLOCKED"
 }
