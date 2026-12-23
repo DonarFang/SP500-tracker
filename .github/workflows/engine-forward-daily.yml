@@ -62,21 +62,52 @@ jobs:
           echo "complete=$complete" >> "$GITHUB_OUTPUT"
           echo "engine_forward_session_complete=$complete"
 
+      - name: Restore verified forward day bars
+        if: steps.completion.outputs.complete != 'true'
+        continue-on-error: true
+        uses: actions/cache/restore@v5
+        with:
+          path: ${{ runner.temp }}/fd-day-v1-forward-cache
+          key: fd-day-v1-forward-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: fd-day-v1-forward-
       - name: Update Engine Forward prices
+        id: fdprices
         if: steps.completion.outputs.complete != 'true'
         env:
+          FD_BAR_CACHE: ${{ runner.temp }}/fd-day-v1-forward-cache
           PYTHONPATH: ${{ github.workspace }}:${{ github.workspace }}/src
         run: |
           python scripts/update_engine_forward_prices.py \
             --expected-latest-market-date \
             "${{ steps.latest_session.outputs.date }}"
 
+      - name: Preserve verified forward quotes even on incomplete session
+        if: always() && (steps.fdprices.outcome == 'success' || steps.fdprices.outcome == 'failure')
+        continue-on-error: true
+        uses: actions/cache/save@v5
+        with:
+          path: ${{ runner.temp }}/fd-day-v1-forward-cache
+          key: fd-day-v1-forward-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Preserve forward gap report
+        if: always() && steps.fdprices.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: fd-gaps-forward-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/fd-gaps-forward.json
+          if-no-files-found: warn
+          retention-days: 7
       - name: Run Engine Forward daily
         if: steps.completion.outputs.complete != 'true'
         env:
           PYTHONPATH: ${{ github.workspace }}:${{ github.workspace }}/src
         run: python scripts/run_engine_forward_daily.py
 
+      - name: Check forward daily continuity and immutable records
+        if: steps.fdprices.outcome == 'success'
+        env:
+          PYTHONPATH: ${{ github.workspace }}:${{ github.workspace }}/src
+        run: python scripts/fd_daily_repair.py forward "${{ runner.temp }}/fd-gaps-forward.json" "${{ steps.latest_session.outputs.date }}"
       - name: Enforce Engine-only changes
         run: |
           git diff --name-only | tee /tmp/engine_changed.txt

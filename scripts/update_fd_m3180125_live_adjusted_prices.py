@@ -376,13 +376,17 @@ def main() -> int:
         merged_by_file[filename] = merged
         latest_dates[filename] = str(merged[-1]["date"])
 
-    from db_step2_price_gaps import ensure_pending_bars
-    ensure_pending_bars(
-        root=ROOT, merged_by_file=merged_by_file, expected=expected,
-        download=download_single, merge=merge_records,
-        clip=clip_frame_to_expected_session, valid=valid_ohlc_record,
-        write=atomic_write_json,
-    )
+    from fd_daily_repair import repair
+    def original_gate():
+        from db_step2_price_gaps import ensure_pending_bars
+        ensure_pending_bars(
+            root=ROOT, merged_by_file=merged_by_file, expected=expected,
+            download=download_single, merge=merge_records,
+            clip=clip_frame_to_expected_session, valid=valid_ohlc_record,
+            write=atomic_write_json,
+        )
+    repair(ROOT,'live',expected,existing,merged_by_file,symbol_by_file,
+           downloaded,atomic_write_json,original_gate)
     latest_dates = {name: str(rows[-1]["date"]) for name, rows in merged_by_file.items()}
 
     required_latest = {name: latest_dates[name] for name in REQUIRED_INDEX_FILES}

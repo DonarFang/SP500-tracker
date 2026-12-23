@@ -424,6 +424,11 @@ def main() -> int:
         merged_by_file[filename] = merged
         latest_dates[filename] = merged[-1]["date"]
 
+    from fd_daily_repair import repair
+    repair(ROOT,'forward',expected_latest_market_date,existing,merged_by_file,
+           symbol_by_file,downloaded,atomic_write_json)
+    latest_dates = {k: v[-1]['date'] for k,v in merged_by_file.items()}
+
     invalid_files = {
         filename: dates
         for filename, records in merged_by_file.items()
