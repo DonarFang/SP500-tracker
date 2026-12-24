@@ -1,166 +1,19 @@
 {
   "account": {
-    "cash": 232760.25714255113,
-    "date": "2026-12-21",
+    "cash": 269287.27237852477,
+    "date": "2026-12-23",
     "metadata": {
-      "last_execution_date": "2026-12-21",
+      "last_execution_date": "2026-12-23",
       "sim_end_liquidation_replayed": false,
       "sim_end_performed": false,
       "source": "AE_STEP1_CANONICAL_5Y_NORMAL_EOD",
       "strategy_display_name": "E1R CAPPED-ATR Engine",
       "strategy_variant": "E1R_CAPPED_ATR_A0_V1"
     },
-    "open_positions_count": 3,
-    "positions": {
-      "IDXX": {
-        "avg_cost": 714.093385005,
-        "entry_date": "2026-11-24",
-        "last_price": 719.280029,
-        "last_update_date": "2026-12-21",
-        "market_value": 3428.186253578891,
-        "metadata": {
-          "candidate_top_n": 10,
-          "capital_fraction_of_tradable_cash": 0.3,
-          "capped_atr_entry": {
-            "atr20": 28.077505350000003,
-            "atr_as_of": "2026-11-23",
-            "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
-            "variant_id": "E1R_CAPPED_ATR_A0_V1"
-          },
-          "capped_atr_stop": {
-            "a0": 714.093385005,
-            "add_updates_stop_anchor": false,
-            "atr20": 28.077505350000003,
-            "atr_as_of": "2026-11-23",
-            "atr_frozen_for_cycle": true,
-            "block_same_day_reentry_after_hard_stop": false,
-            "distance": 85.69120620059999,
-            "distance_fraction": 0.12,
-            "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
-            "trigger_price": 628.4021788043999,
-            "variant_id": "E1R_CAPPED_ATR_A0_V1"
-          },
-          "entry_execution_price": 714.093385005,
-          "entry_regime": "SIDEWAYS",
-          "entry_shares": 38.129085923267205,
-          "entry_subclass": "MA_CONFLICT",
-          "entry_type": "E1R_SIDEWAYS_MA_CONFLICT",
-          "fill_id": "ea46f241f61cf1b8e3f7fc263eba20a6d0a7813baf524476aa5a9ea84879905c",
-          "last_fill_id": "da66f7a081e61f629bc96b65613eab4898014601b812b56ce1c03da294a915af",
-          "last_order_id": "5fa3a6db6bce7f6c1f1e8e5c8c6cdd6589137e39e518db9b8068fd14b85e4f70",
-          "order_id": "8fe087908fef168a96cfd8c4612bc8cca42473ffa845e2247cb7fe34971cd7ac",
-          "origin_branch": "SIDEWAYS_MA_CONFLICT",
-          "realized_cost_basis": 23824.262029830825,
-          "realized_pnl": -970.5452358286308,
-          "remaining_cost_basis": 3403.4660042615465,
-          "sideways_entry_rank": 2,
-          "sideways_entry_score": 118.14417062589254,
-          "size_units": 0.5,
-          "target_fraction_of_tradable_cash": 0.1
-        },
-        "quantity": 4.766135740408401,
-        "symbol": "IDXX",
-        "unrealized_pnl": 24.72024931734437
-      },
-      "RBLX": {
-        "avg_cost": 72.90283200199998,
-        "entry_date": "2026-12-18",
-        "last_price": 78.080002,
-        "last_update_date": "2026-12-21",
-        "market_value": 27698.849800988573,
-        "metadata": {
-          "candidate_top_n": 10,
-          "capital_fraction_of_tradable_cash": 0.3,
-          "capped_atr_entry": {
-            "atr20": 3.8567995499999994,
-            "atr_as_of": "2026-12-17",
-            "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
-            "variant_id": "E1R_CAPPED_ATR_A0_V1"
-          },
-          "capped_atr_stop": {
-            "a0": 72.90283200199998,
-            "add_updates_stop_anchor": false,
-            "atr20": 3.8567995499999994,
-            "atr_as_of": "2026-12-17",
-            "atr_frozen_for_cycle": true,
-            "block_same_day_reentry_after_hard_stop": false,
-            "distance": 11.570398649999998,
-            "distance_fraction": 0.15870986534079473,
-            "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
-            "trigger_price": 61.33243335199998,
-            "variant_id": "E1R_CAPPED_ATR_A0_V1"
-          },
-          "entry_execution_price": 72.90283200199998,
-          "entry_regime": "SIDEWAYS",
-          "entry_shares": 354.7496041430503,
-          "entry_subclass": "MA_CONFLICT",
-          "entry_type": "E1R_SIDEWAYS_MA_CONFLICT",
-          "fill_id": "bbf1bc9a71fc254b55565524b8aee8ad4c28807791f1d33e588446b5c110caa6",
-          "order_id": "7fc350686ea254f48a3f2db522d5b0f143c20e53796d7b023787bb9050bc8b78",
-          "origin_branch": "SIDEWAYS_MA_CONFLICT",
-          "remaining_cost_basis": 25862.250793616793,
-          "sideways_entry_rank": 1,
-          "sideways_entry_score": 214.4879962392463,
-          "size_units": 1.0,
-          "target_fraction_of_tradable_cash": 0.1
-        },
-        "quantity": 354.7496041430503,
-        "symbol": "RBLX",
-        "unrealized_pnl": 1836.5990073717803
-      },
-      "TFX": {
-        "avg_cost": 168.61844699699998,
-        "entry_date": "2026-11-24",
-        "last_price": 162.710007,
-        "last_update_date": "2026-12-21",
-        "market_value": 6568.415108075463,
-        "metadata": {
-          "candidate_top_n": 10,
-          "capital_fraction_of_tradable_cash": 0.3,
-          "capped_atr_entry": {
-            "atr20": 5.1091046,
-            "atr_as_of": "2026-11-23",
-            "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
-            "variant_id": "E1R_CAPPED_ATR_A0_V1"
-          },
-          "capped_atr_stop": {
-            "a0": 168.61844699699998,
-            "add_updates_stop_anchor": false,
-            "atr20": 5.1091046,
-            "atr_as_of": "2026-11-23",
-            "atr_frozen_for_cycle": true,
-            "block_same_day_reentry_after_hard_stop": false,
-            "distance": 20.234213639639997,
-            "distance_fraction": 0.12,
-            "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
-            "trigger_price": 148.38423335736,
-            "variant_id": "E1R_CAPPED_ATR_A0_V1"
-          },
-          "entry_execution_price": 168.61844699699998,
-          "entry_regime": "SIDEWAYS",
-          "entry_shares": 161.47538136546115,
-          "entry_subclass": "MA_CONFLICT",
-          "entry_type": "E1R_SIDEWAYS_MA_CONFLICT",
-          "fill_id": "7865987308673ef61cc819e6d6f3d42f2bc8efc07bf19054f11162f96dc0de22",
-          "last_fill_id": "7e757fa22d872505e8d7cda57f47e3d7f9581cad3a6055ae91d8c7cad948e565",
-          "last_order_id": "1aee94ac0722dc8ecf525bbcea8dcbb0f3b8b083d98a171a2c0f939fa8c4f249",
-          "order_id": "92932d5bd7e362629f46081fd43f684ca2a6ab224380dfa74a67a9308d390107",
-          "origin_branch": "SIDEWAYS_MA_CONFLICT",
-          "realized_cost_basis": 20420.796025569274,
-          "realized_pnl": -573.9432908657889,
-          "remaining_cost_basis": 6806.932008523092,
-          "sideways_entry_rank": 3,
-          "sideways_entry_score": 100.81724290332515,
-          "size_units": 0.5,
-          "target_fraction_of_tradable_cash": 0.1
-        },
-        "quantity": 40.36884534136529,
-        "symbol": "TFX",
-        "unrealized_pnl": -238.5169004476293
-      }
-    },
-    "positions_value": 37695.45116264292,
-    "total_equity": 270455.70830519404
+    "open_positions_count": 0,
+    "positions": {},
+    "positions_value": 0.0,
+    "total_equity": 269287.27237852477
   },
   "closed_trades": [
     {
@@ -302,6 +155,48 @@
       "quantity": 5.157554122297883,
       "realized_pnl": -100.72910531428943,
       "symbol": "EPAM"
+    },
+    {
+      "average_cost": 714.093385005,
+      "entry_date": "2026-11-24",
+      "execution_price": 717.02225001,
+      "exit_date": "2026-12-22",
+      "exit_reason": "sideways_ma_conflict_deactivated",
+      "fill_id": "ebfee5c594b280cb2ffb251dac7d96312a865bc0a4ea623ea8b96d537e1d5b25",
+      "is_sim_end": false,
+      "order_id": "0ffebf967eea17490d9308eb7742b252ffcc06a096e865e33353de592c1a3310",
+      "origin_branch": "SIDEWAYS_MA_CONFLICT",
+      "quantity": 4.766135740408401,
+      "realized_pnl": 13.959368179162093,
+      "symbol": "IDXX"
+    },
+    {
+      "average_cost": 72.90283200199998,
+      "entry_date": "2026-12-18",
+      "execution_price": 74.78514099899999,
+      "exit_date": "2026-12-22",
+      "exit_reason": "sideways_ma_conflict_deactivated",
+      "fill_id": "78ee4ddac950cc9c302ef9caa8fe3df002f254aa851022b5a9fb8cfd6a4a342e",
+      "is_sim_end": false,
+      "order_id": "a5a9b851d2286ebf3a485fbd454f6856838b504fc7409f03892f2c49bb9e120e",
+      "origin_branch": "SIDEWAYS_MA_CONFLICT",
+      "quantity": 354.7496041430503,
+      "realized_pnl": 667.7483715606555,
+      "symbol": "RBLX"
+    },
+    {
+      "average_cost": 168.61844699699998,
+      "entry_date": "2026-11-24",
+      "execution_price": 162.98684400599998,
+      "exit_date": "2026-12-22",
+      "exit_reason": "sideways_ma_conflict_deactivated",
+      "fill_id": "e6149765fc6621ed1a9d1d8c4a84a25a8aaad0dd13d77f2517f39f69f3104cd1",
+      "is_sim_end": false,
+      "order_id": "127a7b67abf6edbf250d6ba48f738f1b653d2bb8e526db0fa6aaf885123925db",
+      "origin_branch": "SIDEWAYS_MA_CONFLICT",
+      "quantity": 40.36884534136529,
+      "realized_pnl": -227.3413101676489,
+      "symbol": "TFX"
     }
   ],
   "engine_id": "FD-M3180125-SP500-TOP3-engine",
@@ -1208,12 +1103,26 @@
       "open_positions_count": 3,
       "positions_value": 37695.45116264292,
       "total_equity": 270455.70830519404
+    },
+    {
+      "cash": 269287.27237852477,
+      "date": "2026-12-22",
+      "open_positions_count": 0,
+      "positions_value": 0.0,
+      "total_equity": 269287.27237852477
+    },
+    {
+      "cash": 269287.27237852477,
+      "date": "2026-12-23",
+      "open_positions_count": 0,
+      "positions_value": 0.0,
+      "total_equity": 269287.27237852477
     }
   ],
   "first_forward_market_date": "2026-06-17",
-  "last_committed_date": "2026-12-21",
+  "last_committed_date": "2026-12-23",
   "metadata": {
-    "last_commit_date": "2026-12-21",
+    "last_commit_date": "2026-12-23",
     "last_decision_source": "E1RCoreEngine.step",
     "seed_contract_sha256": "c0e022679963499320b7c80a169fee33a8615e19f45a88cfcae13e151f11dadf",
     "seed_semantics": "PRE_SIM_END_CONTINUOUS_ACCOUNT_STATE",
@@ -1223,59 +1132,7 @@
     "sim_end_replayed": false,
     "unknown_pending_resolution": "EXPIRED_UNPROVEN_AT_FORWARD_BOUNDARY"
   },
-  "pending_orders": [
-    {
-      "branch": "SIDEWAYS_MA_CONFLICT",
-      "intent_type": "EXIT",
-      "metadata": {
-        "forced_branch_exit": true,
-        "origin_branch": "SIDEWAYS_MA_CONFLICT"
-      },
-      "order_id": "0ffebf967eea17490d9308eb7742b252ffcc06a096e865e33353de592c1a3310",
-      "quantity_delta": null,
-      "reason": "sideways_ma_conflict_deactivated",
-      "sequence": 1,
-      "side": "SELL",
-      "signal_date": "2026-12-21",
-      "status": "PENDING",
-      "symbol": "IDXX",
-      "target_quantity": 0.0
-    },
-    {
-      "branch": "SIDEWAYS_MA_CONFLICT",
-      "intent_type": "EXIT",
-      "metadata": {
-        "forced_branch_exit": true,
-        "origin_branch": "SIDEWAYS_MA_CONFLICT"
-      },
-      "order_id": "a5a9b851d2286ebf3a485fbd454f6856838b504fc7409f03892f2c49bb9e120e",
-      "quantity_delta": null,
-      "reason": "sideways_ma_conflict_deactivated",
-      "sequence": 2,
-      "side": "SELL",
-      "signal_date": "2026-12-21",
-      "status": "PENDING",
-      "symbol": "RBLX",
-      "target_quantity": 0.0
-    },
-    {
-      "branch": "SIDEWAYS_MA_CONFLICT",
-      "intent_type": "EXIT",
-      "metadata": {
-        "forced_branch_exit": true,
-        "origin_branch": "SIDEWAYS_MA_CONFLICT"
-      },
-      "order_id": "127a7b67abf6edbf250d6ba48f738f1b653d2bb8e526db0fa6aaf885123925db",
-      "quantity_delta": null,
-      "reason": "sideways_ma_conflict_deactivated",
-      "sequence": 3,
-      "side": "SELL",
-      "signal_date": "2026-12-21",
-      "status": "PENDING",
-      "symbol": "TFX",
-      "target_quantity": 0.0
-    }
-  ],
+  "pending_orders": [],
   "schema_version": "1.0.0",
   "seed_date": "2026-06-16"
 }
