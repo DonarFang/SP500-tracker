@@ -3,20 +3,20 @@
   "artifact_hashes": {
     "account_state.json": "476be7a34860b50865b84187d2b1775c356e0ccf53f4a4c48ec33cc09a56a303",
     "active_positions.json": "a419ae4d6a820820b354a55d993e754da9538fddad07bbd8fc30e5bd17c79f5c",
-    "engine_recommendations.json": "2c2b17107d728d70eb9227b536329727f12ffaf7d8d7633701271a284b04bce6",
-    "equity.json": "94a7a5177f303a30f2ea81059a1c952fb24d8b10f9778548078e41e3375a636a",
-    "manifest.json": "e882db9f8560f5f0aff89df63d74a15e655c7660f51c9942cbb7240f31b524b1",
+    "engine_recommendations.json": "ca404e141fb13a326ed979aeb5085936618458232d94963ca845ff1b949ae994",
+    "equity.json": "40b7dfdde2272a51561e88980fe87833ac943840888a5a3b3aa38e583f991ed9",
+    "manifest.json": "da0e07f40f3c5634e810c4a3dc8ff0c80dc099356fa1684e299d99172938ae4a",
     "manual_transactions.json": "93edefb73b34dd55784da00019648fac8faf9ed250d7c3f03aded7d10c2473b6",
-    "market_status.json": "46aa572cbea1347c1de73d4417d13b247050cf63234f70c28290eee338314256",
+    "market_status.json": "d6b59e35309be5099a65a0fd37a4d2bec91e52aa4d329bdf5b2b744bd14b172f",
     "reconciliation.json": "6c1db664439054b14cf5baade95beb5c1b194266ecf60003a2aab24c85fd8359",
-    "reference_top3.json": "7168cd19206c298c4268ad5ee3156946e7ea81c1fde323303d30c2f99727c1ff"
+    "reference_top3.json": "8cb470f8b58d61c6421d959a10e9010a6db74cf90d0f5817f4e10d78a461accd"
   },
   "automatic_execution_enabled": false,
-  "completed_at": "2026-12-24T06:36:41.613328+00:00",
+  "completed_at": "2026-12-25T06:47:45.295098+00:00",
   "decision": "PASS_LIVE_ACTIVE_DAILY",
-  "expected_execution_date": "2026-12-24",
-  "market_date": "2026-12-23",
+  "expected_execution_date": "2026-12-28",
+  "market_date": "2026-12-24",
   "opening_activated": true,
-  "result_hash": "82c6793ed3debed5d4d1aea349c96155532c4934657483d9f902d739d89a1a3c",
+  "result_hash": "82ccb1b21268bdc0d1327f4a1344ad98a4bb067fa1c2b29f0d3a10d8756a7789",
   "run_mode": "ACTIVE_RECOMMENDATION_ONLY"
 }
