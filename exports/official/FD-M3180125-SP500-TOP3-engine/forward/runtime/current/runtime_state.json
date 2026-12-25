@@ -1,9 +1,9 @@
 {
   "account": {
     "cash": 269287.27237852477,
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "metadata": {
-      "last_execution_date": "2026-12-23",
+      "last_execution_date": "2026-12-24",
       "sim_end_liquidation_replayed": false,
       "sim_end_performed": false,
       "source": "AE_STEP1_CANONICAL_5Y_NORMAL_EOD",
@@ -1117,12 +1117,19 @@
       "open_positions_count": 0,
       "positions_value": 0.0,
       "total_equity": 269287.27237852477
+    },
+    {
+      "cash": 269287.27237852477,
+      "date": "2026-12-24",
+      "open_positions_count": 0,
+      "positions_value": 0.0,
+      "total_equity": 269287.27237852477
     }
   ],
   "first_forward_market_date": "2026-06-17",
-  "last_committed_date": "2026-12-23",
+  "last_committed_date": "2026-12-24",
   "metadata": {
-    "last_commit_date": "2026-12-23",
+    "last_commit_date": "2026-12-24",
     "last_decision_source": "E1RCoreEngine.step",
     "seed_contract_sha256": "c0e022679963499320b7c80a169fee33a8615e19f45a88cfcae13e151f11dadf",
     "seed_semantics": "PRE_SIM_END_CONTINUOUS_ACCOUNT_STATE",
