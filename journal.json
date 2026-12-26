@@ -1,0 +1,46 @@
+{
+  "actuals": {},
+  "forecasts": {
+    "2026-12-28": {
+      "asof": "2026-12-24",
+      "calendar_ok": true,
+      "events": [],
+      "final": {
+        "J4": "light",
+        "M2of3": "light",
+        "Med5": "light"
+      },
+      "grades": {
+        "J4": "light",
+        "M2of3": "light",
+        "Med5": "light"
+      },
+      "input_hash": "377c4349861566110419d228245f51f1b74059a48a95aece1c1fd0d6d92cd291",
+      "parameter_year": 2026,
+      "prev_close": 7430.93017578125,
+      "saved_utc": "2026-12-26T14:40:56.008429+00:00",
+      "scope": "PAIR",
+      "scores": {
+        "M2of3": false,
+        "Med5": false,
+        "cut": 0.0,
+        "median": -2.394253617884702,
+        "z": {
+          "J2": -2.60468898239733,
+          "TS": -2.394253617884702,
+          "TV": -2.193137834966341
+        }
+      },
+      "source_commit": "821599251d09ccc3f65f21f586b7816a2e8128cc",
+      "source_final": "light",
+      "source_grade": "light",
+      "source_id": "8d70dd1b034ee749eeb3f6037b4f58aea08bd54a386d8ea4a40f3e14c960e550",
+      "source_utc": "2026-12-25T03:02:54.403282+00:00",
+      "target": "2026-12-28",
+      "vix": 14.82
+    }
+  },
+  "parameters": "bdf3b124a02dba180ae83c8ace356ac42830ceea0719fa22100d9afc632df310",
+  "schema": 1,
+  "start": "2026-12-28"
+}
