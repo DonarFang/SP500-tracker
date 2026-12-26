@@ -1,0 +1,70 @@
+name: MRV LV Shadow
+on:
+  workflow_run:
+    workflows: ["MRV Daily Observation"]
+    branches: [main]
+    types: [completed]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/mrv/lv_shadow.py', '.github/workflows/mrv-lv-shadow.yml']
+  schedule:
+    - cron: '41 10 * * 1-5'
+permissions:
+  contents: write
+concurrency:
+  group: mrv-lv-shadow-v1
+  cancel-in-progress: false
+jobs:
+  observe:
+    if: github.ref == 'refs/heads/main' && github.repository == 'DonarFang/SP500-tracker' && (github.event_name != 'workflow_run' || github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/mrv/lv_shadow.py
+            /scripts/mrv/j4_model.py
+            /scripts/mrv/vendor/live_calendar.py
+            /config/live_calendar/us_equity_calendar_v1.0.json
+            /config/mrv/J4.json
+            /exports/mrv/j4/predictions/
+            /exports/mrv/j4/actuals/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Record paired observations on separate branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch=refs/heads/mrv-lv-shadow-v1
+          folder=$(mktemp -d)
+          remote=$(git ls-remote --heads origin "$branch")
+          parent=()
+          old=''
+          if [[ -n "$remote" ]]; then
+            git fetch --depth=1 --no-tags origin "$branch"
+            old=$(git rev-parse FETCH_HEAD)
+            parent=(-p "$old")
+            git show "$old:journal.json" > "$folder/journal.json"
+            git show "$old:README.md" > "$folder/README.md"
+            [[ "$(git ls-tree --name-only "$old" | sort | paste -sd, -)" == "README.md,journal.json" ]]
+          fi
+          status=0
+          python3 -B scripts/mrv/lv_shadow.py "$folder" || status=$?
+          if [[ -s "$folder/journal.json" && -s "$folder/README.md" ]]; then
+            log=$(git hash-object -w "$folder/journal.json")
+            readme=$(git hash-object -w "$folder/README.md")
+            tree=$(printf '100644 blob %s\tREADME.md\n100644 blob %s\tjournal.json\n' "$readme" "$log" | git mktree)
+            if [[ -z "$old" || "$tree" != "$(git rev-parse "$old^{tree}")" ]]; then
+              git config user.name 'github-actions[bot]'
+              git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+              commit=$(git commit-tree "$tree" "${parent[@]}" -m "MRV LV: paired research observations")
+              git push origin "$commit:$branch"
+            fi
+          fi
+          exit "$status"
