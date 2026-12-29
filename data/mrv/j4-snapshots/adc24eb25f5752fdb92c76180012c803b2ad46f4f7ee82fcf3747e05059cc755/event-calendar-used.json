@@ -1,0 +1,151 @@
+{
+  "coverage_end": "2026-12-31",
+  "coverage_start": "2026-01-01",
+  "events": [
+    {
+      "date": "2026-01-09",
+      "event": "NFP"
+    },
+    {
+      "date": "2026-01-13",
+      "event": "CPI"
+    },
+    {
+      "date": "2026-01-28",
+      "event": "FOMC"
+    },
+    {
+      "date": "2026-02-11",
+      "event": "NFP"
+    },
+    {
+      "date": "2026-02-13",
+      "event": "CPI"
+    },
+    {
+      "date": "2026-03-06",
+      "event": "NFP"
+    },
+    {
+      "date": "2026-03-11",
+      "event": "CPI"
+    },
+    {
+      "date": "2026-03-18",
+      "event": "FOMC"
+    },
+    {
+      "date": "2026-04-03",
+      "event": "NFP"
+    },
+    {
+      "date": "2026-04-10",
+      "event": "CPI"
+    },
+    {
+      "date": "2026-04-29",
+      "event": "FOMC"
+    },
+    {
+      "date": "2026-05-08",
+      "event": "NFP"
+    },
+    {
+      "date": "2026-05-12",
+      "event": "CPI"
+    },
+    {
+      "date": "2026-06-05",
+      "event": "NFP"
+    },
+    {
+      "date": "2026-06-10",
+      "event": "CPI"
+    },
+    {
+      "date": "2026-06-17",
+      "event": "FOMC"
+    },
+    {
+      "date": "2026-07-02",
+      "event": "NFP"
+    },
+    {
+      "date": "2026-07-14",
+      "event": "CPI"
+    },
+    {
+      "date": "2026-07-29",
+      "event": "FOMC"
+    },
+    {
+      "date": "2026-08-07",
+      "event": "NFP"
+    },
+    {
+      "date": "2026-08-12",
+      "event": "CPI"
+    },
+    {
+      "date": "2026-09-04",
+      "event": "NFP"
+    },
+    {
+      "date": "2026-09-11",
+      "event": "CPI"
+    },
+    {
+      "date": "2026-09-16",
+      "event": "FOMC"
+    },
+    {
+      "date": "2026-10-02",
+      "event": "NFP"
+    },
+    {
+      "date": "2026-10-14",
+      "event": "CPI"
+    },
+    {
+      "date": "2026-10-28",
+      "event": "FOMC"
+    },
+    {
+      "date": "2026-11-06",
+      "event": "NFP"
+    },
+    {
+      "date": "2026-11-10",
+      "event": "CPI"
+    },
+    {
+      "date": "2026-12-04",
+      "event": "NFP"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "FOMC"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "CPI"
+    }
+  ],
+  "schema": "MRV_LOCAL_EVENTS_1",
+  "sources": {
+    "BLS": {
+      "raw": "BLS.gz",
+      "retrieved_utc": "2026-12-15T16:44:45.597359+00:00",
+      "sha256": "1e1c700ec73ff073c990663942763dc8a3fd220eaf8f62f33a5d1ac00ccdf26c",
+      "url": "https://www.bls.gov/schedule/2026/home.htm"
+    },
+    "FED": {
+      "raw": "FED.gz",
+      "retrieved_utc": "2026-12-15T16:44:45.706882+00:00",
+      "sha256": "68eae66614e28d3b7c24318bc1bff53cba989ef9e857499a1ae799658b5210c2",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+  },
+  "timezone": "America/New_York",
+  "verified_utc": "2026-12-15T16:44:45.711975+00:00"
+}
