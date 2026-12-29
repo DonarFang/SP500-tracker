@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "branch": "SIDEWAYS_MA_CONFLICT",
+    "intent_type": "BUY",
+    "metadata": {
+      "candidate_top_n": 10,
+      "capital_fraction_of_tradable_cash": 0.3,
+      "capped_atr_entry": {
+        "atr20": 8.534998849999997,
+        "atr_as_of": "2026-12-28",
+        "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
+        "variant_id": "E1R_CAPPED_ATR_A0_V1"
+      },
+      "entry_regime": "SIDEWAYS",
+      "entry_subclass": "MA_CONFLICT",
+      "entry_type": "E1R_SIDEWAYS_MA_CONFLICT",
+      "origin_branch": "SIDEWAYS_MA_CONFLICT",
+      "sideways_entry_rank": 2,
+      "sideways_entry_score": 162.79789779801186,
+      "target_fraction_of_tradable_cash": 0.1
+    },
+    "order_id": "92d3a9f07b085a3e18ac8dd50276f0bdffe3e2ad9c83d812d20d8fa9fba356d4",
+    "quantity_delta": null,
+    "reason": "sideways_ma_conflict_ranked_entry",
+    "sequence": 1,
+    "side": "BUY",
+    "signal_date": "2026-12-28",
+    "status": "PENDING",
+    "symbol": "CHTR",
+    "target_quantity": null
+  },
+  {
+    "branch": "SIDEWAYS_MA_CONFLICT",
+    "intent_type": "BUY",
+    "metadata": {
+      "candidate_top_n": 10,
+      "capital_fraction_of_tradable_cash": 0.3,
+      "capped_atr_entry": {
+        "atr20": 9.78249835,
+        "atr_as_of": "2026-12-28",
+        "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
+        "variant_id": "E1R_CAPPED_ATR_A0_V1"
+      },
+      "entry_regime": "SIDEWAYS",
+      "entry_subclass": "MA_CONFLICT",
+      "entry_type": "E1R_SIDEWAYS_MA_CONFLICT",
+      "origin_branch": "SIDEWAYS_MA_CONFLICT",
+      "sideways_entry_rank": 3,
+      "sideways_entry_score": 133.0407379245724,
+      "target_fraction_of_tradable_cash": 0.1
+    },
+    "order_id": "189d8580b2b64a080f9297dca2c859ff9efc89e58acc53e434203fd1147f5060",
+    "quantity_delta": null,
+    "reason": "sideways_ma_conflict_ranked_entry",
+    "sequence": 2,
+    "side": "BUY",
+    "signal_date": "2026-12-28",
+    "status": "PENDING",
+    "symbol": "FTNT",
+    "target_quantity": null
+  },
+  {
+    "branch": "SIDEWAYS_MA_CONFLICT",
+    "intent_type": "BUY",
+    "metadata": {
+      "candidate_top_n": 10,
+      "capital_fraction_of_tradable_cash": 0.3,
+      "capped_atr_entry": {
+        "atr20": 3.5537497,
+        "atr_as_of": "2026-12-28",
+        "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
+        "variant_id": "E1R_CAPPED_ATR_A0_V1"
+      },
+      "entry_regime": "SIDEWAYS",
+      "entry_subclass": "MA_CONFLICT",
+      "entry_type": "E1R_SIDEWAYS_MA_CONFLICT",
+      "origin_branch": "SIDEWAYS_MA_CONFLICT",
+      "sideways_entry_rank": 1,
+      "sideways_entry_score": 210.35256727266813,
+      "target_fraction_of_tradable_cash": 0.1
+    },
+    "order_id": "971dd654f112133828d23b5552cc7a276d7b3770b12cb6e5aee469a658716ff6",
+    "quantity_delta": null,
+    "reason": "sideways_ma_conflict_ranked_entry",
+    "sequence": 3,
+    "side": "BUY",
+    "signal_date": "2026-12-28",
+    "status": "PENDING",
+    "symbol": "RBLX",
+    "target_quantity": null
+  }
+]
