@@ -1,5 +1,12 @@
 {
-  "actuals": {},
+  "actuals": {
+    "2026-12-28": {
+      "label": "light",
+      "loss": 0.006974911202089293,
+      "low": 7379.10009765625,
+      "recorded_utc": "2026-12-29T04:38:41.049801+00:00"
+    }
+  },
   "forecasts": {
     "2026-12-28": {
       "asof": "2026-12-24",
@@ -38,6 +45,44 @@
       "source_utc": "2026-12-25T03:02:54.403282+00:00",
       "target": "2026-12-28",
       "vix": 14.82
+    },
+    "2026-12-29": {
+      "asof": "2026-12-28",
+      "calendar_ok": true,
+      "events": [],
+      "final": {
+        "J4": "light",
+        "M2of3": "light",
+        "Med5": "light"
+      },
+      "grades": {
+        "J4": "light",
+        "M2of3": "light",
+        "Med5": "light"
+      },
+      "input_hash": "665adb6d62ef37f4f53f99ff22358907c501c66343984aaf31c9fdb34e964edf",
+      "parameter_year": 2026,
+      "prev_close": 7418.97021484375,
+      "saved_utc": "2026-12-29T04:39:00.020928+00:00",
+      "scope": "PAIR",
+      "scores": {
+        "M2of3": false,
+        "Med5": false,
+        "cut": 0.0,
+        "median": -1.4060431840996028,
+        "z": {
+          "J2": -1.4060431840996028,
+          "TS": -1.304273453290992,
+          "TV": -1.4122855187270948
+        }
+      },
+      "source_commit": "9cbc0a9106bc8cfb477473c94e43f6fbe4cc9125",
+      "source_final": "light",
+      "source_grade": "light",
+      "source_id": "adc24eb25f5752fdb92c76180012c803b2ad46f4f7ee82fcf3747e05059cc755",
+      "source_utc": "2026-12-29T04:38:41.049801+00:00",
+      "target": "2026-12-29",
+      "vix": 15.43
     }
   },
   "parameters": "bdf3b124a02dba180ae83c8ace356ac42830ceea0719fa22100d9afc632df310",
