@@ -1,0 +1,35 @@
+{
+  "automatic_execution": false,
+  "effective_signal_date": "2026-10-07",
+  "expected_execution_date": "2026-12-30",
+  "lss07": {
+    "changed_symbols": [],
+    "effective_signal_date": "2026-10-07",
+    "evaluations": [],
+    "status": "EVALUATED",
+    "version": "LSS07-SP500-FROZEN-1.0"
+  },
+  "recommendation_only": true,
+  "recommendations": [
+    {
+      "action": "BUY",
+      "reason": "sideways_ma_conflict_ranked_entry",
+      "symbol": "RBLX",
+      "target_shares": "38.172109633033735"
+    },
+    {
+      "action": "BUY",
+      "reason": "sideways_ma_conflict_ranked_entry",
+      "symbol": "CHTR",
+      "target_shares": "16.47900181891412"
+    },
+    {
+      "action": "BUY",
+      "reason": "sideways_ma_conflict_ranked_entry",
+      "symbol": "FTNT",
+      "target_shares": "14.493694561808594"
+    }
+  ],
+  "signal_date": "2026-12-29",
+  "strategy_version": "LSS07-SP500-FROZEN-1.0"
+}
