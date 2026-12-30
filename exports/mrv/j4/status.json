@@ -1,7 +1,7 @@
 {
   "calendar_health": {
     "ANNUAL_PREPARATION": {
-      "checked_utc": "2026-12-29T09:28:10.609632+00:00",
+      "checked_utc": "2026-12-30T03:29:34.204887+00:00",
       "current_year": 2026,
       "next_year": 2027,
       "preparation_enabled": true,
@@ -11,8 +11,8 @@
         "2026": {
           "available": true,
           "error": null,
-          "last_attempt_utc": "2026-12-15T16:44:45.204462+00:00",
-          "next_attempt_utc": "2026-12-29T16:44:45.204462+00:00",
+          "last_attempt_utc": "2026-12-30T03:29:34.204887+00:00",
+          "next_attempt_utc": "2027-01-13T03:29:34.204887+00:00",
           "pending_changes": false,
           "review_status": "VERIFIED_UNCHANGED",
           "year": 2026
@@ -20,8 +20,8 @@
         "2027": {
           "available": true,
           "error": null,
-          "last_attempt_utc": "2026-12-15T16:44:45.204462+00:00",
-          "next_attempt_utc": "2026-12-29T16:44:45.204462+00:00",
+          "last_attempt_utc": "2026-12-30T03:29:34.204887+00:00",
+          "next_attempt_utc": "2027-01-13T03:29:34.204887+00:00",
           "pending_changes": false,
           "review_status": "VERIFIED_UNCHANGED",
           "year": 2027
@@ -32,21 +32,21 @@
       "calendar_mode": "LOCAL_VERIFIED",
       "coverage_end": "2026-12-31",
       "coverage_start": "2026-01-01",
-      "last_attempt_utc": "2026-12-15T16:44:45.204462+00:00",
+      "last_attempt_utc": "2026-12-30T03:29:34.204887+00:00",
       "pending_changes": false,
-      "review_due_utc": "2026-12-29T16:44:45.711975+00:00",
+      "review_due_utc": "2027-01-13T03:29:34.331060+00:00",
       "review_error": null,
       "review_overdue": false,
       "review_status": "VERIFIED_UNCHANGED",
-      "verified_utc": "2026-12-15T16:44:45.711975+00:00",
+      "verified_utc": "2026-12-30T03:29:34.331060+00:00",
       "year": 2026
     }
   },
-  "checked_utc": "2026-12-29T09:28:10.784951+00:00",
-  "feature_date": "2026-12-28",
+  "checked_utc": "2026-12-30T03:29:35.066173+00:00",
+  "feature_date": "2026-12-29",
   "model": "J4_joint",
-  "prediction_id": "adc24eb25f5752fdb92c76180012c803b2ad46f4f7ee82fcf3747e05059cc755",
-  "run_mode": "REUSE_VERIFIED",
+  "prediction_id": "47f9e4fce7e3a28cc9acd0e641645ff2f7858fc575f1ec41cc782b51222bddc8",
+  "run_mode": "NEW_INFERENCE",
   "status": "READY",
-  "target_date": "2026-12-29"
+  "target_date": "2026-12-30"
 }

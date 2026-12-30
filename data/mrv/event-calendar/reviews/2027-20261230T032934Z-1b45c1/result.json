@@ -1,0 +1,21 @@
+{
+  "attempted_utc": "2026-12-30T03:29:34.204887+00:00",
+  "candidate": "data/mrv/event-calendar/reviews/2027-20261230T032934Z-1b45c1/candidate.json",
+  "changes": {
+    "added": [],
+    "removed": []
+  },
+  "compatibility": {
+    "evidence_class": "ENGINEERING_ONLY",
+    "feature_date": "2026-12-31",
+    "golden": 49,
+    "model": "J4_joint",
+    "status": "PASS",
+    "target_date": "2027-01-04",
+    "year": 2027
+  },
+  "error": null,
+  "next_attempt_utc": "2027-01-13T03:29:34.204887+00:00",
+  "status": "VERIFIED_UNCHANGED",
+  "year": 2027
+}
