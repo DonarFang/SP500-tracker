@@ -124,8 +124,8 @@
     (fixed.length&&live.length?'<details data-key="dec"><summary>历史回放 · '+span(fixed)+'</summary>'+accuracy(fixed)+'</details>':'')+'</details>';
   }
   function historyTable(h){
-    return '<details data-key="history"><summary>C1 逐日预警与收盘结果</summary><p class="mrv-muted">收盘实际按收盘涨跌幅判定。中度按收盘、严重按盘中优先的结果另列为“综合”。回放不是当时的 C1 预警。</p><div class="mrv-table"><table><thead><tr><th>目标日</th><th>预警</th><th>收盘涨跌</th><th>收盘实际</th><th>综合</th><th>记录</th></tr></thead><tbody>'+
-      h.slice().reverse().map(r=>'<tr><td>'+esc(r.target_date)+'</td><td>'+gradeName(r.final_grade)+'</td><td>'+(r.actual?((r.actual.close/r.prev-1)*100).toFixed(2)+'%':'—')+'</td><td>'+(r.actual?gradeName(r.actual.close_grade):'待结算')+'</td><td>'+(r.actual?gradeName(r.actual.hybrid):'—')+'</td><td>'+(r.evidence==='PREOPEN'?'开盘前':'回放')+' · '+esc(reasons[r.reason])+'</td></tr>').join('')+'</tbody></table></div></details>';
+    return '<details data-key="history"><summary>C1 逐日预警与收盘结果</summary><p class="mrv-muted">“收盘实际”按 SPX 收盘价相对前收盘价的变化判定。回放记录不计入前瞻表现。</p><div class="mrv-table"><table><thead><tr><th>目标日</th><th>预警</th><th>收盘涨跌</th><th>收盘实际</th><th>记录</th></tr></thead><tbody>'+
+      h.slice().reverse().map(r=>'<tr><td>'+esc(r.target_date)+'</td><td>'+gradeName(r.final_grade)+'</td><td>'+(r.actual?((r.actual.close/r.prev-1)*100).toFixed(2)+'%':'—')+'</td><td>'+(r.actual?gradeName(r.actual.close_grade):'待结算')+'</td><td>'+(r.evidence==='PREOPEN'?'开盘前':'回放')+' · '+esc(reasons[r.reason])+'</td></tr>').join('')+'</tbody></table></div></details>';
   }
 
 
@@ -165,8 +165,8 @@
       </div>
       ${stats(h||[])}
       <section class="j4-outlook" data-mrv-outlook aria-label="未来两周重要数据与事件">${outlookHTML}</section>
-      <footer class="j4-audit"><p class="mrv-muted">中度按收盘跌幅评估，盘中跌超 2.5% 优先判严重。轻度预警仍有漏报可能。</p>
-      ${p?`<details data-key="method"><summary>计算口径与来源</summary><dl><dt>模型与依据</dt><dd>J4-LV-C1 v1.0 · 冻结 2026 年参数。前收 VIX ${esc(p.vix.toFixed(2))} · ${normal}。仅原轻度、前收 VIX ≤ 20、日历核验正常且不在事件窗口时检查 S1、S2-HL 或 E3，命中升为中度。</dd><dt>C1 计算时间（UTC）</dt><dd>${esc(p.generated_utc)}${p.is_revision?' · 修订版，首次记录保留':''}</dd><dt>结算口径</dt><dd>相对前收，收盘跌幅 ≤ 1.2% 为轻度，&gt; 1.2% 至 2.5% 为中度，&gt; 2.5% 为严重。综合口径优先将盘中跌幅 &gt; 2.5% 判为严重。收盘准确率只看收盘。事件日及下一交易日优先预警严重。</dd><dt>数据</dt><dd>SPX 日线与 CBOE VIX 收盘值；BLS、Fed 发布日历。仅 T 收盘及以前价格，无盘前输入。</dd></dl></details>`:''}
+      <footer class="j4-audit"><p class="mrv-muted">轻度、中度、严重均按 SPX 收盘价相对前收盘价的跌幅判定。盘中极端跌幅仅在后台留存，不计入收盘预测准确率。轻度预警仍有漏报可能。</p>
+      ${p?`<details data-key="method"><summary>计算口径与来源</summary><dl><dt>模型与依据</dt><dd>J4-LV-C1 v1.0 · 冻结 2026 年参数。前收 VIX ${esc(p.vix.toFixed(2))} · ${normal}。仅原轻度、前收 VIX ≤ 20、日历核验正常且不在事件窗口时检查 S1、S2-HL 或 E3，命中升为中度。</dd><dt>C1 计算时间（UTC）</dt><dd>${esc(p.generated_utc)}${p.is_revision?' · 修订版，首次记录保留':''}</dd><dt>结算口径</dt><dd>相对前收，收盘跌幅 ≤ 1.2% 为轻度，&gt; 1.2% 至 2.5% 为中度，&gt; 2.5% 为严重。事件日及下一交易日优先预警严重，实际等级仍按收盘跌幅判定。</dd><dt>数据</dt><dd>SPX 日线与 CBOE VIX 收盘值；BLS、Fed 发布日历。仅 T 收盘及以前价格，无盘前输入。</dd></dl></details>`:''}
       <details data-key="calendar"><summary>日历状态与来源</summary>
       ${localCalendar?`<p class="${calendarOverdue||localCalendar.pending_changes?'mrv-warning':'mrv-muted'}">事件日历：本地核实版，每14天复核。上次核实 ${esc(localCalendar.verified_utc?.slice(0,10))}；下次复核 ${esc(localCalendar.review_due_utc?.slice(0,10))}；覆盖至 ${esc(localCalendar.coverage_end)}。${localCalendar.pending_changes?' 检测到日期变更，等待核实；暂沿用原日历。':calendarOverdue?' 复核逾期，暂沿用原日历；近期改期可能尚未纳入。':''}</p>`:cacheNames.length?`<p class="mrv-warning">此记录使用旧版事件日历缓存，请等待新版每日运行。</p>`:''}
       ${annual?.preparation_enabled?`<p class="${next?.available&&!next?.pending_changes?'mrv-muted':'mrv-warning'}">跨年准备：${esc(annual.next_year)} 年事件日历${esc(annualLabel)}。每14天检查。${next?.next_attempt_utc?'下次尝试 '+esc(next.next_attempt_utc.slice(0,10))+'。':''}${next?.error?'原因：'+esc(next.error):''}</p>`:''}
