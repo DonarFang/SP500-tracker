@@ -1,8 +1,8 @@
 {
   "cash": 188501.09066496737,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "metadata": {
-    "last_execution_date": "2026-12-29",
+    "last_execution_date": "2026-12-30",
     "sim_end_liquidation_replayed": false,
     "sim_end_performed": false,
     "source": "AE_STEP1_CANONICAL_5Y_NORMAL_EOD",
@@ -14,9 +14,9 @@
     "CHTR": {
       "avg_cost": 187.227032993,
       "entry_date": "2026-12-29",
-      "last_price": 182.949997,
-      "last_update_date": "2026-12-29",
-      "market_value": 26313.564278739195,
+      "last_price": 179.199997,
+      "last_update_date": "2026-12-30",
+      "market_value": 25774.204521082178,
       "metadata": {
         "candidate_top_n": 10,
         "capital_fraction_of_tradable_cash": 0.3,
@@ -55,14 +55,14 @@
       },
       "quantity": 143.82926870853785,
       "symbol": "CHTR",
-      "unrealized_pnl": -615.1629591132848
+      "unrealized_pnl": -1154.5227167703017
     },
     "FTNT": {
       "avg_cost": 209.89969200199997,
       "entry_date": "2026-12-29",
-      "last_price": 208.009995,
-      "last_update_date": "2026-12-29",
-      "market_value": 26686.291745719598,
+      "last_price": 214.820007,
+      "last_update_date": "2026-12-30",
+      "market_value": 27559.9707582298,
       "metadata": {
         "candidate_top_n": 10,
         "capital_fraction_of_tradable_cash": 0.3,
@@ -101,14 +101,14 @@
       },
       "quantity": 128.29331468288146,
       "symbol": "FTNT",
-      "unrealized_pnl": -242.4354921328789
+      "unrealized_pnl": 631.2435203773201
     },
     "RBLX": {
       "avg_cost": 79.77969699699999,
       "entry_date": "2026-12-29",
-      "last_price": 78.980003,
-      "last_update_date": "2026-12-29",
-      "market_value": 26658.799645625953,
+      "last_price": 79.050003,
+      "last_update_date": "2026-12-30",
+      "market_value": 26682.427347630397,
       "metadata": {
         "candidate_top_n": 10,
         "capital_fraction_of_tradable_cash": 0.3,
@@ -147,9 +147,9 @@
       },
       "quantity": 337.53860006343575,
       "symbol": "RBLX",
-      "unrealized_pnl": -269.9275922265105
+      "unrealized_pnl": -246.29989022206752
     }
   },
-  "positions_value": 79658.65567008474,
-  "total_equity": 268159.7463350521
+  "positions_value": 80016.60262694237,
+  "total_equity": 268517.69329190976
 }
