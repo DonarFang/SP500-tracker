@@ -2,7 +2,7 @@ name: MRV Daily Observation
 on:
   push:
     branches: [main]
-    paths: ['scripts/mrv/j4_daily.py', 'scripts/mrv/j4_model.py', 'config/mrv/J4.json', '.github/workflows/mrv-daily.yml']
+    paths: ['scripts/mrv/c1_daily.py', 'scripts/mrv/j4_daily.py', 'scripts/mrv/j4_model.py', 'config/mrv/J4.json', '.github/workflows/mrv-daily.yml']
   workflow_dispatch:
   schedule:
     - cron: '15 23 * * 1-5'
@@ -30,6 +30,9 @@ jobs:
         id: compute
         continue-on-error: true
         run: python3 scripts/mrv/j4_daily.py --report-root "$RUNNER_TEMP/mrv-evidence"
+      - name: Publish C1 from verified J4 inputs
+        if: steps.compute.outcome == 'success'
+        run: python3 -B scripts/mrv/c1_daily.py
       - name: Commit only MRV observations
         if: always()
         run: |
