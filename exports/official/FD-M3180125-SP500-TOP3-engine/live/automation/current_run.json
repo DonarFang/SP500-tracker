@@ -3,20 +3,20 @@
   "artifact_hashes": {
     "account_state.json": "476be7a34860b50865b84187d2b1775c356e0ccf53f4a4c48ec33cc09a56a303",
     "active_positions.json": "a419ae4d6a820820b354a55d993e754da9538fddad07bbd8fc30e5bd17c79f5c",
-    "engine_recommendations.json": "1ece4b404eacd61721e26addeccde49a639f72117e1c488c0f4f43e9961e0c5c",
-    "equity.json": "dbc68db903873f35015d1231f9dadd32062d04b9e1fb844a400db8aec4c199a6",
-    "manifest.json": "21617ad2f29e2369ee9f993cf82cecbccfd50750bfe2af6349276dcfae6b3d85",
+    "engine_recommendations.json": "e8fcfb79be442ca47785ff57d048d19d0d4d698f92c70a7c47b51783f4b53033",
+    "equity.json": "db4a95120b8e130b2d0a0f7c273066e96b2f498b9bd408c7492597d73d19ad9a",
+    "manifest.json": "8201b1eaa89e9cc799d3be16a4b3d99f6a115976108caae243b7190e2e430bbd",
     "manual_transactions.json": "93edefb73b34dd55784da00019648fac8faf9ed250d7c3f03aded7d10c2473b6",
-    "market_status.json": "bb0c7938f3b8bd9fec8773817ec6190aaf60db4fdeabd54685063624608b7c1c",
-    "reconciliation.json": "a3dbb6fd99db53069e1366e7e61f7eb0867e6e87d0aef69fc3cfdbfbec685c86",
-    "reference_top3.json": "cdfa92e936a45e061115c1e3646111b24e66aa11c8d4ddeb6f129cecdc4fa378"
+    "market_status.json": "5fca7fd902192d046a4db34624f0a6eb42f69e8e101e736c9610bd28a34d9513",
+    "reconciliation.json": "f3729436a144c612069a52163ea2291468217b88b500d595e22401099b015365",
+    "reference_top3.json": "c099e38e2186a1bf7ce6cea23a81f666088a5d44dfdee915b6367a77c5879e70"
   },
   "automatic_execution_enabled": false,
-  "completed_at": "2026-12-30T07:01:46.636121+00:00",
+  "completed_at": "2026-12-31T07:06:35.575711+00:00",
   "decision": "PASS_LIVE_ACTIVE_DAILY",
-  "expected_execution_date": "2026-12-30",
-  "market_date": "2026-12-29",
+  "expected_execution_date": "2026-12-31",
+  "market_date": "2026-12-30",
   "opening_activated": true,
-  "result_hash": "1ef14fa75262c49d3b04afa6e8f0eaba521ec6dbc0dced510f8ca55c4b330ee3",
+  "result_hash": "760248466ea4c27ddc26e0567285638bdf724bd4343bc0cfb61e481da391b22f",
   "run_mode": "ACTIVE_RECOMMENDATION_ONLY"
 }
