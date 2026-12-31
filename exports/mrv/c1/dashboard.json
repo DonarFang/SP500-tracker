@@ -1,0 +1,517 @@
+{
+  "history": [
+    {
+      "actual": {
+        "close": 7405.97998046875,
+        "close_grade": "light",
+        "close_source_id": "9e8aef9bd6c6dfa3dd33ad396f89c1aa267730f74c114bad6d6cc127f0b75669",
+        "hybrid": "light",
+        "intraday": "light",
+        "low": 7345.47021484375
+      },
+      "asof": "2026-12-02",
+      "base_grade": "light",
+      "c1_grade": "light",
+      "calendar_ok": false,
+      "events": [],
+      "evidence": "REPLAY",
+      "final_grade": "light",
+      "id": "d1fa06703a3e5c939a8cf89de078ad3a08454e48abb30f6e404f87d76868b982",
+      "prev": 7401.259765625,
+      "raw_grade": "light",
+      "reason": "CALENDAR_HOLD",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-03",
+      "vix": 18.38
+    },
+    {
+      "actual": {
+        "close": 7297.06982421875,
+        "close_grade": "moderate",
+        "close_source_id": "12578360cf5e49febf0c75174cfb1f7c7438e70e6e217a7dea7599102026561f",
+        "hybrid": "moderate",
+        "intraday": "moderate",
+        "low": 7269.2001953125
+      },
+      "asof": "2026-12-03",
+      "base_grade": "severe",
+      "c1_grade": "light",
+      "calendar_ok": false,
+      "events": [
+        [
+          "2026-12-04",
+          "NFP",
+          "发布日"
+        ]
+      ],
+      "evidence": "REPLAY",
+      "final_grade": "severe",
+      "id": "9e8aef9bd6c6dfa3dd33ad396f89c1aa267730f74c114bad6d6cc127f0b75669",
+      "prev": 7405.97998046875,
+      "raw_grade": "light",
+      "reason": "EVENT",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-04",
+      "vix": 18.46
+    },
+    {
+      "actual": {
+        "close": 7222.5400390625,
+        "close_grade": "light",
+        "close_source_id": "809014476b724873bed9c0502a2216f8db2c64790c89d824bb2922fa0366be1b",
+        "hybrid": "light",
+        "intraday": "moderate",
+        "low": 7200.669921875
+      },
+      "asof": "2026-12-04",
+      "base_grade": "severe",
+      "c1_grade": "light",
+      "calendar_ok": false,
+      "events": [
+        [
+          "2026-12-04",
+          "NFP",
+          "发布后首个交易日"
+        ]
+      ],
+      "evidence": "REPLAY",
+      "final_grade": "severe",
+      "id": "12578360cf5e49febf0c75174cfb1f7c7438e70e6e217a7dea7599102026561f",
+      "prev": 7297.06982421875,
+      "raw_grade": "light",
+      "reason": "EVENT",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-07",
+      "vix": 21.67
+    },
+    {
+      "actual": {
+        "close": 7257.080078125,
+        "close_grade": "light",
+        "close_source_id": "e3b7056a1e5f0e6d89c095a3ecdcc747906ffe6f9588843942cc2820b1fd5e0b",
+        "hybrid": "light",
+        "intraday": "light",
+        "low": 7204.89013671875
+      },
+      "asof": "2026-12-07",
+      "base_grade": "light",
+      "c1_grade": "light",
+      "calendar_ok": false,
+      "events": [],
+      "evidence": "REPLAY",
+      "final_grade": "light",
+      "id": "809014476b724873bed9c0502a2216f8db2c64790c89d824bb2922fa0366be1b",
+      "prev": 7222.5400390625,
+      "raw_grade": "light",
+      "reason": "HIGH_VIX",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-08",
+      "vix": 23.26
+    },
+    {
+      "actual": {
+        "close": 7258.06982421875,
+        "close_grade": "light",
+        "close_source_id": "c44bacf16580fe1ac8be2769e647df2a39ab41f8fd0cfe6a57cd1bf5084eeb57",
+        "hybrid": "light",
+        "intraday": "moderate",
+        "low": 7157.31005859375
+      },
+      "asof": "2026-12-08",
+      "base_grade": "severe",
+      "c1_grade": "light",
+      "calendar_ok": false,
+      "events": [
+        [
+          "2026-12-09",
+          "FOMC",
+          "发布日"
+        ]
+      ],
+      "evidence": "REPLAY",
+      "final_grade": "severe",
+      "id": "e3b7056a1e5f0e6d89c095a3ecdcc747906ffe6f9588843942cc2820b1fd5e0b",
+      "prev": 7257.080078125,
+      "raw_grade": "light",
+      "reason": "EVENT",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-09",
+      "vix": 21.83
+    },
+    {
+      "actual": {
+        "close": 7046.56982421875,
+        "close_grade": "severe",
+        "close_source_id": "bc2715ed9442f8bfcbead1cf62d6b9dd793e83e46c6ecca0617773322039aa43",
+        "hybrid": "severe",
+        "intraday": "severe",
+        "low": 7038.669921875
+      },
+      "asof": "2026-12-09",
+      "base_grade": "severe",
+      "c1_grade": "light",
+      "calendar_ok": false,
+      "events": [
+        [
+          "2026-12-09",
+          "FOMC",
+          "发布后首个交易日"
+        ],
+        [
+          "2026-12-10",
+          "CPI",
+          "发布日"
+        ]
+      ],
+      "evidence": "REPLAY",
+      "final_grade": "severe",
+      "id": "c44bacf16580fe1ac8be2769e647df2a39ab41f8fd0cfe6a57cd1bf5084eeb57",
+      "prev": 7258.06982421875,
+      "raw_grade": "light",
+      "reason": "EVENT",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-10",
+      "vix": 20.73
+    },
+    {
+      "actual": {
+        "close": 7066.169921875,
+        "close_grade": "light",
+        "close_source_id": "43063baef915aa475beb264e385d5df916c681537aa6deec11834dd52caa8350",
+        "hybrid": "light",
+        "intraday": "light",
+        "low": 7029.1298828125
+      },
+      "asof": "2026-12-10",
+      "base_grade": "severe",
+      "c1_grade": "light",
+      "calendar_ok": false,
+      "events": [
+        [
+          "2026-12-10",
+          "CPI",
+          "发布后首个交易日"
+        ]
+      ],
+      "evidence": "REPLAY",
+      "final_grade": "severe",
+      "id": "bc2715ed9442f8bfcbead1cf62d6b9dd793e83e46c6ecca0617773322039aa43",
+      "prev": 7046.56982421875,
+      "raw_grade": "light",
+      "reason": "EVENT",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-11",
+      "vix": 26.23
+    },
+    {
+      "actual": {
+        "close": 6984.580078125,
+        "close_grade": "light",
+        "close_source_id": "8c8a3b2c4f95f818bc8a4fa2afdda3c85f9b981908eec6b1f7810b9a82f22305",
+        "hybrid": "light",
+        "intraday": "light",
+        "low": 6983.68994140625
+      },
+      "asof": "2026-12-11",
+      "base_grade": "light",
+      "c1_grade": "light",
+      "calendar_ok": false,
+      "events": [],
+      "evidence": "REPLAY",
+      "final_grade": "light",
+      "id": "43063baef915aa475beb264e385d5df916c681537aa6deec11834dd52caa8350",
+      "prev": 7066.169921875,
+      "raw_grade": "light",
+      "reason": "HIGH_VIX",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-14",
+      "vix": 23.25
+    },
+    {
+      "actual": {
+        "close": 6893.4599609375,
+        "close_grade": "moderate",
+        "close_source_id": "9a8e1b61d8e7334dc4018dc163bbf7497c7b972152c9165fb0599737555fee77",
+        "hybrid": "moderate",
+        "intraday": "moderate",
+        "low": 6893.31982421875
+      },
+      "asof": "2026-12-14",
+      "base_grade": "light",
+      "c1_grade": "light",
+      "calendar_ok": false,
+      "events": [],
+      "evidence": "REPLAY",
+      "final_grade": "light",
+      "id": "8c8a3b2c4f95f818bc8a4fa2afdda3c85f9b981908eec6b1f7810b9a82f22305",
+      "prev": 6984.580078125,
+      "raw_grade": "light",
+      "reason": "HIGH_VIX",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-15",
+      "vix": 24.61
+    },
+    {
+      "actual": {
+        "close": 6974.080078125,
+        "close_grade": "light",
+        "close_source_id": "3019de3472fc7f0970d84642fd2fa3312369c25d85315d690b07aae5884d418d",
+        "hybrid": "light",
+        "intraday": "light",
+        "low": 6885.91015625
+      },
+      "asof": "2026-12-15",
+      "base_grade": "light",
+      "c1_grade": "light",
+      "calendar_ok": true,
+      "events": [],
+      "evidence": "REPLAY",
+      "final_grade": "light",
+      "id": "9a8e1b61d8e7334dc4018dc163bbf7497c7b972152c9165fb0599737555fee77",
+      "prev": 6893.4599609375,
+      "raw_grade": "light",
+      "reason": "HIGH_VIX",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-16",
+      "vix": 25.4
+    },
+    {
+      "actual": {
+        "close": 7196.60009765625,
+        "close_grade": "light",
+        "close_source_id": "b1f9da9033faf3bdff630935f166170559f331bee20d779b948fe3b0619bdd5f",
+        "hybrid": "light",
+        "intraday": "light",
+        "low": 7055.47021484375
+      },
+      "asof": "2026-12-16",
+      "base_grade": "severe",
+      "c1_grade": "severe",
+      "calendar_ok": true,
+      "events": [],
+      "evidence": "REPLAY",
+      "final_grade": "severe",
+      "id": "3019de3472fc7f0970d84642fd2fa3312369c25d85315d690b07aae5884d418d",
+      "prev": 6974.080078125,
+      "raw_grade": "severe",
+      "reason": "BASE",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-17",
+      "vix": 23.77
+    },
+    {
+      "actual": {
+        "close": 7301.330078125,
+        "close_grade": "light",
+        "close_source_id": "67acce308d2174b0142b6c7b94c0e46d4394791ed5e9822a6fff98f7603e1f93",
+        "hybrid": "light",
+        "intraday": "light",
+        "low": 7181.06005859375
+      },
+      "asof": "2026-12-17",
+      "base_grade": "light",
+      "c1_grade": "light",
+      "calendar_ok": true,
+      "events": [],
+      "evidence": "REPLAY",
+      "final_grade": "light",
+      "id": "b1f9da9033faf3bdff630935f166170559f331bee20d779b948fe3b0619bdd5f",
+      "prev": 7196.60009765625,
+      "raw_grade": "light",
+      "reason": "HIGH_VIX",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-18",
+      "vix": 20.38
+    },
+    {
+      "actual": {
+        "close": 7349.16015625,
+        "close_grade": "light",
+        "close_source_id": "8d53e5d55967b59971d778a034772935735f884cdc79f069ef33223c57b2e380",
+        "hybrid": "light",
+        "intraday": "light",
+        "low": 7316.6201171875
+      },
+      "asof": "2026-12-18",
+      "base_grade": "light",
+      "c1_grade": "light",
+      "calendar_ok": true,
+      "events": [],
+      "evidence": "REPLAY",
+      "final_grade": "light",
+      "id": "67acce308d2174b0142b6c7b94c0e46d4394791ed5e9822a6fff98f7603e1f93",
+      "prev": 7301.330078125,
+      "raw_grade": "light",
+      "reason": "PASS",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-21",
+      "vix": 17.39
+    },
+    {
+      "actual": {
+        "close": 7318.06982421875,
+        "close_grade": "light",
+        "close_source_id": "5b68b271be38bd1937f013b449d420581f5d5334dc48f2413bf66095cefc5bc0",
+        "hybrid": "light",
+        "intraday": "light",
+        "low": 7277.35986328125
+      },
+      "asof": "2026-12-21",
+      "base_grade": "light",
+      "c1_grade": "light",
+      "calendar_ok": true,
+      "events": [],
+      "evidence": "REPLAY",
+      "final_grade": "light",
+      "id": "8d53e5d55967b59971d778a034772935735f884cdc79f069ef33223c57b2e380",
+      "prev": 7349.16015625,
+      "raw_grade": "light",
+      "reason": "PASS",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-22",
+      "vix": 17.0
+    },
+    {
+      "actual": {
+        "close": 7378.43994140625,
+        "close_grade": "light",
+        "close_source_id": "26c0043777f3637b0c79105ba2f3a44ac806f9595bcdc29e7957aef0741c9a53",
+        "hybrid": "light",
+        "intraday": "light",
+        "low": 7301.81982421875
+      },
+      "asof": "2026-12-22",
+      "base_grade": "light",
+      "c1_grade": "light",
+      "calendar_ok": true,
+      "events": [],
+      "evidence": "REPLAY",
+      "final_grade": "light",
+      "id": "5b68b271be38bd1937f013b449d420581f5d5334dc48f2413bf66095cefc5bc0",
+      "prev": 7318.06982421875,
+      "raw_grade": "light",
+      "reason": "PASS",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-23",
+      "vix": 17.35
+    },
+    {
+      "actual": {
+        "close": 7430.93017578125,
+        "close_grade": "light",
+        "close_source_id": "8d70dd1b034ee749eeb3f6037b4f58aea08bd54a386d8ea4a40f3e14c960e550",
+        "hybrid": "light",
+        "intraday": "light",
+        "low": 7393.8701171875
+      },
+      "asof": "2026-12-23",
+      "base_grade": "light",
+      "c1_grade": "light",
+      "calendar_ok": true,
+      "events": [],
+      "evidence": "REPLAY",
+      "final_grade": "light",
+      "id": "26c0043777f3637b0c79105ba2f3a44ac806f9595bcdc29e7957aef0741c9a53",
+      "prev": 7378.43994140625,
+      "raw_grade": "light",
+      "reason": "PASS",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-24",
+      "vix": 15.68
+    },
+    {
+      "actual": {
+        "close": 7418.97021484375,
+        "close_grade": "light",
+        "close_source_id": "adc24eb25f5752fdb92c76180012c803b2ad46f4f7ee82fcf3747e05059cc755",
+        "hybrid": "light",
+        "intraday": "light",
+        "low": 7379.10009765625
+      },
+      "asof": "2026-12-24",
+      "base_grade": "light",
+      "c1_grade": "light",
+      "calendar_ok": true,
+      "events": [],
+      "evidence": "REPLAY",
+      "final_grade": "light",
+      "id": "8d70dd1b034ee749eeb3f6037b4f58aea08bd54a386d8ea4a40f3e14c960e550",
+      "prev": 7430.93017578125,
+      "raw_grade": "light",
+      "reason": "PASS",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-28",
+      "vix": 14.82
+    },
+    {
+      "actual": {
+        "close": 7393.39990234375,
+        "close_grade": "light",
+        "close_source_id": "47f9e4fce7e3a28cc9acd0e641645ff2f7858fc575f1ec41cc782b51222bddc8",
+        "hybrid": "light",
+        "intraday": "light",
+        "low": 7376.740234375
+      },
+      "asof": "2026-12-28",
+      "base_grade": "light",
+      "c1_grade": "light",
+      "calendar_ok": true,
+      "events": [],
+      "evidence": "REPLAY",
+      "final_grade": "light",
+      "id": "adc24eb25f5752fdb92c76180012c803b2ad46f4f7ee82fcf3747e05059cc755",
+      "prev": 7418.97021484375,
+      "raw_grade": "light",
+      "reason": "PASS",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-29",
+      "vix": 15.43
+    },
+    {
+      "actual": {
+        "close": 7331.43994140625,
+        "close_grade": "light",
+        "close_source_id": "928e941d1372336f217500663d1f10e373d1b6a17f9016dc4934104ff776d46e",
+        "hybrid": "light",
+        "intraday": "moderate",
+        "low": 7300.64013671875
+      },
+      "asof": "2026-12-29",
+      "base_grade": "light",
+      "c1_grade": "light",
+      "calendar_ok": true,
+      "events": [],
+      "evidence": "REPLAY",
+      "final_grade": "light",
+      "id": "47f9e4fce7e3a28cc9acd0e641645ff2f7858fc575f1ec41cc782b51222bddc8",
+      "prev": 7393.39990234375,
+      "raw_grade": "light",
+      "reason": "PASS",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-30",
+      "vix": 15.55
+    },
+    {
+      "actual": null,
+      "asof": "2026-12-30",
+      "base_grade": "light",
+      "c1_grade": "light",
+      "calendar_ok": true,
+      "events": [],
+      "evidence": "PREOPEN",
+      "final_grade": "light",
+      "id": "928e941d1372336f217500663d1f10e373d1b6a17f9016dc4934104ff776d46e",
+      "prev": 7331.43994140625,
+      "raw_grade": "light",
+      "reason": "PASS",
+      "saved_utc": "2026-12-31T08:27:44.395668+00:00",
+      "target_date": "2026-12-31",
+      "vix": 16.82
+    }
+  ],
+  "model": "J4-LV-C1",
+  "parameters": "2026 frozen",
+  "revisions": [],
+  "source_id": "928e941d1372336f217500663d1f10e373d1b6a17f9016dc4934104ff776d46e",
+  "version": "C1-1.0-8ae690bc9a86"
+}
