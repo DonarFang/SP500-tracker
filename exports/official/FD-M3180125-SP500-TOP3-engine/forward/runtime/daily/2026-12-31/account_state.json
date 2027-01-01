@@ -1,0 +1,155 @@
+{
+  "cash": 188501.09066496737,
+  "date": "2026-12-31",
+  "metadata": {
+    "last_execution_date": "2026-12-31",
+    "sim_end_liquidation_replayed": false,
+    "sim_end_performed": false,
+    "source": "AE_STEP1_CANONICAL_5Y_NORMAL_EOD",
+    "strategy_display_name": "E1R CAPPED-ATR Engine",
+    "strategy_variant": "E1R_CAPPED_ATR_A0_V1"
+  },
+  "open_positions_count": 3,
+  "positions": {
+    "CHTR": {
+      "avg_cost": 187.227032993,
+      "entry_date": "2026-12-29",
+      "last_price": 177.660004,
+      "last_update_date": "2026-12-31",
+      "market_value": 25552.70845407591,
+      "metadata": {
+        "candidate_top_n": 10,
+        "capital_fraction_of_tradable_cash": 0.3,
+        "capped_atr_entry": {
+          "atr20": 8.534998849999997,
+          "atr_as_of": "2026-12-28",
+          "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
+          "variant_id": "E1R_CAPPED_ATR_A0_V1"
+        },
+        "capped_atr_stop": {
+          "a0": 187.227032993,
+          "add_updates_stop_anchor": false,
+          "atr20": 8.534998849999997,
+          "atr_as_of": "2026-12-28",
+          "atr_frozen_for_cycle": true,
+          "block_same_day_reentry_after_hard_stop": false,
+          "distance": 25.604996549999992,
+          "distance_fraction": 0.13675907875417384,
+          "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
+          "trigger_price": 161.622036443,
+          "variant_id": "E1R_CAPPED_ATR_A0_V1"
+        },
+        "entry_execution_price": 187.227032993,
+        "entry_regime": "SIDEWAYS",
+        "entry_shares": 143.82926870853785,
+        "entry_subclass": "MA_CONFLICT",
+        "entry_type": "E1R_SIDEWAYS_MA_CONFLICT",
+        "fill_id": "7f748a15b9e065060102a53f640e5c51d641a2b7e2dd1ed63071114c17535895",
+        "order_id": "92d3a9f07b085a3e18ac8dd50276f0bdffe3e2ad9c83d812d20d8fa9fba356d4",
+        "origin_branch": "SIDEWAYS_MA_CONFLICT",
+        "remaining_cost_basis": 26928.72723785248,
+        "sideways_entry_rank": 2,
+        "sideways_entry_score": 162.79789779801186,
+        "size_units": 1.0,
+        "target_fraction_of_tradable_cash": 0.1
+      },
+      "quantity": 143.82926870853785,
+      "symbol": "CHTR",
+      "unrealized_pnl": -1376.0187837765704
+    },
+    "FTNT": {
+      "avg_cost": 209.89969200199997,
+      "entry_date": "2026-12-29",
+      "last_price": 213.669998,
+      "last_update_date": "2026-12-31",
+      "market_value": 27412.432291704652,
+      "metadata": {
+        "candidate_top_n": 10,
+        "capital_fraction_of_tradable_cash": 0.3,
+        "capped_atr_entry": {
+          "atr20": 9.78249835,
+          "atr_as_of": "2026-12-28",
+          "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
+          "variant_id": "E1R_CAPPED_ATR_A0_V1"
+        },
+        "capped_atr_stop": {
+          "a0": 209.89969200199997,
+          "add_updates_stop_anchor": false,
+          "atr20": 9.78249835,
+          "atr_as_of": "2026-12-28",
+          "atr_frozen_for_cycle": true,
+          "block_same_day_reentry_after_hard_stop": false,
+          "distance": 29.34749505,
+          "distance_fraction": 0.13981676090177575,
+          "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
+          "trigger_price": 180.55219695199997,
+          "variant_id": "E1R_CAPPED_ATR_A0_V1"
+        },
+        "entry_execution_price": 209.89969200199997,
+        "entry_regime": "SIDEWAYS",
+        "entry_shares": 128.29331468288146,
+        "entry_subclass": "MA_CONFLICT",
+        "entry_type": "E1R_SIDEWAYS_MA_CONFLICT",
+        "fill_id": "cf17501c1e2805986d9d2ab431e7434716626bb38582337846c3eda3a539ae88",
+        "order_id": "189d8580b2b64a080f9297dca2c859ff9efc89e58acc53e434203fd1147f5060",
+        "origin_branch": "SIDEWAYS_MA_CONFLICT",
+        "remaining_cost_basis": 26928.72723785248,
+        "sideways_entry_rank": 3,
+        "sideways_entry_score": 133.0407379245724,
+        "size_units": 1.0,
+        "target_fraction_of_tradable_cash": 0.1
+      },
+      "quantity": 128.29331468288146,
+      "symbol": "FTNT",
+      "unrealized_pnl": 483.7050538521728
+    },
+    "RBLX": {
+      "avg_cost": 79.77969699699999,
+      "entry_date": "2026-12-29",
+      "last_price": 78.699997,
+      "last_update_date": "2026-12-31",
+      "market_value": 26564.28681237659,
+      "metadata": {
+        "candidate_top_n": 10,
+        "capital_fraction_of_tradable_cash": 0.3,
+        "capped_atr_entry": {
+          "atr20": 3.5537497,
+          "atr_as_of": "2026-12-28",
+          "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
+          "variant_id": "E1R_CAPPED_ATR_A0_V1"
+        },
+        "capped_atr_stop": {
+          "a0": 79.77969699699999,
+          "add_updates_stop_anchor": false,
+          "atr20": 3.5537497,
+          "atr_as_of": "2026-12-28",
+          "atr_frozen_for_cycle": true,
+          "block_same_day_reentry_after_hard_stop": false,
+          "distance": 10.6612491,
+          "distance_fraction": 0.13363361232621504,
+          "hard_stop_model": "CAPPED_ATR_FROZEN_ENTRY_A0",
+          "trigger_price": 69.11844789699998,
+          "variant_id": "E1R_CAPPED_ATR_A0_V1"
+        },
+        "entry_execution_price": 79.77969699699999,
+        "entry_regime": "SIDEWAYS",
+        "entry_shares": 337.53860006343575,
+        "entry_subclass": "MA_CONFLICT",
+        "entry_type": "E1R_SIDEWAYS_MA_CONFLICT",
+        "fill_id": "0544d18950fb8642939285dfae1ca7bd03f649c47e23322f2e3d441a1b4b3a3b",
+        "order_id": "971dd654f112133828d23b5552cc7a276d7b3770b12cb6e5aee469a658716ff6",
+        "origin_branch": "SIDEWAYS_MA_CONFLICT",
+        "remaining_cost_basis": 26928.727237852465,
+        "sideways_entry_rank": 1,
+        "sideways_entry_score": 210.35256727266813,
+        "size_units": 1.0,
+        "target_fraction_of_tradable_cash": 0.1
+      },
+      "quantity": 337.53860006343575,
+      "symbol": "RBLX",
+      "unrealized_pnl": -364.440425475873
+    }
+  },
+  "positions_value": 79529.42755815716,
+  "total_equity": 268030.51822312456
+}

@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "branch": "SIDEWAYS_MA_CONFLICT",
+    "intent_type": "REDUCE",
+    "metadata": {
+      "no_auto_restore": true,
+      "origin_branch": "SIDEWAYS_MA_CONFLICT",
+      "reduce_fraction": 0.5
+    },
+    "order_id": "09a77307980a7197dab35a503503d5c1b0ef9d09705b92721b6cc97416d08410",
+    "quantity_delta": -71.91463435426893,
+    "reason": "sideways_stock_rule_reduce",
+    "sequence": 1,
+    "side": "SELL",
+    "signal_date": "2026-12-31",
+    "status": "PENDING",
+    "symbol": "CHTR",
+    "target_quantity": null
+  }
+]
