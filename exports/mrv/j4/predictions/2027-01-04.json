@@ -1,0 +1,110 @@
+{
+  "bundle_id": "af3c8b0bf1e761f239f9918b74be4cf78b9682f496c0470eb9747eb19b28ac87",
+  "calendar_health": {
+    "ANNUAL_PREPARATION": {
+      "checked_utc": "2027-01-01T03:46:34.232221+00:00",
+      "current_year": 2026,
+      "next_year": 2027,
+      "preparation_enabled": true,
+      "rule": "NOVEMBER_START_14_DAY_INTERVAL",
+      "trading_calendar_note": "Shared trading calendar is frozen; insufficient year coverage blocks activation.",
+      "years": {
+        "2026": {
+          "available": true,
+          "error": null,
+          "last_attempt_utc": "2026-12-30T03:29:34.204887+00:00",
+          "next_attempt_utc": "2027-01-13T03:29:34.204887+00:00",
+          "pending_changes": false,
+          "review_status": "VERIFIED_UNCHANGED",
+          "year": 2026
+        },
+        "2027": {
+          "available": true,
+          "error": null,
+          "last_attempt_utc": "2026-12-30T03:29:34.204887+00:00",
+          "next_attempt_utc": "2027-01-13T03:29:34.204887+00:00",
+          "pending_changes": false,
+          "review_status": "VERIFIED_UNCHANGED",
+          "year": 2027
+        }
+      }
+    },
+    "LOCAL": {
+      "calendar_mode": "LOCAL_VERIFIED",
+      "coverage_end": "2027-12-31",
+      "coverage_start": "2027-01-01",
+      "last_attempt_utc": "2026-12-30T03:29:34.204887+00:00",
+      "pending_changes": false,
+      "review_due_utc": "2027-01-13T03:29:34.439047+00:00",
+      "review_error": null,
+      "review_overdue": false,
+      "review_status": "VERIFIED_UNCHANGED",
+      "verified_utc": "2026-12-30T03:29:34.439047+00:00",
+      "year": 2027
+    }
+  },
+  "data_ready_utc": "2027-01-04T23:00:00+00:00",
+  "event_calendar_sha256": "eb37ff44d4563d91d3371ce142b69b23ce3b8e2e0a41805a873ec23ba4a5ee40",
+  "events": [],
+  "evidence_class": "BEFORE_TARGET_OPEN",
+  "feature_date": "2026-12-31",
+  "final_grade": "light",
+  "generated_utc": "2027-01-01T03:46:34.883284+00:00",
+  "input_hash": "12f354e07cd6fbbbfde3d0597a425f254d3208bedc83f397cb67d680f1a57936",
+  "model": "J4_joint",
+  "model_grade": "light",
+  "prediction_id": "cab7c7df35bee32c6f0d90c8769eb26f5656bf6293b98311022a566cc737e186",
+  "previous_close": 7265.60986328125,
+  "probabilities": null,
+  "probability_status": "NOT_CALIBRATED",
+  "score_nonmild": 0.27166088954649675,
+  "score_severe": 0.014190053565140848,
+  "source_sessions": [
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+  ],
+  "sources": {
+    "SPX": {
+      "raw": "SPX.gz",
+      "retrieved_utc": "2027-01-01T03:46:34.397684+00:00",
+      "sha256": "882bc1c8d3919bb6f53be506d15271ee8d125ef4a1271ec071453215c1c4ee05",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1y&interval=1d&includePrePost=false"
+    },
+    "VIX": {
+      "raw": "VIX.gz",
+      "retrieved_utc": "2027-01-01T03:46:34.798966+00:00",
+      "sha256": "4214d5c81cdb473f1f01977fedd82fe3f1e74555c1f8721322efe31d87697576",
+      "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+    }
+  },
+  "target_close_utc": "2027-01-04T21:00:00+00:00",
+  "target_date": "2027-01-04",
+  "thresholds": [
+    0.44217573607205674,
+    0.10410867628915446
+  ]
+}
