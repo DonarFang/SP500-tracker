@@ -1,22 +1,13 @@
 {
   "calendar_health": {
     "ANNUAL_PREPARATION": {
-      "checked_utc": "2027-01-01T03:46:34.232221+00:00",
-      "current_year": 2026,
-      "next_year": 2027,
-      "preparation_enabled": true,
+      "checked_utc": "2027-01-01T09:41:51.556405+00:00",
+      "current_year": 2027,
+      "next_year": 2028,
+      "preparation_enabled": false,
       "rule": "NOVEMBER_START_14_DAY_INTERVAL",
       "trading_calendar_note": "Shared trading calendar is frozen; insufficient year coverage blocks activation.",
       "years": {
-        "2026": {
-          "available": true,
-          "error": null,
-          "last_attempt_utc": "2026-12-30T03:29:34.204887+00:00",
-          "next_attempt_utc": "2027-01-13T03:29:34.204887+00:00",
-          "pending_changes": false,
-          "review_status": "VERIFIED_UNCHANGED",
-          "year": 2026
-        },
         "2027": {
           "available": true,
           "error": null,
@@ -42,11 +33,11 @@
       "year": 2027
     }
   },
-  "checked_utc": "2027-01-01T03:46:34.883284+00:00",
+  "checked_utc": "2027-01-01T09:41:51.692066+00:00",
   "feature_date": "2026-12-31",
   "model": "J4_joint",
   "prediction_id": "cab7c7df35bee32c6f0d90c8769eb26f5656bf6293b98311022a566cc737e186",
-  "run_mode": "NEW_INFERENCE",
+  "run_mode": "REUSE_VERIFIED",
   "status": "READY",
   "target_date": "2027-01-04"
 }
